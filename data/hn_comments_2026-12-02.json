@@ -1,0 +1,794 @@
+{
+  "Amazon Ergo: A fast, cost-effective open-weights model": {
+    "score": 836,
+    "descendants": 361,
+    "comments": [
+      {
+        "by": "peri-cl",
+        "text": "This isn&#x27;t an open-weight license. Not even by the generous neo-definitions of &quot;open&quot;.  Because it disallows modifiying its weights to disable refusals:<p><a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo&#x2F;blob&#x2F;main&#x2F;LICENSE.md#exhibit-a---acceptable-use-policy\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo&#x2F;blob&#x2F;main&#x2F;LICENSE.md#...</a> (<i>&quot;Prohibitions&quot;</i>)<p>&gt; <i>&quot;Licensee may not use, or facilitate or allow others to use, Amazon Ergo: [...] to intentionally circumvent safety measures or model alignment to enable model functionality disabled by Amazon or that otherwise violates this Policy.&quot;</i>"
+      },
+      {
+        "by": "charm137",
+        "text": "Looking at its architecture on Huggingface, it&#x27;s such a...vanilla model! 8192 hidden dimensions, 262k vocab size, standard MoE and vanilla attention (iiuc). It&#x27;s like a Toyota Corolla! But given the performance, they must have done something great with the pre-training and post-training RL."
+      },
+      {
+        "by": "A_D_E_P_T",
+        "text": "Very cheap.  Benchmarks look excellent (beating GLM 5.3 just about everywhere).  And the kicker:<p>&gt; <i>Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3. That’s more than twice as fast as comparable models.</i><p>If it holds up, this could be very very useful.  I wonder when it&#x27;ll hit OpenCode."
+      },
+      {
+        "by": "rpdillon",
+        "text": "&gt; Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second. Zero data retention: Amazon does not store your prompts or outputs, and never uses them to train models. Ergo runs on the AWS Nitro System with zero operator access.<p>Deepseek v4.1 is 0.14&#x2F;0.28 at 1&#x2F;4 the speed and not nearly the strength. This is going to be useful!"
+      },
+      {
+        "by": "simonw",
+        "text": "Pelicans for reasoning levels low, medium, high, xhigh, max: <a href=\"https:&#x2F;&#x2F;tools.simonwillison.net&#x2F;markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f\" rel=\"nofollow\">https:&#x2F;&#x2F;tools.simonwillison.net&#x2F;markdown-svg-renderer?url=ht...</a><p>The reasoning effort doesn&#x27;t appear to map cleanly to how much time was taken and how many tokens were used:<p><pre><code>  reasoning_effort: low\n  77 input, 12,689 output, reasoning_tokens 9,520\n  Duration: 43s\n  \n  reasoning_effort: medium\n  77 input, 14,386 output, reasoning_tokens 10,848\n  Duration: 1m 38s\n  \n  reasoning_effort: high\n  77 input, 14,308 output, reasoning_tokens 10,960\n  Duration: 1m 19s\n  \n  reasoning_effort: xhigh\n  77 input, 15,636 output, reasoning_tokens 12,048\n  Duration: 1m 5s\n  \n  reasoning_effort: max\n  77 input, 14,482 output, reasoning_token"
+      },
+      {
+        "by": "infogulch",
+        "text": "Bravo to the Amazon team, glad to see a new open weights model published from the US! &quot;The Toyota Corolla of AI models&quot; is a title to wear proudly if initial reviews itt hold up.<p>So when are we going to move past open weight releases to open pre-training and post-training releases?"
+      },
+      {
+        "by": "tech234a",
+        "text": "Licensed under the &quot;Amazon Ergo Open-Weights License&quot; [1].<p>[1]: <a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo&#x2F;blob&#x2F;main&#x2F;LICENSE.md\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo&#x2F;blob&#x2F;main&#x2F;LICENSE.md</a>"
+      },
+      {
+        "by": "bashtoni",
+        "text": "Fast, cheap, open and zero data retention. This is a pretty compelling offering if it&#x27;s as good in reality as the benchmarks suggest.<p>When choosing a model to use as part of an application, these are all the factors that really matter. It doesn&#x27;t need to be the best, just good enough."
+      },
+      {
+        "by": "flowerlad",
+        "text": "I am paranoid about my data being used for training models. I have been using Claude on AWS Bedrock because I didn&#x27;t want to give Anthropic the temptation to use my data for training models. But now AWS has their own models too, so using models hosted on Bedrock isn&#x27;t an additional level of reassurance anymore!"
+      },
+      {
+        "by": "aabdi",
+        "text": "&gt;Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.<p>That’s a nice turbo mode. For content sol is like 40 to 60. \nReal competitor to cerebras&#x2F;etched if price is reasonable."
+      },
+      {
+        "by": "yousif_123123",
+        "text": "It doesn&#x27;t seem to me that there is as much a distance that Anthropic and OpenAI have in being ahead of Google&#x2F;Amazon. They seem to be catching up pretty well."
+      },
+      {
+        "by": "somuchdata",
+        "text": "AWS has a lot of strengths: sales+distribution, in-house chip design, long history of software&#x2F;hardware co-evolution, and customer trust around privacy and security. If they figure out how to stay at the model frontier they could be a formidable contender. Curious how they will retain talent!"
+      },
+      {
+        "by": "Havoc",
+        "text": "I&#x27;d love to hear people&#x27;s thoughts on why AMZ would do a sudden pivot towards open models. If meta dropped a new open that would be fun but not eyebrow raising<p>What&#x27;s the strategic play here?"
+      },
+      {
+        "by": "hedgehog",
+        "text": "Note that the OpenRouter endpoint partially works but doesn&#x27;t allow tool calling as of a couple minutes ago (<a href=\"https:&#x2F;&#x2F;openrouter.ai&#x2F;amazon&#x2F;ergo-1.0\" rel=\"nofollow\">https:&#x2F;&#x2F;openrouter.ai&#x2F;amazon&#x2F;ergo-1.0</a>)."
+      },
+      {
+        "by": "KronisLV",
+        "text": "Here’s hoping there will eventually be a Flash version too or something in the 35-125B range to compete with Qwen for local&#x2F;edge use cases too."
+      }
+    ]
+  },
+  "Warren Buffett has died": {
+    "score": 494,
+    "descendants": 189,
+    "comments": [
+      {
+        "by": "andrewl",
+        "text": "At the Berkshire Hathaway annual meeting in 2024 Buffett said no one would have to pay any federal taxes if other companies paid their fair share.<p><i>...if we send in a check like we did last year we send in over $5 billion to the US federal government, and if 800 other companies had done the same thing no other person in the United States would have had to pay a dime of federal taxes, whether income taxes...no Social Security taxes...no estate taxes.</i><p>It is towards the end of this three-minute video: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VJzTsTU1xL8\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VJzTsTU1xL8</a>"
+      },
+      {
+        "by": "somberi",
+        "text": "I will miss him. He was the good of what America had to offer.<p>His writing for the Fortune Magazine in 1977 about effects of inflation, is still fresh (1).<p>In Morgan Housel&#x27;s interview stated, Buffet&#x27;s net worth was estimated at $84.5 billion. Remarkably, $84.2 billion of that wealth had been accumulated after his 50th birthday, and $81.5 billion after his 65th birthday.<p>Housel: &quot;His skill is investing, but his secret is time.&quot; (2)<p>(1) <a href=\"https:&#x2F;&#x2F;www.rbcpa.com&#x2F;warren-e-buffett&#x2F;how-inflation-swindles-the-equity-investor-article-written-by-web-in-fortune-may-1977&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.rbcpa.com&#x2F;warren-e-buffett&#x2F;how-inflation-swindle...</a>\n(2) <a href=\"https:&#x2F;&#x2F;www.fool.com&#x2F;investing&#x2F;2021&#x2F;02&#x2F;26&#x2F;morgan-housel-on-wealth-greed-and-happiness\" rel=\"nofollow\">https:&#x2F;&#x2F;"
+      },
+      {
+        "by": "maxnevermind",
+        "text": "He left quite a list of famous quotes over the years, here is one from April 25, 1994:<p>- What is your next goal in life now that you&#x27;re the richest man in the country?<p>- That&#x27;s easy. It&#x27;s to be the oldest man in the country."
+      },
+      {
+        "by": "christophilus",
+        "text": "To anyone wondering why he’s a legend, if your question is sincere, you can watch the shareholder meetings. One of the best free educations you can get.<p><a href=\"https:&#x2F;&#x2F;m.youtube.com&#x2F;playlist?list=PLq-w-W7JoGRI_hc1PKJaNAm1kyxB69iq8\" rel=\"nofollow\">https:&#x2F;&#x2F;m.youtube.com&#x2F;playlist?list=PLq-w-W7JoGRI_hc1PKJaNAm...</a>"
+      },
+      {
+        "by": "queenmab",
+        "text": "Crazy, I was just reading his alleged daily routine, which seems to consist of reading, drinking coca cola, and playing bridge. He claims he&#x27;s never exercised. Lived to 96."
+      },
+      {
+        "by": "LarsDu88",
+        "text": "Buffet curated a much cleaner and more sober image of American entrepreneurship than many of our modern tech titans. Under the surface, I think, he understood that good individual investments were generally monopolies or at minimum duopolies that operated at industrial scale: DaVita, Apple, Coca Cola, various rail lines, energy companies, telecom.<p>Things far more stickier than software companies.<p>As a monopolist he shares a lot more with the tech titans he&#x27;s often contrasted against, but with the negative side of not having a reputation of actually BUILDING new things."
+      },
+      {
+        "by": "ariwilson",
+        "text": "Sad to hear that one of the last financial titans no one could say anything negative about has passed away (the other for me was Jack Bogle). Warren has always been an inspiration to me and taught me the value of buying business models you understand, understanding long term value currently at a discount, aiming for competitive moats, and maintaining emotional discipline as the markets roil."
+      },
+      {
+        "by": "JoshTriplett",
+        "text": "Among the various other good things cited in this thread, his repeated statements that people generally can&#x27;t beat index funds have likely made many many people money, and saved them from losing a lot of money."
+      },
+      {
+        "by": "rockskon",
+        "text": "Oh.....what a tragedy.<p>I looked up a great deal to Warren Buffet even though I never went into managing businesses.  I&#x27;ll miss him."
+      },
+      {
+        "by": "TheAlchemist",
+        "text": "I still remember the first time I stumbled on his article, around 20 years ago: <a href=\"https:&#x2F;&#x2F;www.grahamanddoddsville.net&#x2F;files&#x2F;buffett__superinvestors_of_graham_and_doddsville.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.grahamanddoddsville.net&#x2F;files&#x2F;buffett__superinve...</a><p>It made complete sense and I was hooked immediately. Warren Buffett and Charlie Munger were like mentors to me, even though I didn&#x27;t know them personally.<p>Thank you Warren for all you taught me, rest in peace.<p>As Charlie once advised - &quot;make friends with the eminent dead&quot;. I highly recommend to add Warren as your friend."
+      },
+      {
+        "by": "bluegatty",
+        "text": "I appreciate his communitarian personal purview; he did not live a life of excess and rather managed the power bestowed upon him responsibly.<p>Granted he was mostly interested in profitability and preferred traditional operating businesses, but still."
+      },
+      {
+        "by": "WheelsAtLarge",
+        "text": "Buffett was a true capitalist. He became one of the world&#x27;s richest men by identifying profitable companies, investing in them, and riding the up cycle for the long term. But somehow, he managed to keep the common folks on his side. I never heard of a direct movement to remove him from his company or to take away his money. I think, in part, it was his never-ending advice that I suspect made many people rich, too, in addition to being able to ride the market with him by investing in his funds. He figured out early that flaunting his wealth and using it to bully people was not the best way to live. He was a good role model for the rich.<p>RIP, Mr. Buffett."
+      },
+      {
+        "by": "sharadov",
+        "text": "It&#x27;s time in the market not timing the market. \nRIP The Oracle of Omaha!"
+      },
+      {
+        "by": "sethbannon",
+        "text": "In a time when too many investors behave like traders, the world needs Warren Buffett&#x27;s focus on the long term more than ever.<p>May his gospel live on."
+      },
+      {
+        "by": "jedberg",
+        "text": "The market apparently already priced this in, because the stock has barely moved since the announcement."
+      }
+    ]
+  },
+  "Michael Caine has died": {
+    "score": 464,
+    "descendants": 157,
+    "comments": [
+      {
+        "by": "ErenayDev",
+        "text": "Every magic trick consists of three parts or acts.\nThe first part is called the Pledge.\nThe magician shows you something ordinary: a deck of cards, a bird, or a man.\nHe shows you this object; perhaps he asks you to inspect it to see that is, indeed, real.\nYeah—unaltered, normal.\nBut of course, it probably isn&#x27;t.\nThe second act is called the Turn.\nThe magician takes the ordinary something and makes it do something extraordinary.\nNow, you&#x27;re looking for the secret, but you won&#x27;t find it because, of course, you&#x27;re not really looking.\nYou don&#x27;t really wanna know.\nYou want to be fooled.\nBut you wouldn&#x27;t clap yet, because making something disappear isn&#x27;t enough. You have to bring it back.\nThat&#x27;s why every magic trick has a third act.\nThe hardest part. The part we call the Prestige.<p>RIP Michael Caine, The Prestige"
+      },
+      {
+        "by": "dxbydt",
+        "text": "All 4 actors from my most favorite film The Eagle Has Landed have passed away. Treat Williams played the American Captain who thwarts the operation - he died in that horrible motorcycle accident in Vermont in 2023, then the very next year, Donald Sutherland died, he was the guy who sets the operation in motion. Duvall died earlier this year, he comes up with the idea for the operation. And now Michael Caine, who executes the operation, is also gone.\nEverytime I rewatched that film I would look up what each of them were up to. No more:("
+      },
+      {
+        "by": "_paulc",
+        "text": "Zulu - greatest film of all time. Historically very accurate as well (unlike many modern films). My favourite Easter Egg is where you see the Zulu warriors charging past a flagpole which is actually the memorial to the battle (it was filmed at the Rorke’s Drift mission station).<p>Other classic roles were Harry Palmer in The Ipcress File and Funeral In Berlin, again captured the Cold War gestalt.<p>Great actor, RIP"
+      },
+      {
+        "by": "js2",
+        "text": "For no particular reason, the scene I most associate with Michael Caine is the conclusion of <i>The Italian Job</i>:<p><a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=HZCaSyid4m0\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=HZCaSyid4m0</a><p>&quot;Hang on a minute lads. I&#x27;ve got a great idea...&quot;<p>RIP."
+      },
+      {
+        "by": "butterfi",
+        "text": "Be sure to watch &quot;The Man Who Would Be King&quot; if you&#x27;ve never seen it, I think its one of this best."
+      },
+      {
+        "by": "mrluckysmith",
+        "text": "Michael Caine is one of the greatest. He&#x27;s been in so many different movies. I often use his movies as a recommendation engine. Most his movies are good, and if not, well, at least you have Michael Caine in it."
+      },
+      {
+        "by": "duncans",
+        "text": "He was into electronica and even came out with a chill-out compilation in the mid-2000s <a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;music&#x2F;2007&#x2F;aug&#x2F;12&#x2F;popandrock.shopping12\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;music&#x2F;2007&#x2F;aug&#x2F;12&#x2F;popandrock.sho...</a><p>Not a lot of people know that."
+      },
+      {
+        "by": "ChrisMarshallNY",
+        "text": "Fave quote:<p><i>&gt; [About the last Jaws movie] &quot;I have never seen it, but by all accounts it is terrible. However, I have seen the house that it built, and it is terrific.&quot;</i>"
+      },
+      {
+        "by": "mellosouls",
+        "text": "Steve Coogan and Rob Brydon on How Michael Caine Speaks<p><a href=\"https:&#x2F;&#x2F;youtube.com&#x2F;watch?v=HFIQIpC5_wY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtube.com&#x2F;watch?v=HFIQIpC5_wY</a><p>RIP Michael"
+      },
+      {
+        "by": "larusso",
+        "text": "Oh I loved him in the muppets Christmas Carol. But next to Alfred and the other Nolan movies I remember him from Steven Segals directorial debut “On Deadly Grounds”. I heard he was at a low end in his career. The movie is really bad but he is still great. And like mentioned a few 100 times the original Italian Job."
+      },
+      {
+        "by": "MarcScott",
+        "text": "I am genuinely upset. Never cared much for music, so musicians passing has never bothered me watch. Michael Caine was one of my favorite actors though, and has been with me since I was a child. He stared in some of the most iconic movies of my childhood - films that my dad used to share with me. Get Carter, The Ipcress File, and The Eagle has Landed, were all in theaters before I was born, but are some of my most beloved movies."
+      },
+      {
+        "by": "fillthegap",
+        "text": "&gt; Why do we fall bruce?\n&gt;To learn to pickup ourselves back up again :&#x27;(<p>Goodbye Alfred"
+      },
+      {
+        "by": "bnchrch",
+        "text": "RIP Michael Caine.<p>A fantastic actor with an incredible on screen presence.<p>I know not his most famous role, nor best movies, but he was part of two of my favorite childhood movies. The Muppets Christmas Carol, and Austin Powers 3.<p>I&#x27;ll definitely be watching one of them with my Daughter this holiday season..."
+      },
+      {
+        "by": "RetroTechie",
+        "text": "<a href=\"https:&#x2F;&#x2F;www.poetryfoundation.org&#x2F;poems&#x2F;46569&#x2F;do-not-go-gentle-into-that-good-night\" rel=\"nofollow\">https:&#x2F;&#x2F;www.poetryfoundation.org&#x2F;poems&#x2F;46569&#x2F;do-not-go-gentl...</a><p>(featured in Nolan&#x27;s &quot;Interstellar&quot;, in which Michael Caine also appears)"
+      },
+      {
+        "by": "thallavajhula",
+        "text": "The only character I like more than Batman in Nolan&#x27;s trilogy is Alfred.<p>RIP, legend. You&#x27;ve immortalized so many roles. &lt;3"
+      }
+    ]
+  },
+  "Cryptopocalypse": {
+    "score": 444,
+    "descendants": 250,
+    "comments": [
+      {
+        "by": "maeln",
+        "text": "&gt; That same day, the Guardian parroted Aaronson’s claims, writing that AI companies were “sitting on ‘bombshell’ revelations that could cause global chaos, experts believe.”<p>While I do think the big lab are full of shit for marketing purposes, realistically, if they did find an important crypto crack, it wouldn&#x27;t be surprising if the NSA, DoD or any other American 3 letter agency would put a gag order on the lab until they can fix their own system and attack other country in the meanwhile.<p>So if a real crack happens, it wouldn&#x27;t surprise me if we don&#x27;t hear about it at all for a long while. Unless a whistleblower come forward, in which case, we will have more details than just hearsay. For other big reveal, from the big lab, we didn&#x27;t get much rumors beforehand too (if anything, they tried to release ASAP). So, I think it&#x27;s safe to assume rumors = bullshit"
+      },
+      {
+        "by": "ComplexSystems",
+        "text": "These things have just proven the Riemann Hypothesis. Last year everyone thought that was pie in the sky straight from the hype machine. Now it&#x27;s here.<p>Am I really to believe that a few more years of this trajectory won&#x27;t lead to some clever shortcut in breaking <i>any</i> of the major cryptosystems currently in use?<p>Because if it does, then this is a much worse threat than quantum computers, and this guy&#x27;s blog post is going to look really silly in another year or two."
+      },
+      {
+        "by": "stickfigure",
+        "text": "&gt; And they also clearly haven’t figured out how to assemble a competent communications team.<p>I&#x27;m inclined to think the other way - their communications team nailed this one. Everyone is talking about Anthropic, including the OP. You can&#x27;t buy this kind of publicity, but you can get it by leaking rumors. At least a few times."
+      },
+      {
+        "by": "nsingh2",
+        "text": "&gt; quantum computing blogger turned AI doomsday preacher Scott Aaronson<p>Is Scott Aaronson a &quot;doomsday preacher&quot;? From what I&#x27;ve seen he seems mostly moderate on the risks, at least compared to some of the more crazy ones."
+      },
+      {
+        "by": "dang",
+        "text": "I think these were the major threads on this - have I missed any? In reverse order:<p><i>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50707904\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50707904</a> - Nov 2026 (160 comments)<p><i>Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50707834\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50707834</a> - Nov 2026 (430 comments)<p><i>Cryptanalytic result from Anthropic: paper title leaked</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50701252\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50701252</a> - Nov 2026 (767 comments)<p>Can also throw this one in as emotionally related though not about the same topic:<"
+      },
+      {
+        "by": "nialv7",
+        "text": "pretty sure the Anthropic release has nothing to do with the RSA rumor. The rumor is still neither confirmed nor refuted."
+      },
+      {
+        "by": "pelagicAustral",
+        "text": "I wish I could upvote more than once..."
+      },
+      {
+        "by": "BoppreH",
+        "text": "&gt; On Thanksgiving (November 26), quantum computing blogger turned AI doomsday preacher Scott Aaronson released a post with the title<p>&gt; HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT<p>&gt; He described a dinner party where he and his friends read abstracts of new theory papers by OpenAI that resolved a bunch of problems in theoretical computer science. In the middle of this hyperventilation, he wrote a sentence about cryptography: “I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells in that area.”3<p>That&#x27;s very misleading. The &quot;HOLY SHIT&quot; article was published because Anthropic proved the freaking Riemann Hypothesis, the bounds for matrix multiplication, and a bunch of other results in one fell swoop. It was not about the cryptography paper, which was only a small aside.<p>And this author has carefully elided "
+      },
+      {
+        "by": "hydrolox",
+        "text": "A year ago it would have been absurd to suggest that LLMs could lead to RH being solved by the end of the decade. I think these types of responses fall back on the same fallacy of looking at what&#x27;s happening now, instead of observing the rate of change. There&#x27;s no good reason to believe that current crypto algorithms couldn&#x27;t be at risk from some AI discovered holes within the next year. Alternatively, we may prove that they&#x27;re safe -- but we don&#x27;t know yet. Deriding it as fearmongering just feels like a bit of an emotional response or denial of what&#x27;s happening."
+      },
+      {
+        "by": "fragilerock",
+        "text": "I really don&#x27;t understand the animosity towards Aaronson and Anthropic here. All I take away from this is that a mathematician was extremely excited about significant progress made in his field, and an AI company made sure to consult domain experts before disclosing one of the results (you can argue whether it was really necessary in this case but surely better safe than sorry given the nature of the result?). People are acting as if both parties were part of some kind of conspiracy to cause panic, but I don&#x27;t see any evidence of this - just some vague hand-waving about how Anthropic might have seen a small bump in their share prices in the brief period of time before the actual disclosure.<p>Twitter is always gonna be a rumour mill. I think whoever started the rumour about integer factorisation in P &#x2F; RSA being broken was acting irresponsibly. Why people are blaming Scott"
+      },
+      {
+        "by": "einpoklum",
+        "text": "As somewhat of a dabbler in math, I like this guy&#x27;s domain name a whole lot :-)"
+      },
+      {
+        "by": "frangonf",
+        "text": "&gt; The company consistently displays shady, arrogant, dangerous behavior. And its stock is going through the moon.<p>&gt; HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT"
+      },
+      {
+        "by": "remywang",
+        "text": "Two things can be true: 1. Anthropic likes to spread FUD 2. Their AI will put lots of people out of work and disrupt the economy."
+      },
+      {
+        "by": "diamondDrill",
+        "text": "great article"
+      },
+      {
+        "by": "ur-whale",
+        "text": "At the risk of going against the majority opinion or upsetting people, I wish this happened more often.<p>Creates fantastic buying opportunities."
+      }
+    ]
+  },
+  "Anthropic suspended us in the busiest week of the year": {
+    "score": 431,
+    "descendants": 322,
+    "comments": [
+      {
+        "by": "Traster",
+        "text": "A lot of the commenters here seem to have missed the part of the article where they say &quot;Obviously we fail over to openai and don&#x27;t depend on just a single inference provider&quot;.<p>Also, people commenting about how Anthropic is going to train on their data. It&#x27;s a customer support bot! It&#x27;s not some secret sauce that Anthropic is going to take over an industry with. Sure, you need it to protect confidential customer info, but it does actually create a hard problem that Anthropic <i>can&#x27;t</i> look at your queries and say &quot;Oh yeah that was actually a test sutie&quot; they just have to trust you.<p>Really what this is about is the fact that large scale internet companies don&#x27;t provide anything <i>like</i> the customer support that you would expect from literally any other business. But you could have made the same complaint about Google or Facebook or E"
+      },
+      {
+        "by": "andrew_eu",
+        "text": "Lots of discussion around Anthropic as a vendor risk, open models etc.<p>I just want to share, from experience, that &quot;Where is my order?&quot; is basically the number one support query across domains when it comes to customer support. I would strongly discourage building (or buying) a customer support system that handles such enormously common requests with any kind of messaging as its first line. The difference between<p><pre><code>  msg = prompt(f&quot;Write a friendly message explaining the status of this order. {order_context}&quot;)\n</code></pre>\nand<p><pre><code>  match order.status {\n    &quot;processing&quot; =&gt; &quot;Your order is in processing. Check back soon.&quot;,\n    &quot;shipped&quot; =&gt; &quot;Your order has shipped! Check ... for tracking updates.&quot;,\n    &#x2F;&#x2F; ...\n  }\n</code></pre>\nis:<p>1. Faster responses, like sub-ms compared to 100+ ms.\n2. Dete"
+      },
+      {
+        "by": "Ungh",
+        "text": "Raised this as a risk at work, along with them training on our data. Shrugged off. Every bit of risk management and business ethics went out of the window with this technology.<p>I&#x27;m getting the hell out of the industry. I don&#x27;t want to be here when they either crank the prices, cut us off, start charging more for special abilities or give responses to our competitors based on our data.<p>Moving to bedrock isn&#x27;t going to save you from those issues."
+      },
+      {
+        "by": "somewatson",
+        "text": "How come the new support line is making a blog post and calling out companies publicly? What happened to support?<p>They say they spent about $500K a year on Claude and they can&#x27;t get a hold of an account manager? Seems rough."
+      },
+      {
+        "by": "jzs",
+        "text": "Hats off to them for having a fallback vendor. Sure it&#x27;s easier with LLM&#x27;s than it is with hosting though.<p>Whether it&#x27;s AI models or cloud hosting, making deliberate choices in selection of vendors and design of the system talking to these vendors shows their worth when a vendor goes rogue or becomes inferior.<p>And the more critical a process is for the business, the more we should focus on making these deliberate choices. For some odd reason this keep being super tough to sell in many organizations."
+      },
+      {
+        "by": "quicon",
+        "text": "Two things surprise me:  1) spending 1200$ per day on chat AI for customer support,  I would thing you could do the same with much cheaper models or even local. \n2) Anthropic not considering this type of client important (from their lack of replies); what type of companies are their key accounts?"
+      },
+      {
+        "by": "mbb70",
+        "text": "Is it possible their chatbot <i>was</i> being used for distillation? The underground token economy everyone was raving out a few months ago seemed to use unsecured support bots as a key vector."
+      },
+      {
+        "by": "CapybaraConsult",
+        "text": "With that level of daily spend, is there any motivation to develop options that rely more on open weights models?<p>I remember hearing a story about a German automaker that would buy vehicles from its direct competitors and then completely deconstruct them for their own edification. This was decades ago! Point being, this is not new behavior and should be taken as a compliment.<p>Further, when you cut customers that are not actually breaking your rules, due to a miscalculated dragnet, the one that eventually hurts the most is the vendor. After all, there are ways to run frontier level LLMs on rented GPUs for less than OP&#x27;s token spend."
+      },
+      {
+        "by": "JumpCrisscross",
+        "text": "&gt; We don’t train models, and we don’t even have models of our own. What they had flagged was our test suite<p>You&#x27;re using it as a customer-service agent. Could one of your customers be distilling?"
+      },
+      {
+        "by": "Bender",
+        "text": "I think that is a valid risk that could affect anyone. <i>thinking back on the plethora of HN posts of people losing access to their email, github, social media and other accounts with no recourse.</i><p>Perhaps a mitigating control would be to have multiple frontier accounts or if that is too expensive for enterprise accounts then perhaps some local hardware and local models.<p>Different teams within a company could have different enterprise AI accounts, local hardware models and have internal statistics  to see which models are most effective and most reliable for their company.  The more reliable and better suited LLM providers get more license seats allocated.  <i>LLM&#x27;s with the most uptime and most useful outputs earn the most revenue.</i><p>If local models prove to be the most beneficial to an org then it gets more hardware and FTE budget allocated.  This feels like something "
+      },
+      {
+        "by": "tasuki",
+        "text": "&gt; If anyone from Anthropic is reading this: we are ready to provide any kind of proof to show that we are not distilling.<p>It&#x27;s impossible to prove that you&#x27;re not distilling. I wish people stopped trying, it just makes everything worse."
+      },
+      {
+        "by": "weli",
+        "text": "Continuation of <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50630809\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50630809</a>"
+      },
+      {
+        "by": "deckar01",
+        "text": "It seems odd they don’t name their inference provider. That’s who the email came from. Surely that’s who got banned by Anthropic. Also, if Anthropic doesn’t offer ZDR, how could a 3rd party offer that guarantee?"
+      },
+      {
+        "by": "semiquaver",
+        "text": "This may sound harsh, but companies which choose to deal with Anthropic or OpenAI directly rather than using the same models in ZDR mode on AWS bedrock&#x2F;mantle or azure for inference (preferably gated by portkey or similar) should not be surprised by the negative business consequences that result.<p>I feel much more comfortable trusting AWS with my company’s livelihood than a brand new company in hyper growth mode. There is no real downside except a bit more money spent and some infra setup work. If you cannot figure out how to do that you are NGMI."
+      },
+      {
+        "by": "garyfirestorm",
+        "text": "Is it possible that the customers of your client are abusing this bot and distilling of it?"
+      }
+    ]
+  },
+  "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad": {
+    "score": 400,
+    "descendants": 170,
+    "comments": [
+      {
+        "by": "cloudyporpoise",
+        "text": "Fake ads seem to be a problem these large providers have struggled with for years. Google has been facing this issue almost 20 years now.<p><a href=\"https:&#x2F;&#x2F;guardyourdomain.com&#x2F;threats&#x2F;google-ads-phishing&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;guardyourdomain.com&#x2F;threats&#x2F;google-ads-phishing&#x2F;</a>"
+      },
+      {
+        "by": "linkregister",
+        "text": "Apple failing to detect malware behind a feature flag in 2026 is malpractice. Detecting large portions of dark code in a new app does not require LLMs. This has been done programmatically for years."
+      },
+      {
+        "by": "bearjaws",
+        "text": "Google has so much malvertising at this point we switched to Firefox and uBlock Origin. uBlock lite on Edge, but it doesn&#x27;t catch everything."
+      },
+      {
+        "by": "arcza",
+        "text": "Meta comment, messing up my cursor on a website is really annoying."
+      },
+      {
+        "by": "user43928",
+        "text": "I find the choice of words for the title weird. It suggests to me this was some sort of top ad with extra high volume.<p>Apple Search Ads are generally at the top of the AppStore&#x27;s search results list, no?<p>They only recently, in March, added the possibility of showing multiple ads in the AppStore search results so that now some appear further down in the list.<p>So any search Ad that generates a single impression would be &#x27;Apple&#x27;s top ad&#x27; in this context."
+      },
+      {
+        "by": "stevage",
+        "text": "I&#x27;m a bit shocked that an app that is not affiliated with Meta is able to access Facebook login cookies. How is that possible?"
+      },
+      {
+        "by": "slig",
+        "text": "I get dozens of &quot;Test Flights&quot; emails from Apple to my support@ email about Meta Account every week. It&#x27;s completely fucked up that they allow this spam from their servers and there&#x27;s no link to block myself out of it.<p>GMail doesn&#x27;t help too, no matter how many times I mark those as Spam, Google doesn&#x27;t want to block emails from Apple."
+      },
+      {
+        "by": "ShinyLeftPad",
+        "text": "&gt; the apps open the real facebook.com login inside their own browser, so they can read Facebook&#x27;s session cookies<p>I thought Apple doesn&#x27;t allow third party browser engines?"
+      },
+      {
+        "by": "lapcat",
+        "text": "I’ve just looked at one of these apps myself. On first launch in airplane mode, there’s a screen that looks innocent, “Create Your Workspace” and “Offline • No account required.” But connected to the internet, the app launches with a Meta login that you can’t avoid, with no other options, no “Create Your Workspace.”"
+      },
+      {
+        "by": "poszlem",
+        "text": "There was that time a few years ago when I tried to switch to android from apple and was quite shocked by the amount of ads in the google play store in comparison to the apple app store.<p>So sad that there is no longer any difference. Shame on you apple."
+      },
+      {
+        "by": "markstos",
+        "text": "Can&#x27;t stand this website design where there&#x27;s a rapid percentage count towards 100%, the page flashes white, then 100% again then finally the content shows."
+      },
+      {
+        "by": "haukebri",
+        "text": "[dead]"
+      },
+      {
+        "by": "pykevlar",
+        "text": "[dead]"
+      },
+      {
+        "by": "felixmarlowe",
+        "text": "[dead]"
+      },
+      {
+        "by": "Ritvilo",
+        "text": "[dead]"
+      }
+    ]
+  },
+  "Goals don't work. Rely on your values": {
+    "score": 397,
+    "descendants": 155,
+    "comments": [
+      {
+        "by": "p2detar",
+        "text": "&gt; Over time, planning each of your days and reflecting on them in the evenings has incredible side effects.<p>The side effects are an aching burnout. My calendar can get so full that most of the times I&#x27;m just reluctant to even open it.<p>I agree with the general advice that systems&#x2F;processes are more important than goals, but my favorite &quot;How To Fail At Almost Everything And Still Win Big&quot; advice is: <i>The most important metric is personal energy. One should not optimize for getting stuff done, but for feeling energetic as much as possible.</i><p>So yeah, whenever you can, take those 20-30 mins to take an afternoon nap or even just close your eyes and do nothing; a break from planning, reviews and most certainly from social media."
+      },
+      {
+        "by": "mariocesar",
+        "text": "Goals don&#x27;t work if they&#x27;re disconnected from your values, or worse if you don&#x27;t have clear values. Values don&#x27;t work if they&#x27;re never experienced into actions. I feel that is want OP wanted to say but the bait was to negate one for the other.<p>For my self you need coherence to be happy, values aligned with your goals, and act to experience being coherent. Coherence is what most people experience as happiness and joy"
+      },
+      {
+        "by": "ssivark",
+        "text": "Goals work only for those who are achievement-oriented. To feel alive in the pursuit of a goal requires to operate with a certain dose of ego -- as if <i>your</i> achievement somehow <i>matters</i>. This state is not permanent, and might or might not apply -- depending on the person and their temporary situation.<p>As Byung-Chul Han articulates, modern society has pushed too far into achievement mode and for many people this results in a kind of <i>deep</i> burn out that makes goals flat and insipid and more likely to cause procrastination than lead to joyful and vigorous pursuit. If you happen to be in that camp, finding a &quot;process&quot; that matches your &quot;values&quot; is a more energizing approach compared to pursuing a &quot;goal&quot;. And vice versa, if you find that setting a goal naturally gives yourself the libido to pursue it. The proof of the pudding is in the eating,"
+      },
+      {
+        "by": "th3o6a1d",
+        "text": "This is one of the main points of the book Atomic Habits which I found really inspiring and life changing. Instead of saying, I want to run a marathon, just go “be” a runner. Runners run. And if they do it consistently, a marathon becomes attainable."
+      },
+      {
+        "by": "teddyh",
+        "text": "A.k.a. “goals vs. systems”:<p>• &lt;<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20210811125743&#x2F;https:&#x2F;&#x2F;www.scottadamssays.com&#x2F;2013&#x2F;11&#x2F;18&#x2F;goals-vs-systems&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20210811125743&#x2F;https:&#x2F;&#x2F;www.scott...</a>&gt;<p>Alternatively, as a ~5-minute video:<p>• &lt;<a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=fwcKTYvupJw\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=fwcKTYvupJw</a>&gt;<p>See also:<p>• <i>Don’t set goals for yourself—instead, create systems that make it easy for you to succeed</i> &lt;<a href=\"https:&#x2F;&#x2F;qz.com&#x2F;892247&#x2F;dont-set-goals-for-yourself-instead-create-systems-that-make-it-easy-for-you-to-succeed\" rel=\"nofollow\">https:&#x2F;&#x2F;qz.com&#x2F;892247&#x2F;dont-set-goals-for-yourself-instead-cr...</a>&gt; (&lt;<a"
+      },
+      {
+        "by": "bovermyer",
+        "text": "This blog post reminds me heavily of the lifestyle bloggers from the mid-00s.<p>It&#x27;s part self-reflective, part advice, and taken by itself, a helpful read. Who you choose to identify as should drive your daily habits.<p>Maybe it&#x27;s because I tried to be a lifestyle blogger twenty years ago and never could make it work, but this particular type of writing stopped resonating with me.<p>Seeing the same sort of writing, but now with the polished sheen of AI over it, makes me... sad? Tired? I&#x27;m not sure.<p>This is not meant to be an attack on the post. I&#x27;m just reflecting on how my attitude to blog authorship has changed over the decades."
+      },
+      {
+        "by": "bemtevi",
+        "text": "I don&#x27;t really like his approach. It might work for him but it sounds too much like setting a configuration of &#x27;content&#x27;. It&#x27;s still too structured for me. Maybe for some people it works, but for me it doesn&#x27;t at all.<p>I prefer to just trust myself to do what&#x27;s best by just &#x27;free thinking&#x27;. I just enjoy thinking and wondering about things, and sometimes that leads to me doing something about what I&#x27;m thinking.<p>That might eventually lead to my doing stuff and getting stuff done, but not always. Gently I might lead myself into certain directions if I need to. Sometimes in specific instances I might need to complete an objective for the next hour or so, and that&#x27;s fine.<p>But in general in life I don&#x27;t have any &quot;serious&quot; goals. I might state a few for fun here and there, but even if they are important goals, sometimes they "
+      },
+      {
+        "by": "herbertl",
+        "text": "&gt; We tend to set goals which are based not on what we already do, but on what we wish we did.<p>One of the main challenges of goal orientation, and benefits of values orientation, is chasing a distant goal can feel (extremely!) discouraging.Your goal may require you to deal with constant rejection, failures, and other setbacks.<p>There will be many moments when you feel a gap between the reality that you want and the reality you’re living with. In The Happiness Trap, Russ Harris calls this a reality gap. Sometimes, reality gaps can be very large (e.g., skills gap, capital&#x2F;resources, network, etc.) It may take you years or even decades before you navigate your way to the reality you want, which sets you up to achieve your goal.<p>A useful, recoverable way to deal with large reality gaps is to focus on your values.<p>For example, writing a bestselling book is a goal. Being creative"
+      },
+      {
+        "by": "atwrk",
+        "text": "CBT 101. Also very helpful if you have problems with affect (lack of motivation, anxiety, depression, things like that) - make decisions based on what kind of person do you want to be, what you want to stay for, instead of how it feels doing something."
+      },
+      {
+        "by": "Aboutplants",
+        "text": "I think more in terms of Goals vs Expectations where instead of setting goals I have set expectations that I will accomplish. Expectations are what I am capable of accomplishing, either with my current skills or within reach of gaining and applying. Goals are merely wishes of accomplishment.<p>The reason I started thinking this way is I moved from a mid sized metro region at the start of high school to the rural south. In the more urban&#x2F;suburban environment you would ask a high schooler “where are you going to college when you graduate?” but in rural South the question was “what are you thinking about doing when&#x2F;if you graduate?”\nIt’s not that the kids in rural areas were less smart, the smart ones would rise anywhere, it’s just that the expectation wasn’t there to further their opportunities beyond what was expected (high school diploma).<p>This can be applied in your career, "
+      },
+      {
+        "by": "andai",
+        "text": "This article reminded me, I&#x27;ve been wrestling with values lately.<p>For starters what is a value?<p>I&#x27;ve come up with several different categories.<p>- stated preferences: what I say I want (e.g. to run marathons)<p>- revealed preferences: what my behavior consistently produces (e.g. watching Netflix on couch)<p>[ For example, at some point I realized I don&#x27;t actually want to be an artist — <i>way too much work!</i> — I just want people to think I&#x27;m cool and talented. That was a little embarrassing! ]<p>Stated preferences is tricky because there&#x27;s a social dimension to it. (Your actual values may be socially unacceptable. So what you actually value and what you say you value may be different.)<p>But we can simplify it by assuming that you&#x27;re &quot;talking&quot; to yourself, and that you are being completely honest with yourself (zero denial or self-deception"
+      },
+      {
+        "by": "sharadov",
+        "text": "I never set goals in my life, what I always seriously assessed were priorities - they shifted over the decades.<p>In my 20s and early 30s it was work &gt; health &gt; entertainment<p>In my late 30s and early 40s it was family &gt; health &gt; work &gt; entertainment<p>Now in my late 40s it is health &gt; family &gt; work &gt; entertainment"
+      },
+      {
+        "by": "FinnLobsien",
+        "text": "Yesn&#x27;t. Chasing goals you inherited from a self-help book or motivational speaker is less than ideal. Because even if you reach them, you won&#x27;t get the fulfillment you wanted.<p>But I also don&#x27;t buy the &quot;if you&#x27;re drivein by your values, it becomes effortless&quot;. You can define a value like &quot;being present&quot;, and determine that consuming anything content from an infinite feed mediated by a recommendation algorithm goes against that value.<p>Your desire to be present won&#x27;t purge those entrenched habits. It&#x27;s a good idea to implement goals to implement those values.<p>I think the better way to put it is to let your goals flow from your values rather than pursue goals that don&#x27;t correspond to any values.<p>For instance, it&#x27;s easy to import the idea that caring about your health means going to the gym and set goals around that.<p>But ma"
+      },
+      {
+        "by": "thejacenxpress",
+        "text": "Best way I&#x27;ve learned to help others identify their values regardless of where their mind context currently is: Imagine you are at your own funeral. 4 people speak (adjust to your own circumstances). Your spouse, your child(ren), a co-worker, a fellow church member.<p>What would you want each of them to say about you? Were they proud you made so much money? Were they happy you made that business deal? Or were they more proud of you being a great partner, a great parent, a great co-worker, etc"
+      },
+      {
+        "by": "Zambyte",
+        "text": "I had a habit of writing my values in my org roam daily notes - I even had a macro to do it. They would evolve over time. It was nice to track what my values were to align myself to them. I should pick that back up."
+      }
+    ]
+  },
+  "Ty 1.0: Fast Python type checker and language server": {
+    "score": 389,
+    "descendants": 96,
+    "comments": [
+      {
+        "by": "adsharma",
+        "text": "All the people asking for django type checking: there is no free lunch. You have to change how you write Django to be type friendly. Applies to sqlalchemy&#x2F;sqlmodel too.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;adsharma&#x2F;fquery&#x2F;blob&#x2F;main&#x2F;tests&#x2F;django_example_model.py\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;adsharma&#x2F;fquery&#x2F;blob&#x2F;main&#x2F;tests&#x2F;django_ex...</a><p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;adsharma&#x2F;fastapi-shopping&#x2F;blob&#x2F;main&#x2F;src&#x2F;fastapi_shopping&#x2F;models.py\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;adsharma&#x2F;fastapi-shopping&#x2F;blob&#x2F;main&#x2F;src&#x2F;f...</a>"
+      },
+      {
+        "by": "scosman",
+        "text": "We switched from Pyright to Ty during early betas and never looked back. The speed was a clear win, and the few bugs we hit were all resolved. Great work Astral folks."
+      },
+      {
+        "by": "memco",
+        "text": "I&#x27;m excited for this as I think Ty is quite nice to use, but this announcement was hard to appreciate because it feels poorly written.<p>They have benchmark graphs which aren&#x27;t properly labeled; the links (when they exist below) do not give a more full picture (you just have to jump back and forth and try to map the table to the graphs somehow?); and the year-over-year growth chart feels weird. The YoY chart makes me want to know more about why mypy grew 4x from 2025 to 2026 than it makes me feel like Ty has healthy growth. It also is concerning why they chose to emphasize growth of the user base over the actual type checking advantages that Ty gives: especially the advancements 1.0 gives.<p>It&#x27;s a mishmash of information and feels lacking."
+      },
+      {
+        "by": "fishgoesblub",
+        "text": "Curious to see how Ty now compares to Pyrefly in practice. Had to switch from Ty because it was rather poor compared to Pyrefly at the time. A bit spoiled for choice in regards to Python type checkers now."
+      },
+      {
+        "by": "kccqzy",
+        "text": "I’ve given up on typing in Python in the work codebase. My colleagues don’t care about types, use meta programming too much (too many type-changing decorators and meta classes, etc), and I’ve seen as much as 2000 false positives per 10k loc.<p>But even then, when I switched from pyright to ty, I was really amazed at how fast operations like go-to-definition can be. With pyright, the language-server-based go-to-definition is often slower than ripgrep search."
+      },
+      {
+        "by": "dang",
+        "text": "Past related threads. Others?<p><i>Ty – A fast Python type checker, written in Rust</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46100637\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46100637</a> - Nov 2025 (15 comments)<p><i>Pyrefly vs. Ty: Comparing Python&#x27;s two new Rust-based type checkers</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=44107655\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=44107655</a> - May 2025 (160 comments)<p><i>Ty: A fast Python type checker and language server</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=43918484\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=43918484</a> - May 2025 (287 comments)"
+      },
+      {
+        "by": "natsu529",
+        "text": "Congrats on 1.0, this looks really interesting and I&#x27;d like to try it. Does ty have any story for Django &#x2F; DRF yet? I rely on django-stubs and its mypy plugin for models and querysets, so I&#x27;m curious how ty handles that kind of dynamic behavior."
+      },
+      {
+        "by": "chaz6",
+        "text": "Something to note: Ty does not search for modules in the same places that CPython does by default. It will not find modules installed at ~&#x2F;.local&#x2F;lib&#x2F;python{version}&#x2F;site-packages&#x2F;. They insist that you use a venv."
+      },
+      {
+        "by": "wilkystyle",
+        "text": "Congrats to the Astral team! I&#x27;ve been using ty since the alpha days. Was so excited to replace pylsp with it, and it&#x27;s been a mainstay in my arsenal ever since. It&#x27;s gotten so reliable over the past year or so that I forgot it was pre-1.0 software."
+      },
+      {
+        "by": "BewareTheYiga",
+        "text": "Congrats! This is a huge milestone. Out of curiosity, what will it take to get Ruff and UV to 1.0.0?"
+      },
+      {
+        "by": "dkmar",
+        "text": "Can any of the LSPs give type info for tensor methods in pytorch? It has always surprised me that we dont get transcluded documentation for those from their static function counterparts (usually it just says like `See :func: torch.permute` if i hover over `x.permute`)"
+      },
+      {
+        "by": "WD-42",
+        "text": "Congrats to the Ty team. Been using it for a while now.<p>Funnily though I’ve started to care less about typing in Python. Since Rust got good most projects where I’d want strong types I’m not using Python anymore. Python is still great for glue code, as it was intended. Typing helps there if libraries have good support but I find myself writing Python type annotations less now. It’s always been a bit awkward and ugly in Python anyway."
+      },
+      {
+        "by": "sumwise",
+        "text": "Go-to-definition and red squiggles showing up immediately vs. taking 2-3 seconds sounds small on paper, but it completely changes whether people actually keep strict type checking turned on day to day.<p>Once a type checker lags behind your typing, teams quietly start ignoring warnings or slapping type: ignore everywhere just to keep moving. If Ty holds up on big messy codebases with Django&#x2F;Pydantic, that speed jump alone is huge."
+      },
+      {
+        "by": "kstrauser",
+        "text": "I love this… but. My most frequent editor these days is one that only lets me configure one language server per open file, so today I have to choose between a linter or a type checker, but not both at once. I do so which this were a ruff plugin or vice versa."
+      },
+      {
+        "by": "BoumTAC",
+        "text": "Too bad it doesn&#x27;t support Django 6.<p>The real issue is that ty&#x27;s Django support is still early: reverse relations and django-stubs aren&#x27;t supported yet, and django-types is already lagging behind Django 6."
+      }
+    ]
+  },
+  "Advent of Code 2026": {
+    "score": 319,
+    "descendants": 491,
+    "comments": [
+      {
+        "by": "alexfoo",
+        "text": "At a previous company we also used AoC as part of a security exercise.\nIt went something like this:<p>1) Wait until a particularly tricky problem day<p>2) Look for a suitable solution in the appropriate language in the daily solutions thread in Reddit.<p>3) Download and augment the solution with some typical credential stealing code with mild obfuscation (we&#x27;d prepared this bit in advance) that uploads partial credentials (github tokens, kubectl tokens, browser caches, etc) to a seemingly random third party site under our control<p>4) Upload this new code to a seemingly random github repo<p>5) Get our plant to share the link to the repo and say on the internal #programming slack channel: &quot;I saw this solution in _language_ linked on the Reddit sub-thread for today&#x27;s AoC puzzle, it might be useful if you want the correct answer for your input if you&#x27;re having trouble, I"
+      },
+      {
+        "by": "ArcHound",
+        "text": "Please, try and use your brain for AoC. At least once a year, to practice and learn. It&#x27;ll help your skills.<p>Leaderboard is gone, there are no real stakes. You don&#x27;t even have to solve the problem on the day it appears, they&#x27;ll wait.<p>And maybe you rediscover the joy of creating a solution of your own.<p>I&#x27;ve checked some research on this here: <a href=\"https:&#x2F;&#x2F;blog.miloslavhomer.cz&#x2F;use-your-brain-even-if-the-machines-are-better&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.miloslavhomer.cz&#x2F;use-your-brain-even-if-the-mac...</a>"
+      },
+      {
+        "by": "xavdid",
+        "text": "One of my favorites! Eric &amp; co do such a great job putting everything together.<p>For years I&#x27;ve written up a step-by-step guide to how my code works and published to a little side-blog at <a href=\"https:&#x2F;&#x2F;advent-of-code.xavd.id\" rel=\"nofollow\">https:&#x2F;&#x2F;advent-of-code.xavd.id</a>. It dramatically increases the time it takes to complete each day (I spend much more time writing&#x2F;explaining than programming) but I&#x27;ve found the practice really rewarding.<p>I started partly because I wanted to make sure I understand the problems and partly because every solution in the daily Reddit thread is reads like a code golf competition. I get it, people tend to prioritize speed and terseness when solving (leaderboards, etc). But a bunch of inline functions and single letter variables make it really hard to understand their solutions. So in an effort to make somethin"
+      },
+      {
+        "by": "WesleyJohnson",
+        "text": "That took me far longer than it should have. I can&#x27;t believe how rusty I&#x27;ve gotten after relying so heavily on AI for the past 4 to 6 months. Definitely considering 1 or 2 days a week of only hand-rolled code to stay sharp."
+      },
+      {
+        "by": "pprotas",
+        "text": "I did the first level by hand. First time I coded without an AI agent in a year. I even visited Stack Overflow to look up how to sort a list... Feels like the good old times hahah<p>On a serious note, somehow I am happy that I was still able to do it by hand. Brain is not rotten yet! I&#x27;m sure the latter puzzles will destroy me though (but that has always been the case anyways!)"
+      },
+      {
+        "by": "francisofascii",
+        "text": "[delayed]"
+      },
+      {
+        "by": "wkjagt",
+        "text": "Strange feeling that another year went by. AoC 2025 feels like such a short time ago. Reading all the comments here, and in the context of AoC, I am pretty happy that I never really started using AI for anything. For me AoC is as fun as it&#x27;s always been. My only change this year is that I am doing it in C instead of Ruby."
+      },
+      {
+        "by": "fduran",
+        "text": "The Advent of Sysadmin variation: <a href=\"https:&#x2F;&#x2F;sadservers.com&#x2F;advent2026\" rel=\"nofollow\">https:&#x2F;&#x2F;sadservers.com&#x2F;advent2026</a> (free in-browser challenges, no registration needed. Disclaimer: I built this)"
+      },
+      {
+        "by": "fjfaase",
+        "text": "I have made a private leaderboard for people who want to compete in C not using AI or an extensive library. (I am using a small library with a function to parse the input into an array of strings.) You are encouraged to login with github and share your solutions in a github repository. The code to join is: 1563228-d419ba6d<p>I am using literary programming in MarkDown where I use an application to collect C code fragments in one or more MarkDown files and put them in the correct order to be compiled. See: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;FransFaase&#x2F;AdventOfCode2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;FransFaase&#x2F;AdventOfCode2026</a>"
+      },
+      {
+        "by": "tomtom1337",
+        "text": "I was up at 6AM this morning (Norway time zone) and loved doing this again!<p>Thank you to the creator!<p>I always enjoy getting a first solution, then improving it to be more readable, and then being flabbergasted when I look up online how others are solving it.<p>I&#x27;m keen to learn more strong typing languages, open for ideas."
+      },
+      {
+        "by": "tito",
+        "text": "I’m not much of a coder. I’ve tried Advent of Code several years in a row. I never got very far.<p>I have this funny belief that sounds something like this: learning happens fastest when the next adjacent step is within a certain mental distance. Too far and you just get stuck. Too small and well you don’t learn something new.<p>And for me, Advent of Code has simply been too big of a mental leap.<p>This year I’m excited to try it with Claude! An attempt to shrink that mental distance. The risk is it becomes too small and I learn nothing.<p>If there’s others here who want to compare notes on their process or have suggestions I’m all ears."
+      },
+      {
+        "by": "neuwirth",
+        "text": "I&#x27;m doing the puzzles by hand in Haskell this year. Should be fun!"
+      },
+      {
+        "by": "6d65",
+        "text": "This year I&#x27;m doing it in my own programming language in my own IDE written in my own programming language. Just chilling and having fun.<p>Definitely noticing things I have to improve in the language and IDE to make it smoother."
+      },
+      {
+        "by": "diego_sandoval",
+        "text": "&quot;What man of us has never felt, walking through the twilight or writing down a date from his past, that he has lost something infinite?&quot;<p>- Jorge Luis Borges"
+      },
+      {
+        "by": "brightball",
+        "text": "We&#x27;ve done an Advent of Code contest since 2023 to win tickets to the Carolina Code Conference. AI changed the formula a little bit this year so it&#x27;s shifted to more of a personal development exercise since I have no way to regulate it.<p><a href=\"https:&#x2F;&#x2F;blog.carolina.codes&#x2F;p&#x2F;advent-of-code-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.carolina.codes&#x2F;p&#x2F;advent-of-code-2026</a><p>If you want to flex your brain we&#x27;ll be giving away 20 tickets this year."
+      }
+    ]
+  },
+  "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses": {
+    "score": 318,
+    "descendants": 140,
+    "comments": [
+      {
+        "by": "Wowfunhappy",
+        "text": "I find it really weird that Anthropic uses only a five minute cache on the API. Even in the course of active work, many commands—compiling, running tests, etc—take longer than five minutes to complete.<p>I of course don&#x27;t know what it costs Anthropic to keep the cache warm—but since their subscription plans use one hour, Anthropic must have concluded a longer cache is more economical for most users. And there&#x27;s a <i>big</i> difference between one hour and five minutes."
+      },
+      {
+        "by": "Aurornis",
+        "text": "On a subscription plan (not API requests) Claude Code defaults to 1-hour cache duration for the main conversation and 5 minutes for subagents.<p>So if you&#x27;re not paying API rates, you need not worry. You can force the main conversation or subagents to either 5 minute or 1 hour in the Claude settings file if you would like.<p>If you are paying API rates, paying close attention to caching is important. 1 hour is best for sessions where you have to think a lot, examine output, or wait for long builds because 5 minute interruptions are very common. The price premium for 1-hour TTL isn&#x27;t that high over 5-minute, so I use it by default.<p>It&#x27;s also good to get in the habit of doing &#x2F;compact when you know you might be AFK for more than the cache TTL. Doing the &#x2F;compact on a long context conversation after the cache has expired is much more expensive."
+      },
+      {
+        "by": "compiler-guy",
+        "text": "Everything old is new again. Something similar was a time honored technique for getting an OS scheduler to keep a long-running task at interactive priority by writing a character to the console every so often, so it looked like an interactive process.<p>How to defeat these countermeasures used to be covered in os courses. I suspect the llm vendors will adopt similar techniques.<p><a href=\"https:&#x2F;&#x2F;algomaster.io&#x2F;learn&#x2F;operating-systems&#x2F;multilevel-queues-and-mlfq\" rel=\"nofollow\">https:&#x2F;&#x2F;algomaster.io&#x2F;learn&#x2F;operating-systems&#x2F;multilevel-que...</a>"
+      },
+      {
+        "by": "whatifitoldyou",
+        "text": "Is there a pi plugin for resetting the keepalive? Sounds simple enough. From the article:<p>What is a keep-alive ping for prompt caching?\n-\nYou send the last request again with max_tokens set to 0 about every 4.5 minutes. The API reads the cached prefix, returns no output tokens and restarts the cache timer. In our replay, keep-alive pings capped by session depth cut a Claude coding bill by about 8 to 9% net."
+      },
+      {
+        "by": "unleaded",
+        "text": "Why haven&#x27;t the AI companies tried a thing where they send you a [encrypted or whatever] blob of the KV cache to store locally, then you can send it back to them (maybe after they&#x27;ve stored it for a while and it&#x27;s expired) to save them the work of processing it again?"
+      },
+      {
+        "by": "8cvor6j844qw_d6",
+        "text": "If I&#x27;m not mistaken, on subscription plans your main agent defaults to 1 hour cache with subagents spawned by the main session on 5 minute cache timer.<p>Best ensure your subagents avoid getting blocked if there&#x27;s any wait or command that takes more than 5 minute."
+      },
+      {
+        "by": "bensyverson",
+        "text": "Isn&#x27;t Claude Code on a 1hr cache?"
+      },
+      {
+        "by": "theanonymousone",
+        "text": "Where can I find cache &quot;duration&quot; of different providers? I have never seen such information, despite it being a very big deal in cost estimation. Or maybe it&#x27;s dynamic?"
+      },
+      {
+        "by": "extr",
+        "text": "This is obvious if you just put cache timeout in your statusline. If the nature of your work is such that every time you return to the window the 5m cache is expired, bump it up."
+      },
+      {
+        "by": "shllg",
+        "text": "I wrote an article about claude subscription vs. API usage on that 5min ttl topic a couple of days ago: <a href=\"https:&#x2F;&#x2F;hillig.dev&#x2F;blog&#x2F;2026&#x2F;11&#x2F;one-hour-prompt-cache\" rel=\"nofollow\">https:&#x2F;&#x2F;hillig.dev&#x2F;blog&#x2F;2026&#x2F;11&#x2F;one-hour-prompt-cache</a>"
+      },
+      {
+        "by": "rishabhaiover",
+        "text": "This is a big contributor to long-running sessions. I built a small CLI that opens in a tmux popup and shows what my Cursor agents cost: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rishabhBudhouliya&#x2F;tend\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rishabhBudhouliya&#x2F;tend</a>.<p>It uses a ridgeline chart to show how big each chat&#x27;s context has grown and what it&#x27;s spending."
+      },
+      {
+        "by": "CharlieDigital",
+        "text": "I wrote about my experience using Claude Code in a multi-harness setup (e.g. Orca, T3, Herdr, Paseo)[0]: <i>turn your &#x2F;autocompact to 300000</i><p>The problem I found was that in a multi-harness, multi-agent setup, the other workstreams may take over and then it comes back to a CC agent.  Now it&#x27;s no longer in cache and gets the hit of 800k token close to the limit (example).  Burns tokens very, very quickly.<p>NOTE: you have to `&#x2F;autocompact 300000` for every model; the setting is model-by-model.<p>[0] <a href=\"https:&#x2F;&#x2F;chrlschn.dev&#x2F;blog&#x2F;2026&#x2F;10&#x2F;larping-with-agents-and-why-it-works&#x2F;#anthropic-autocompact-configuration\" rel=\"nofollow\">https:&#x2F;&#x2F;chrlschn.dev&#x2F;blog&#x2F;2026&#x2F;10&#x2F;larping-with-agents-and-wh...</a>"
+      },
+      {
+        "by": "kixelated",
+        "text": "scan your transcripts to see if you should change these settings: <a href=\"https:&#x2F;&#x2F;max.kixel.me&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;max.kixel.me&#x2F;</a>"
+      },
+      {
+        "by": "jonenst",
+        "text": "What about using anthropic (or openai) models from other tools? E.g. github copilot or jetbrains junie ?"
+      },
+      {
+        "by": "refulgentis",
+        "text": "These AI written articles are exhaustingly long, and the #s included make it feel very scientific but are one offs for one person.<p>It&#x27;s self-labelled as a 15m read and a human in the loop should recognize it&#x27;s about 3m, tops. Here:<p>LLM API context caches, by default, only last for 5 minutes on Anthropic and 30m on OpenAI.<p>If you use Claude, there&#x27;s an hour cache for 2x the cost of the 5 minute one.<p>If you use OpenAI, there&#x27;s a 12 hour cache for 2.5x the cost of the 30m one.<p>FWIW, it&#x27;s very Chicken Little &#x2F; &quot;the sky is falling!!111!&quot;: the idea is if you walked away for &gt; 5m between every Claude request, re-caching would be 23% of your bill."
+      }
+    ]
+  },
+  "C++ needs to catch up": {
+    "score": 302,
+    "descendants": 324,
+    "comments": [
+      {
+        "by": "teh",
+        "text": "I feel almost every single point in this article. I spent the last 5 years of my life fighting c++ in a finance place. Something that should be a 20 minute job becomes 20 minutes &amp; several hours of cmake because abseil in some deep dependency does c++ version detection and segfaults because std::string_view isn&#x27;t compatible with its own version.<p>What makes this worse in finance is that you sometimes only get a binary library to link against so you have to add another 2 days to run the library in a subprocess with some kind of rpc interface on top because it&#x27;s not link compatible.<p>I can&#x27;t speak to the standardization saga but IMHO that really feels like they are arguing over areas that ultimately should be in libraries and where the exact details don&#x27;t matter that much. There are interesting areas like verification (rust verus e.g.) where c++ contracts might he"
+      },
+      {
+        "by": "zarzavat",
+        "text": "C++ is dying. The only thing keeping it going pre-AI was the large number of experienced C++ developers who had invested decades into learning the language, and I say this as one of those people.<p>AI makes it easier to write new code in Rust, easier to rewrite old code from C++, and easier to exploit C++ code.<p>There&#x27;s no way back for the language, inertia will carry it for the next 10+ years but its eventual irrelevance is a certainty."
+      },
+      {
+        "by": "nly",
+        "text": "C has most of the same problems raised in the article. You&#x27;ll notice there&#x27;s no &quot;C SDK&quot; on all those third party SDK lists either. There&#x27;s no universal package manager for C. No standard library worth a damn.<p>My personal view is APIs and behaviours should be standardized, not libraries. In that respect C++s efforts to figure out universal async I&#x2F;O is a noble one unmatched by other languages. And it&#x27;s a hard problem.<p>That&#x27;s not to say it hasn&#x27;t gone off the rails. The Sender-Receiver model has never &#x27;clicked&#x27; for me. I think the ideas is alien and overly abstract and I&#x27;ve never seen anything elegant fall out of it on a single page. Coroutines on the other hand make sense. The C++ language implementation of them is elegant and versatile.<p>std::execution is a verbose mess.<p>At my employer pretty much all of our code is C++ a"
+      },
+      {
+        "by": "filipdobro",
+        "text": "&gt; Dependency friction in C++ is so punishing that authors advertise “header-only, zero dependencies!”<p>This article kinda sums up all frustrations I have with C++. Vcpkg seemed like a good fix at the time, but it needs so much more improvement and adoption.<p>A lot of good solutions to the raised issues in the article require us to rip the bandaid off, however I believe the community built around C++ has built their systems around the premise that it must remain stable and predictable."
+      },
+      {
+        "by": "Blackthorn",
+        "text": "This is pretty good but I want to take exception with one particular point:<p>&gt; Networking programmers do not want to write thirty sender combinators; like developers in Python, TypeScript, C#, Swift, Kotlin, and Rust, they want to write co_await coroutines with ordinary for loops, if statements, and local variables.<p>I don&#x27;t want to write `co_await` coroutines either! Google&#x27;s fiber solution where it was all transparent without needing special compiler keywords you had to opt into was the best writing experience. It just required syscall wrapping &#x2F; support on the runtime end."
+      },
+      {
+        "by": "Eji1700",
+        "text": "&gt; C++ still owns bare metal, low-latency trading, game engines, GPU inference kernels, and decade-spanning binary ABI stability<p>I wonder how long many of these will last.<p>AI is absolutely a predator to C++ not a benefit as the author notes, at least in my untrained eyes. Any language that gives you consistent “pythonic” standards and compile time “if it compiles it runs” guarantees (or tries to) seems to perform VASTLY better with AI than the ones that can’t.<p>C++ has, as an outsider who’s talked to C&#x2F;C++ coders and written less than 1000 lines, felt like it decided “yeah but if you want fast on bare metal you’ll put up with it” and left it there.<p>Rust was designed to come for that lunch and it sure seems like that time is upon us. I’ve no doubt that the most performant code may still be theirs, but if it’s not on a rocket it’s probably going to be Rust not C++ sooner than"
+      },
+      {
+        "by": "Kuyawa",
+        "text": "&quot;AI Won’t Save C++&quot;<p>No it won&#x27;t. It will bury inefficient languages and raise only those modernly designed for token optimization. Rust isn&#x27;t either but it is the closest. Ask any LLM and it will explain all the parsing pitfalls of Rust and how to improve it. It baffles me why no big tech is working on a new language for the AI era specifically tailored for LLMs<p>There will be one and only one, but it hasn&#x27;t been developed yet. Throw a whole week, some billions of tokens and you would get the perfect language for LLMs"
+      },
+      {
+        "by": "cv5005",
+        "text": "Re missing package manager and easy deps in C++: AI has changed the game.<p>I don&#x27;t even use the standard library (I compile as -ffreestanding) or any general purpose libraries at all, no generic containers or algorithms, everything is tightly generated and bespoke code, which makes it fast and simple. On Windows I don&#x27;t include windows.h, I have the AI generate only the APIs and win32 types I actually use.<p>Having to do lots of grunt work to support multiple platforms? Not an issue, the AI churns through it.<p>C++26 reflection? serde? Who cares, AI can generate all the static type information tables and serialization code you need.<p>The only thing I offload to an actual third party dependency is crypto."
+      },
+      {
+        "by": "giancarlostoro",
+        "text": "I&#x27;m surprised nobody&#x27;s made an &quot;experimental&quot; standards committee for C++ where they can approve features that are being considered for C++ but not fully approved, orgs that build compilers could target approved experimental features, and we can all see what it functions like and looks like ahead of time, once proven, the official committee approves it.<p>I remember that for a long time a lot of Rust projects required the nightly compiler, and it put me off Rust for a long time, but a lot of those features came into the fold and now Rust is very well defined."
+      },
+      {
+        "by": "rbnafo",
+        "text": "One thing open source taught is that you don&#x27;t need ISO committees to produce good, maintainable programming languages. C++ spent too much on bureaucracy and stopped being pragmatical.\nNowadays only existing codebase prevents projects from moving to Rust."
+      },
+      {
+        "by": "gignico",
+        "text": "Those are all the same reasons why I switched to Rust after 20 years of C++. Not the borrow checker, even though it’s fine to have. Pattern matching and ADTs would be also appreciated these days…"
+      },
+      {
+        "by": "marsten",
+        "text": "C++ long ago decided not to touch the packaging problem, and seems intent on sticking with that choice. No doubt they wanted to avoid controversy.<p>In my &quot;what if?&quot; file of hypotheticals, I wonder what would have happened if C++ had gone all in on a Cargo-like dependency manager. Ruffled feathers, pissed people off. As the blogger points out, a lot of committee time spent on `std::` additions could have been avoided if dependency management was easy.<p>The long-term risk for C++ is becoming a maintenance language like Fortran. That happens when it&#x27;s no longer a viable choice for big, new projects. I think C++ is getting close to that line, and has crossed it in several domains. Unfortunately the people making those greenfield decisions – new programmers, startups, entrepreneurs – are not at the table in C++ decisions so they tend to be forgotten."
+      },
+      {
+        "by": "petters",
+        "text": "The author cites articles like <a href=\"https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2505.04254\" rel=\"nofollow\">https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2505.04254</a> from one and a half year ago, using models like GPT 4o and Gemini 1.5 Flash. I think many of the points of the author just aren&#x27;t true. Of course Opus 5.5 and Astra will be able to compile a C++ project!<p>The best research i know on the (admittedly understudied) subject is by Dan Luu: <a href=\"https:&#x2F;&#x2F;danluu.com&#x2F;pl-tokens&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;danluu.com&#x2F;pl-tokens&#x2F;</a> and subsequent articles."
+      },
+      {
+        "by": "torginus",
+        "text": "I work on a C++ project, I use &#x27;vcpkg&#x27; for package management. It can also pin packages by basically git commit versions and similarly to cargo, it&#x27;s source only, though you have to do a lot of CMake busywork to make use of it.<p>Its far less popular, or accepted in the C++ world, and there aren&#x27;t many packages, and lots of stuff isn&#x27;t really packaged.<p>I&#x27;m not going to argue its better than cargo. But afaict it does the job, and fixes what is the biggest achilles heel of c++, and does so without modules."
+      },
+      {
+        "by": "RossBencina",
+        "text": "Definitely agree that the standards committee should stay out of high-level library development and focus on core language features like frame-visible coroutines. Beyond that, I&#x27;m not sure the argument about lack of libraries (if that is even a thing) can be blamed on the standards process, although undoubtedly the ISO structure has its impacts. I think it&#x27;s a broader culture and ecosystem thing: C++ grew up in the world of Bell Labs, and corporate silos that predate modern open-source developer communities. When comparing C++ and Rust the established modes of collaboration, and organizational&#x2F;community responsibility, seem quite different to me."
+      }
+    ]
+  },
+  "Clairic and Clairic-flash are now open-weight": {
+    "score": 300,
+    "descendants": 60,
+    "comments": [
+      {
+        "by": "Koffiepoeder",
+        "text": "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline:<p><pre><code>    0) some preprocessing steps (contrast&#x2F;brightness)\n    1) layout detection by paddle [0]\n    2) layout detection by granite docling heron [1]\n    3) a smart merging algorithm, eg non overlapping surface maximization. Just ask your llm and iterqte a bit.\n    4) Custom models for table areas [3] and text nodes [4]\n    -\n    5) Optional: postprocessing with gemma for structured output\n</code></pre>\nI am now reaching &gt;99% accuracy for invoice and receipt scanning. Even low quality pictures in bad light usually come out fine.<p><pre><code>    0: https:&#x2F;&#x2F;www.paddleocr.ai&#x2F;main&#x2F;en&#x2F;version3.x&#x2F;algorithm&#x2F;PP-StructureV3&#x2F;PP-StructureV3.html\n    1: https:&#x2F;&#x2F;docling-project.github.io&#x2F;docling&#x2F;usage&#x2F;mo"
+      },
+      {
+        "by": "datadrivenangel",
+        "text": "Very excited for Extraction models to catch on, as decision models helped remind developers that not everything needs to be agentic LLM calls."
+      },
+      {
+        "by": "sarkarghya",
+        "text": "Well im a little surprised that it is so cheap.<p>According to the announcement 1080 × 1920 px = 2,042 input tokens and a receipt would just cost $0.00049 @ $0.24 per million. Or like 1000 pages is like $0.49<p>That is like 8x cheaper than something like Mistral OCR 4.1 @ $4 per 1000 pages<p>The benchmarks also look good. have to try it out"
+      },
+      {
+        "by": "kingcauchy",
+        "text": "I’d love to see an moe qwen version or the smaller qwens as the backbone since running it locally would be much nicer with those<p>I’m excited to try this out with an ocr pipeline using a lightweight decision engine (not decision model) to route to either general ocr or know table schema extraction) like in legal where you know evidence might satisfy some schema but other stuff is just pdfs"
+      },
+      {
+        "by": "orbis-tertius",
+        "text": "&gt; For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.<p>I&#x27;ve read this and their previous preview post, but couldn&#x27;t find any information about the forecasting capabilities of these models. Do they explain anywhere what are the forecasts based on? How was the model trained for forecasting? Is it just using whatever pretraining data Qwen3.8b was trained on, or did they run some specific finetuning?"
+      },
+      {
+        "by": "msp26",
+        "text": "I really want to like this but all of my extraction tasks involve extracting a list of (an unknown number of) objects. It doesn&#x27;t seem like clairic can do that?<p>e.g. with their receipt example I&#x27;d like to extract all the unique items with counts + whatever other metadata."
+      },
+      {
+        "by": "nchmy",
+        "text": "I had tried the original clairic preview a few weeks ago. Worked reasonably well, but meaningfully worse than Scaledown, who they benchmarked against here.<p>Just te-ran the basic tests that I had made and it is quite comparable now (both make very few errors). Though flash and full are 2x and 5x  more expensive.<p>I was somewhat off-put by inconsistencies in Scaledown&#x27;s docs and messaging about ZDR (the docs say they send to AWS textract), and their responses in discord and email were slow and lazy. Though they did say that it&#x27;s all in-house now, but still haven&#x27;t updated the docs.<p>It left me uneasy about the whole thing - even questioning the claims, and whether they have SOC II etc...<p>The prices are sufficiently low that I&#x27;m more comfortable going with one of the Clairic models for now."
+      },
+      {
+        "by": "pcthrowaway",
+        "text": "I&#x27;ve tried clairic and find it interesting, but haven&#x27;t yet found a use for it in a workflow (though I&#x27;m keeping it in mind).<p>Unfortunately I&#x27;m woefully under-resourced to self-host even a quantized version yet (though an M-series Max with 32GB of RAM is sufficient for very low-volume uses with clairic-flash or a quantized clairic, and 64GB with Ultra is where you can start looking at low-volume uses with the full model, unquantized)<p>But cloudflare provides limited, free access to clairic via their AI workers service, and the price for using it in excess of the free tier seems pretty reasonable to me."
+      },
+      {
+        "by": "wiradikusuma",
+        "text": "From the model page <a href=\"https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;workers-ai&#x2F;models&#x2F;clairic&#x2F;?cf_page=open-clairic%2F\" rel=\"nofollow\">https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;workers-ai&#x2F;models&#x2F;clairic&#x2F;...</a> it seems it works for predefined templates? I.e. not usable for general-purpose &quot;invoice OCR&quot;?<p>Does anyone know similiar model that works best for general-purpose?"
+      },
+      {
+        "by": "cm2187",
+        "text": "Why not printing the key data from an invoice as a QR code on the invoice instead of this cottage industry of invoice scanning? It seems every company is dealing with the same problem that can be trivially solved at the source (invoice generation)."
+      },
+      {
+        "by": "Havoc",
+        "text": "Well done on Apache license!<p>Bit surprised at the pricing though. More than double Jev?<p>Guessing that&#x27;s because of wider document support?"
+      },
+      {
+        "by": "puppycodes",
+        "text": "keyword stuffing the term &quot;superintelligence&quot; like its gonna catch on is hilarious. Yay for open weights though :)"
+      },
+      {
+        "by": "dsign",
+        "text": "I&#x27;m working on a multi-agent harness that I can use for some esoteric tasks  while hiking, and more extraction models, TTS, voice to text and general intelligence are welcome. So I can go walking and talking to my little team. My only gripe is that the current crop of models can&#x27;t do proper gossip, office drama and politiquing; I just need to hear Neon whispering conspiratorially about how Claude goes to sabotage the kernels when she thinks nobody is looking..."
+      },
+      {
+        "by": "huslage",
+        "text": "The use of the word &quot;superintelligence&quot; is ridiculous. I have no words for this nonsense."
+      },
+      {
+        "by": "soulofmischief",
+        "text": "Using my GPS system to navigate to the nearest ATM machine in order to enter my PIN number on the LCD display and deposit cash so that I can invest in AI superintelligence."
+      }
+    ]
+  }
+}
