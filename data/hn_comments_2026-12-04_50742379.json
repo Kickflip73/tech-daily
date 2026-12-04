@@ -1,0 +1,31 @@
+{
+ "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+ "score": 253,
+ "comments": [
+  {
+   "author": "orlp",
+   "score": 0,
+   "text": "I'm also working on a better compression algorithm. It decompresses up to 6x faster than zstd while having roughly the same compression ratio and compression speed. Especially the latter misa77 suffers on, e.g. zstd -2 compresses at 350 MB&#x2F;s on lzbench on AMD ( https:&#x2F;&#x2F;inikep.github.io&#x2F;lzbench&#x2F; ), while misa77 sits at ~10 MB&#x2F;s for a similar rate. My reference implementation is also written in (almost entirely safe) Rust, which I honestly think is a table-stakes requirement for a new compression algorithm anno 2026. With all the recent attacks on insecure compression implementations I think introducing a new compression algorithm written in a memory-unsafe language is a non-starter. Hoping to have a release-ready version at the end of December, when I have some more time to polish it."
+  },
+  {
+   "author": "weitendorf",
+   "score": 0,
+   "text": "I'm gonna try this later. I just got a 5x (single core, 5MB&#x2F;s) - 10x (dual core 10MB&#x2F;s) speedup on brotli in the last few days. It's been really surprising to realize how much storage and traffic bandwidth is going to waste because of unoptimized transit. brotli -11 is so slow nobody probably uses it right now but at 10x speed it actually becomes pretty ok. It's a more efficient encoding than zstd (and gzip by far) at their max compression settings. Haven't got a writeup yet but: https:&#x2F;&#x2F;claude.ai&#x2F;share&#x2F;0e8bf6c0-6d64-4a34-8f97-37ccbae19732 Brotli&#x2F;zstd are kind of in a class of their own in my view because of their direct browse integration and support. That's why I focused on brotli specifically. Didn't know so many others on hn were also working on this rn. I actually just did it in x86_64 but if you start there it's trivial to wrap that in C&#x2F;Go&#"
+  },
+  {
+   "author": "powturbo",
+   "score": 0,
+   "text": "Daily Multiplatform benchmarks available at: https:&#x2F;&#x2F;github.com&#x2F;powturbo&#x2F;TurboBench&#x2F;blob&#x2F;master&#x2F;turbobenc... mis77, zxc, zstd, minlz, ... TurboBench Compression Benchmark : https:&#x2F;&#x2F;github.com&#x2F;powturbo&#x2F;TurboBench"
+  },
+  {
+   "author": "zX41ZdbW",
+   "score": 0,
+   "text": "Tested it on real datasets: https:&#x2F;&#x2F;github.com&#x2F;ClickHouse&#x2F;ClickHouse&#x2F;pull&#x2F;137004#issueco..."
+  },
+  {
+   "author": "iagiagiag",
+   "score": 0,
+   "text": "Thanks for your work. I have an even more specific need which is to compress billions of very small messages (&lt;200 chars). Zstd is currently giving the best results (ratio ~1:3). Can your algorithm handle that well with a dictionary?"
+  }
+ ]
+}

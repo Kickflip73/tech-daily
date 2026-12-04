@@ -1,0 +1,26 @@
+{
+ "title": "Launching S3 Wormhole",
+ "score": 145,
+ "comments": [
+  {
+   "author": "spense",
+   "score": 0,
+   "text": "warpstream did this to complete with kafka they write to a quorum of S3 express one zones, which improves e2e latency by 4x and is still cheaper if you keep uploads &lt;200kb. above that, S3 standard is cheaper (what wormhole uses). https:&#x2F;&#x2F;www.warpstream.com&#x2F;blog&#x2F;kafka-is-dead-long-live-kafk... https:&#x2F;&#x2F;www.warpstream.com&#x2F;blog&#x2F;warpstream-s3-express-one-zo..."
+  },
+  {
+   "author": "dangoodmanUT",
+   "score": 0,
+   "text": "I’m pretty sure someone makes one of these every few years"
+  },
+  {
+   "author": "datadrivenangel",
+   "score": 0,
+   "text": "Very clever to take advantage of the S3 to EC2 being free within regions."
+  },
+  {
+   "author": "harshaw",
+   "score": 0,
+   "text": "The Cross-AZ charges are a strong moat at AWS. When I was on EFS we naturally had lot's of cross AZ charges because we were replicating erasure-encoded data across 3 AZs. So you would think that because we were in AWS we'd get a better deal on cross AZ charges? Nope. We had internal pricing but AWS networking refused to budge. We could have bought our own fiber and routers for the cost they were charging us for cross-AZ traffic. We ended up doing some tricks to reduce our cross AZ spend. but it was a big part of our cost reduction strategy. We also launched a 1 zone EFS. But yeah - the markup on networking never made any sense except that \"this is where the scrooge mcduck bags of money are located\"."
+  }
+ ]
+}

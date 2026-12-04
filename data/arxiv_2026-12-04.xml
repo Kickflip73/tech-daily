@@ -1,0 +1,3059 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/i8W9i3gsXz/cNsrlEfT+d7M7P8E</id>
+  <title>arXiv Query: search_query=cat:cs.*&amp;id_list=&amp;start=0&amp;max_results=60</title>
+  <updated>2026-12-04T00:08:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.*&amp;start=0&amp;max_results=60&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>60</opensearch:itemsPerPage>
+  <opensearch:totalResults>995222</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04363v1</id>
+    <title>Lightning Context Parallel</title>
+    <updated>2026-12-02T18:59:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.04363v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04363v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream. We present Lightning Context Parallel (LCP), which fuses this communication into a single FlashAttention-4 kernel supporting Ulysses, K/V all-gather, pass-Q, and unified CP algorithms. In each thread block, a warp unused by FlashAttention-4 copies Q, K, and V over NVLink into peer GPUs in the layout attention expects, while the compute warps attend to blocks as they arrive. In algorithms where a GPU computes attention for another GPU's tokens, the kernel writes finished output tiles back to that peer's memory and merges partial outputs in-kernel. This eliminates separate collectives and intermediate layout copies while keeping all streaming multiprocessors dedicated to attention. Across bidirectional, streaming, causal prefill, and chunked prefill workloads on 2, 4, and 8 NVIDIA B200 GPUs, LCP achieves 1.12x, 1.23x, and 1.39x geometric-mean kernel speedups over the fastest of 13 open-source CP libraries. In vLLM-Omni, SGLang, and FastFrames, LCP reduces transformer forward-pass latency by up to 15% on bidirectional video, 28% on streaming video, 35% on image diffusion, and 4-17% on LLM prefill. Project Page: https://a-r-r-o-w.github.io/lightning-context-parallel/</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:56Z</published>
+    <arxiv:comment>Project Page: https://a-r-r-o-w.github.io/lightning-context-parallel/</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Aryan V S</name>
+    </author>
+    <author>
+      <name>Guande He</name>
+    </author>
+    <author>
+      <name>Tianpei Gu</name>
+    </author>
+    <author>
+      <name>Nan Liu</name>
+    </author>
+    <author>
+      <name>Chris Rockwell</name>
+    </author>
+    <author>
+      <name>Yanke Song</name>
+    </author>
+    <author>
+      <name>Xun Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04362v1</id>
+    <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
+    <updated>2026-12-02T18:59:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04362v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04362v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:55Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chengyang Li</name>
+    </author>
+    <author>
+      <name>Bai Xu</name>
+    </author>
+    <author>
+      <name>Chi Su</name>
+    </author>
+    <author>
+      <name>Anqi Li</name>
+    </author>
+    <author>
+      <name>Haowen Sun</name>
+    </author>
+    <author>
+      <name>Kui Wu</name>
+    </author>
+    <author>
+      <name>Li Lin</name>
+    </author>
+    <author>
+      <name>Yiming Shi</name>
+    </author>
+    <author>
+      <name>Jinshan Ren</name>
+    </author>
+    <author>
+      <name>Fengrui Tian</name>
+    </author>
+    <author>
+      <name>Chenhao Li</name>
+    </author>
+    <author>
+      <name>Maximilian Schmitz</name>
+    </author>
+    <author>
+      <name>Zhiyang Dou</name>
+    </author>
+    <author>
+      <name>Zhen Wu</name>
+    </author>
+    <author>
+      <name>Zihan Wang</name>
+    </author>
+    <author>
+      <name>Shuangyu Xie</name>
+    </author>
+    <author>
+      <name>Kaiyuan Chen</name>
+    </author>
+    <author>
+      <name>Yuxin Chen</name>
+    </author>
+    <author>
+      <name>Thomas Tian</name>
+    </author>
+    <author>
+      <name>Boris Ivanovic</name>
+    </author>
+    <author>
+      <name>Yi Ru Wang</name>
+    </author>
+    <author>
+      <name>Kolento Hou</name>
+    </author>
+    <author>
+      <name>Yuxuan Kuang</name>
+    </author>
+    <author>
+      <name>Xiangtong Yao</name>
+    </author>
+    <author>
+      <name>Yi Xie</name>
+    </author>
+    <author>
+      <name>Jiahui Lei</name>
+    </author>
+    <author>
+      <name>Wentao Zhu</name>
+    </author>
+    <author>
+      <name>Yizhou Wang</name>
+    </author>
+    <author>
+      <name>Yueqi Duan</name>
+    </author>
+    <author>
+      <name>Mingsheng Long</name>
+    </author>
+    <author>
+      <name>Mingyu Ding</name>
+    </author>
+    <author>
+      <name>Alois Knoll</name>
+    </author>
+    <author>
+      <name>Jan Peters</name>
+    </author>
+    <author>
+      <name>Danica Kragic</name>
+    </author>
+    <author>
+      <name>Aude Billard</name>
+    </author>
+    <author>
+      <name>Robert Katzschmann</name>
+    </author>
+    <author>
+      <name>Dhruv Shah</name>
+    </author>
+    <author>
+      <name>Wojciech Matusik</name>
+    </author>
+    <author>
+      <name>Marco Pavone</name>
+    </author>
+    <author>
+      <name>Abhishek Gupta</name>
+    </author>
+    <author>
+      <name>Dieter Fox</name>
+    </author>
+    <author>
+      <name>Masayoshi Tomizuka</name>
+    </author>
+    <author>
+      <name>Ken Goldberg</name>
+    </author>
+    <author>
+      <name>Jitendra Malik</name>
+    </author>
+    <author>
+      <name>Zhaoshuo Li</name>
+    </author>
+    <author>
+      <name>C. Karen Liu</name>
+    </author>
+    <author>
+      <name>Jiajun Wu</name>
+    </author>
+    <author>
+      <name>Jianfei Yang</name>
+    </author>
+    <author>
+      <name>Shuran Song</name>
+    </author>
+    <author>
+      <name>Linxi "Jim" Fan</name>
+    </author>
+    <author>
+      <name>Ming-Yu Liu</name>
+    </author>
+    <author>
+      <name>Pieter Abbeel</name>
+    </author>
+    <author>
+      <name>Jialong Wu</name>
+    </author>
+    <author>
+      <name>Fangfu Liu</name>
+    </author>
+    <author>
+      <name>Jiangran Lyu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04361v1</id>
+    <title>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title>
+    <updated>2026-12-02T18:59:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04361v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04361v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load support. Experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two Unitree G1 humanoids, demonstrate the effectiveness of EgoCo without external tracking.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:55Z</published>
+    <arxiv:comment>Preprint; 17 pages, 11 figures, 9 tables (including supplementary material). Project page: https://chloeqxq.github.io/egoco/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Qixin Xiao</name>
+    </author>
+    <author>
+      <name>Zhengjie Xu</name>
+    </author>
+    <author>
+      <name>Ye Li</name>
+    </author>
+    <author>
+      <name>Haochen Liu</name>
+    </author>
+    <author>
+      <name>Stella X. Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04359v1</id>
+    <title>WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</title>
+    <updated>2026-12-02T18:59:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.04359v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04359v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features. We incorporate goal-relative supervision to encourage movement toward the destination, and develop a geometry-guided residual consistency loss to promote coherent visual predictions across viewpoints. We construct a CARLA traversal dataset with aligned RGB, depth, and camera poses, and evaluate video-action coherence by comparing predicted trajectories with motion recovered from generated videos. Experiments on synthetic and unseen real-world benchmarks demonstrate superior performance across most metrics. Our code will be publicly released.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:51Z</published>
+    <arxiv:comment>Project Page : https://cvlab-kaist.github.io/WAMderer/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Siyoon Jin</name>
+    </author>
+    <author>
+      <name>Dahyun Chung</name>
+    </author>
+    <author>
+      <name>Deokhwa Kim</name>
+    </author>
+    <author>
+      <name>Kwonyoung Kim</name>
+    </author>
+    <author>
+      <name>Seungryong Kim</name>
+    </author>
+    <author>
+      <name>Somi Jeong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04358v1</id>
+    <title>SomaWAM: Learning How the Body Meets the World</title>
+    <updated>2026-12-02T18:59:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.04358v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04358v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. Specifically, we first augment video prediction with multi-view 2D skeletal maps that capture whole-body motion and encode joint torques through color. These compact, video-compatible representations expose body dynamics and contact-related actuation cues that are otherwise obscured from the egocentric view. Building on these representations, a coding expert abstracts body-part dynamics into structured, interpretable relation code. This code specifies the interacting body parts and environmental entities, their interaction types, and how these interactions evolve over time. We integrate these video, body representations, relation code, and actions within a unified Mixture-of-Transformers architecture to support coordinated whole-body loco-manipulation. SomaWAM achieves a 96.7% average success rate on SIMPLE benchmark, surpassing the strongest learned baseline and GPT-6 Astra with access to demonstrations by 21.5 and 12.1 percentage points, respectively. Across six real-world tasks on a Unitree G1 humanoid robot, SomaWAM outperforms the strongest baseline by 21.3 points in average progress score, demonstrating robust control. On the Carry Box task, it further demonstrates generalization across background and objects variations.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:51Z</published>
+    <arxiv:comment>33 pages including supplementary material. Project page: https://wang-yinxi.github.io/SomaWAM/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yinxi Wang</name>
+    </author>
+    <author>
+      <name>Yiming Zhang</name>
+    </author>
+    <author>
+      <name>Jiaming Liu</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Zeping Xi</name>
+    </author>
+    <author>
+      <name>Zean Xi</name>
+    </author>
+    <author>
+      <name>Yankai Shu</name>
+    </author>
+    <author>
+      <name>Peiyuan Zhi</name>
+    </author>
+    <author>
+      <name>Zihan Yang</name>
+    </author>
+    <author>
+      <name>Chenyang Gu</name>
+    </author>
+    <author>
+      <name>Sixiang Chen</name>
+    </author>
+    <author>
+      <name>Huajie Tan</name>
+    </author>
+    <author>
+      <name>Shanghang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04360v1</id>
+    <title>AnyH: One Action-Chunking Policy for Any Execution Horizon</title>
+    <updated>2026-12-02T18:59:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.04360v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04360v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range $[2, H_{\max}]$, including off-menu lengths never seen during training. We combine horizon-conditioned prefix learning across a sparse training menu with single-pass flow-map generation that preserves one-step inference at every requested length, and formulate a feasible-horizon deployment interface that separates horizon execution from external horizon selection. Evaluated across three policy backbones (A2A, Consistency Policy, and $π_{0.5}$) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests. Its single-pass generator runs 11-12x faster than ten-step flow sampling, eliminates zero-success regimes across varying conveyor speeds and latencies, and completes 59 of 60 physical trials under injected inference delays.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:51Z</published>
+    <arxiv:comment>12 pages, 5 figures, 10 tables. Project page: https://enderfga.cn/AnyH. Code: https://github.com/Enderfga/AnyH</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Guian Fang</name>
+    </author>
+    <author>
+      <name>Hai Ci</name>
+    </author>
+    <author>
+      <name>Mike Zheng Shou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04357v1</id>
+    <title>Grounded Policy Learning for Computer Use Agents</title>
+    <updated>2026-12-02T18:59:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.04357v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04357v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:45Z</published>
+    <arxiv:comment>23 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Hyunseo Yang</name>
+    </author>
+    <author>
+      <name>Byungwoo Jeon</name>
+    </author>
+    <author>
+      <name>Jinheon Baek</name>
+    </author>
+    <author>
+      <name>Jinwoo Shin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04356v1</id>
+    <title>LoP3R: Long Sequence Panoramic 3D Reconstruction</title>
+    <updated>2026-12-02T18:59:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.04356v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04356v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panorama share an optical center and have fixed relative rotations, or exploit it only before optimization, leaving the poses within each chunk unrefined. We propose LoP3R, which incorporates this panoramic structure into global optimization. Its panoramic pose graph represents each panorama as a single node from which the perspective view poses are derived through fixed rotations, so that the structure holds by construction, while the per-view motion estimates serve as edges that jointly refine camera motion. Experiments on multiple benchmarks show that LoP3R achieves state-of-the-art accuracy with high computational efficiency and consistent gains across reconstruction backbones.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:43Z</published>
+    <arxiv:comment>Project page: https://cvlab-kaist.github.io/LoP3R/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Mungyeom Kim</name>
+    </author>
+    <author>
+      <name>Jahyeok Koo</name>
+    </author>
+    <author>
+      <name>Jongmin Lee</name>
+    </author>
+    <author>
+      <name>Honggyu An</name>
+    </author>
+    <author>
+      <name>Minkyeong Jeon</name>
+    </author>
+    <author>
+      <name>Jaeyeong Kim</name>
+    </author>
+    <author>
+      <name>Wonjun Seong</name>
+    </author>
+    <author>
+      <name>Hyeongbok Kim</name>
+    </author>
+    <author>
+      <name>Seungryong Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04355v1</id>
+    <title>Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation</title>
+    <updated>2026-12-02T18:59:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.04355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Societal and economic decisions are often derived from users' preferences for a set of items. In today's interconnected world, the social connections between users naturally influence the formation of these preferences. In this paper, we explore the problem of effectively promoting a specific product among a set of competing alternatives, using a group of predefined influencers who communicate item rankings across social ties. We tackle several important algorithmic questions related to this problem. First, we show that independent and sequential myopic strategies can be arbitrarily worse than coordinated optimization. Second, we demonstrate the computational hardness of several related problems, whether there is one influencer or multiple. Finally, under mild assumptions, we propose approximation algorithms for determining an approximately optimal strategy for a coalition of influencers. Our results are supported by rigorous mathematical analysis, and validated by experiments on their practical applicability.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:41Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Shahrzad Haddadan</name>
+    </author>
+    <author>
+      <name>Cheng Xin</name>
+    </author>
+    <author>
+      <name>Jie Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04354v1</id>
+    <title>Rover: Interaction-Preserving Video Reshooting</title>
+    <updated>2026-12-02T18:59:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.04354v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04354v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image-to-video generation. The collection covers contact-rich manipulation, fluid motion, deformation, topology changes, articulation, and appearance changes. We combine it with synchronized multi-view and real single-view videos to fine-tune a video diffusion model conditioned on source videos and target-view warps. Blinded four-way human evaluation favors Rover, which receives 71.6% and 63.6% of interaction-fidelity votes on held-out human-object interaction and robotic manipulation videos, respectively. Among the compared methods, Rover also achieves the best source-output consistency (MEt3R) in both domains and the best hand-pose consistency (PA-MPJPE) on human-object videos. These results indicate generalization to robotic manipulation without robot-specific fine-tuning. A controlled, step-matched ablation demonstrates the benefit of ObjAlive for preserving contact and non-rigid dynamics.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:32Z</published>
+    <arxiv:comment>Project page: https://research.nvidia.com/labs/sil/projects/rover/, NVIDIA Technical Report</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Chaoyue Song</name>
+    </author>
+    <author>
+      <name>Tianshi Cao</name>
+    </author>
+    <author>
+      <name>Kangxue Yin</name>
+    </author>
+    <author>
+      <name>Shengyu Huang</name>
+    </author>
+    <author>
+      <name>Tianchang Shen</name>
+    </author>
+    <author>
+      <name>Zan Gojcic</name>
+    </author>
+    <author>
+      <name>Fayao Liu</name>
+    </author>
+    <author>
+      <name>Guosheng Lin</name>
+    </author>
+    <author>
+      <name>Jiawei Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04353v1</id>
+    <title>FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks</title>
+    <updated>2026-12-02T18:59:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.04353v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04353v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key theoretical result, bound backpropagation: the SDP objective has upper and lower bounds that can be propagated backward along the recursive computation graph and depend only on partial variables. Leveraging this property, we decompose the original SDP into a sequence of small subproblems, each minimizing a combination of upper and lower bounds over partial variables. We prove that each subproblem is one-dimensional and convex, enabling fast solution via the secant method. Finally, we present the full FLIP algorithm and its complexity, yielding fast and tight Lipschitz estimation for large feedforward networks. Experiments on both randomly generated and trained networks show that FLIP improves speed and tightness by several orders of magnitude over prior methods, giving the tightest Lipschitz estimates for 100M-parameter networks in seconds. Our code is available at: https://github.com/hongboc616/FLIP.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:21Z</published>
+    <arxiv:comment>23 pages, 8 figures, accepted at NeurIPS 2026 Oral</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hongbo Chen</name>
+    </author>
+    <author>
+      <name>Zihao Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04352v1</id>
+    <title>Praxis-1: From Video Pretraining to Robot Control</title>
+    <updated>2026-12-02T18:59:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.04352v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04352v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, we compare actions read off the true future with actions read off the imagined one on held-out DROID windows. The error is about five times larger with the imagined future, so most of it comes from predicting the future, not from turning it into actions, which points to better video prediction as the source of the next gains. Fine-tunes from later checkpoints of one mid-training run tend to score higher in closed-loop simulation, on a robot seen in mid-training and on one never seen. For the DROID and YAM checkpoints, two joint denoising steps are enough for real-time control on a single GPU. Fine-tuned on DROID, Praxis-1 is the top world action model and the top open-source robot foundation model on NVIDIA's RoboLab-120 leaderboard at the time we published the weights, and it adapts to new robots with a short fine-tune. We release four checkpoints and the code to run, serve, simulate and fine-tune them under the Apache 2.0 license.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:18Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Aarush Gupta</name>
+    </author>
+    <author>
+      <name>Anastasis Germanidis</name>
+    </author>
+    <author>
+      <name>Andy Chen</name>
+    </author>
+    <author>
+      <name>Anton Pankratov</name>
+    </author>
+    <author>
+      <name>Áron Filkey</name>
+    </author>
+    <author>
+      <name>Baptiste Bellot-Gurlet</name>
+    </author>
+    <author>
+      <name>Cindy Wang</name>
+    </author>
+    <author>
+      <name>Cole Garry</name>
+    </author>
+    <author>
+      <name>Daniel Mendelevitch</name>
+    </author>
+    <author>
+      <name>Ethan Rosenthal</name>
+    </author>
+    <author>
+      <name>Georgy Savva</name>
+    </author>
+    <author>
+      <name>Hui Zhang</name>
+    </author>
+    <author>
+      <name>Jill Couser</name>
+    </author>
+    <author>
+      <name>Jimei Yang</name>
+    </author>
+    <author>
+      <name>Kyra Mozley</name>
+    </author>
+    <author>
+      <name>Lucas Kabela</name>
+    </author>
+    <author>
+      <name>Omar El Khalifi</name>
+    </author>
+    <author>
+      <name>Oscar Fossey</name>
+    </author>
+    <author>
+      <name>Pablo Pernías</name>
+    </author>
+    <author>
+      <name>Pedro Gengo</name>
+    </author>
+    <author>
+      <name>Piero Esposito</name>
+    </author>
+    <author>
+      <name>Rik Heijdens</name>
+    </author>
+    <author>
+      <name>Tarek Ayed</name>
+    </author>
+    <author>
+      <name>Thomas Rossi</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <author>
+      <name>Yassine Tahi</name>
+    </author>
+    <author>
+      <name>Ziyi Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04351v1</id>
+    <title>Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy</title>
+    <updated>2026-12-02T18:59:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.04351v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04351v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve individual stars with multiphysics are required. Leveraging exascale systems, we present PHEASANT: star-by-star MW Galaxy simulations including physics across multiple spatiotemporal scales with up to 5.4 trillion particles, $\sim$10,000 times more particles than the state-of-the-art. On Aurora, our code processes 144 billion particles per second using 60,236 GPUs, approximately three times the throughput of a state-of-the-art $N$-body/smoothed particle hydrodynamics simulation, while its gravitational interaction kernel achieved 976~PFLOP/s in FP32. The code is highly portable, achieving 101 billion and 135 billion particles processed per second with 37,908 GPUs on OLCF Frontier and 20,736 GPUs on JSC JUPITER, respectively, while maintaining high kernel performance across Intel, AMD, and NVIDIA GPUs.</summary>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:18Z</published>
+    <arxiv:comment>13 pages, 11 figures, 2 tables, 2026 ACM Gordon Bell Prize Finalist</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.GA"/>
+    <arxiv:journal_ref>SC26: International Conference for High Performance Computing, Networking, Storage and Analysis, 2026</arxiv:journal_ref>
+    <author>
+      <name>Keiya Hirashima</name>
+    </author>
+    <author>
+      <name>Naoto Harada</name>
+    </author>
+    <author>
+      <name>Takayuki R. Saitoh</name>
+    </author>
+    <author>
+      <name>Kentaro Nomura</name>
+    </author>
+    <author>
+      <name>Masaki Iwasawa</name>
+    </author>
+    <author>
+      <name>Dennis Bollweg</name>
+    </author>
+    <author>
+      <name>Kohji Yoshikawa</name>
+    </author>
+    <author>
+      <name>Yohei Miki</name>
+    </author>
+    <author>
+      <name>Tetsuro Asano</name>
+    </author>
+    <author>
+      <name>Yutaka Hirai</name>
+    </author>
+    <author>
+      <name>Takashi Okamoto</name>
+    </author>
+    <author>
+      <name>Kana Moriwaki</name>
+    </author>
+    <author>
+      <name>Junichiro Makino</name>
+    </author>
+    <author>
+      <name>Matthew T. Bettencour</name>
+    </author>
+    <author>
+      <name>Laura Morgenstern</name>
+    </author>
+    <author>
+      <name>Mathis Bode</name>
+    </author>
+    <author>
+      <name>Michiko S. Fujii</name>
+    </author>
+    <arxiv:doi>10.1109/SC51908.2026.00007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SC51908.2026.00007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04350v1</id>
+    <title>ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait</title>
+    <updated>2026-12-02T18:59:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.04350v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04350v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and depth are provided, and budgets omit in-place rotation or planning time. However, in deployment, how a method spends its time matters as much as how it selects views. We introduce ActiveBench, a simulation benchmark with unknown scene bounds, explicit sensing contracts, dynamic distractors and a shared live clock. The world, sensors, and drone remain active during compute, turn, and flight. To show this setting can be solved without privileged inputs, we introduce RAUM, to our knowledge the first RGB-IMU-only active reconstruction reference system that plans while it flies. Across 648 flights with identical compute and time budgets, RAUM achieves the highest average PSNR and scene coverage, despite baselines receiving ground-truth poses and depth. Its thinking overhead is 7-98$\times$ lower than that of the prior methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:14Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Liming Kuang</name>
+    </author>
+    <author>
+      <name>Yordanka Velikova</name>
+    </author>
+    <author>
+      <name>Luca Collorone</name>
+    </author>
+    <author>
+      <name>Arthur Moreau</name>
+    </author>
+    <author>
+      <name>Eduardo Pérez-Pellitero</name>
+    </author>
+    <author>
+      <name>Benjamin Busam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04349v1</id>
+    <title>Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</title>
+    <updated>2026-12-02T18:59:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.04349v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04349v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:03Z</published>
+    <arxiv:comment>Project page: https://cvlab-kaist.github.io/Quartet4D/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Woojeong Jin</name>
+    </author>
+    <author>
+      <name>Ho-Deok Jang</name>
+    </author>
+    <author>
+      <name>Inwoong Lee</name>
+    </author>
+    <author>
+      <name>Taeoh Kim</name>
+    </author>
+    <author>
+      <name>Dongyoon Wee</name>
+    </author>
+    <author>
+      <name>Minho Shim</name>
+    </author>
+    <author>
+      <name>Seungryong Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04348v1</id>
+    <title>Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts</title>
+    <updated>2026-12-02T18:59:02Z</updated>
+    <link href="https://arxiv.org/abs/2612.04348v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04348v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions, and a twelve-period forecasting horizon, considering three neural configurations: DNN- LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA. The initial predictive signal was obtained using Overall Weighted Average (OWA) selection. Performance was assessed using Global Relative Accuracy (GRA), an indicator of agreement between cumulative forecasted and observed demand volumes, together with WAPE and sMAPE. The results showed consolidated descriptive improvements in GRA and statistically significant aggregate reductions in WAPE and sMAPE, although performance varied across demand characteristics. These findings support the potential of DCA as an extensible architecture for refining multi-horizon forecasts. Its design allows predictive signals generated by different forecasting methods to be incorporated through conditioned neural mechanisms and controlled volumetric corrections.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:59:02Z</published>
+    <arxiv:comment>30 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Adolfo Gonzalez</name>
+    </author>
+    <author>
+      <name>Victor Parada</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04347v1</id>
+    <title>TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</title>
+    <updated>2026-12-02T18:58:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.04347v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04347v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:58:20Z</published>
+    <arxiv:comment>Project page: https://aim-uofa.github.io/TTT-Drive/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Duochao Shi</name>
+    </author>
+    <author>
+      <name>Weijie Wang</name>
+    </author>
+    <author>
+      <name>Donny Y. Chen</name>
+    </author>
+    <author>
+      <name>Huanyi Zheng</name>
+    </author>
+    <author>
+      <name>Jia-Wang Bian</name>
+    </author>
+    <author>
+      <name>Bohan Zhuang</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Chunhua Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04338v1</id>
+    <title>SpatialDarwin: Harness Evolution for Spatial Reasoning</title>
+    <updated>2026-12-02T18:55:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.04338v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04338v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition. Across independent runs, the harnesses converge on well-known multi-view procedures and evolved tools echo classical vision, including SIFT matching and optical flow. Starting from a minimal seed harness, our evolved harnesses approach the strongest expert-designed harness on MMSI-Bench (69.3% mean over three runs vs 70.6%) while using more than 12x fewer inference tokens per question. Because it reflects the structure of the problem rather than quirks of a benchmark or model, it transfers zero-shot to five unseen benchmarks and five unseen policies. Project page: [https://spatialdarwin.github.io](https://spatialdarwin.github.io)</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:55:16Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Shwetha Ram</name>
+    </author>
+    <author>
+      <name>Fabian Caba Heilbron</name>
+    </author>
+    <author>
+      <name>Pankaj Nathani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04336v1</id>
+    <title>Inferring cognitive profiles with cognition-conditioned deep inverse planning</title>
+    <updated>2026-12-02T18:54:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.04336v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04336v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in naturalistic tasks, as it requires computing optimal solutions under many different candidate profiles. Our method, cognition-conditioned deep inverse planning (CCDIP), addresses this by training a single hierarchical policy that takes cognitive parameters as input and yields tractable action likelihoods. By inverting this forward model, we can then recover people's subtasking strategies and cognitive profiles from their behavior. In simulation, CCDIP recovers parameters of agents with known profiles. On a new dataset of participants performing a driving task (N = 39, ~345,000 timesteps), CCDIP shows that attentional factors are needed to explain behavior and reveals stable individual differences in cognitive parameters. CCDIP thus offers a route to theory-driven, interpretable cognitive modeling in naturalistic tasks where traditional approaches do not scale.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:54:53Z</published>
+    <arxiv:comment>Under review at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sounak Banerjee</name>
+    </author>
+    <author>
+      <name>Deepak Edakkattil Gopinath</name>
+    </author>
+    <author>
+      <name>Bonnie Yang</name>
+    </author>
+    <author>
+      <name>Emily Sumner</name>
+    </author>
+    <author>
+      <name>Guy Rosman</name>
+    </author>
+    <author>
+      <name>Eugene Vinitsky</name>
+    </author>
+    <author>
+      <name>Mark K Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04334v1</id>
+    <title>Native Autoregressive Few-step Video Diffusion Model</title>
+    <updated>2026-12-02T18:53:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.04334v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04334v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding suboptimal performance. Our method introduces (1) multi-step autoregressive video pretraining with an independent KV writer and Decoupled Muon optimizer for faster convergence and better performance; and (2) Causal Score Distillation (CSD) that removes the need for a bidirectional score model in few-step distillation. For image-to-video generation on UCF-101, our NAR consistently outperforms the bidirectional model by 21.5% and bidirectional-teacher-forcing training by 24.2% in FVD. Evaluated on VBench text-to-video generation, our NAR outperforms Wan2.1-1.3B and MAGI-1-4.5B, and is comparable to Causal Forcing. To the best of our knowledge, we present the first complete native autoregressive video pipeline from pretraining to few-step distillation, achieving high-quality, few-step video generators.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:53:54Z</published>
+    <arxiv:comment>Project page: https://native-ar-video.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Haoyu Wu</name>
+    </author>
+    <author>
+      <name>Weiyang Jin</name>
+    </author>
+    <author>
+      <name>Sijin Chen</name>
+    </author>
+    <author>
+      <name>Jun-hao Zhuang</name>
+    </author>
+    <author>
+      <name>Yaowei Li</name>
+    </author>
+    <author>
+      <name>Zihan Su</name>
+    </author>
+    <author>
+      <name>Songchun Zhang</name>
+    </author>
+    <author>
+      <name>Yuming Li</name>
+    </author>
+    <author>
+      <name>Zeyue Xue</name>
+    </author>
+    <author>
+      <name>Xihui Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04332v1</id>
+    <title>FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration</title>
+    <updated>2026-12-02T18:52:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04332v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04332v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce FlashRetrieve, an exact top-k sparse retrieval engine that adapts efficient query processing techniques for use on GPUs. FlashRetrieve combines (1) dynamic block-max pruning, (2) shared-memory score accumulation, and (3) a global top-k threshold shared across parallel workers. Experiments show that it can perform BM25 retrieval over MS MARCO at 39 μs/query on a single consumer-grade GPU (14x faster than the strongest exact baseline), achieving a throughput of nearly 150k queries/s when queries are batched. We find that it supports other sparse representations (including SPLADE-v3, at 78 μs/query), runs on a variety of GPU architectures and multi-GPU environments, and scales to collections that exceed available GPU memory (64 μs/query over 134M MS MARCO v2 passages, with 1.7 GB of postings offloaded to host memory). Altogether, FlashRetrieve provides faster retrieval results to end users, can handle the deluge of queries issued by agents, and may enable new applications that need top-k sparse dot products. The code is available at: https://github.com/seanmacavaney/flash-retr</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:52:55Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Sean MacAvaney</name>
+    </author>
+    <author>
+      <name>Maik Fröbe</name>
+    </author>
+    <author>
+      <name>Ferdinand Schlatt</name>
+    </author>
+    <author>
+      <name>Antonio Mallia</name>
+    </author>
+    <author>
+      <name>Benno Stein</name>
+    </author>
+    <author>
+      <name>Nicola Tonellotto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04330v1</id>
+    <title>Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation</title>
+    <updated>2026-12-02T18:52:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.04330v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04330v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robot manipulation requires reasoning about the geometry and articulation of a scene, yet the spatial assumptions behind candidate motions are often implicit. We present StageCraft, a training-free agentic framework that makes these assumptions inspectable by rehearsing motions before robot execution. StageCraft iteratively reconstructs a task-relevant articulated 3D scene from RGB views, estimated depth, object masks, camera calibration, and robot state, and uses it as a resettable sandbox. After a failed rehearsal, the agent inspects the failure and revises the action or scene before replanning. Before sending a trajectory to the robot, StageCraft reviews it against task-specific criteria, verifies that the source observation is current, and checks velocity limits. Observations from guarded execution inform the next scene update. Rehearsal and execution evidence guides the retention and refinement of reusable scene assets, articulated models, and skills for recurring tasks. Using depth estimated from RGB by Depth Anything 3, StageCraft succeeds on 21 of 46 benchmark instances (45.65%) across 34 task families and achieves an instance-averaged native terminal score of 54.02/100. Rehearsal accounts for 61.6% of all recorded control steps. Compared with Agent-as-Policy on shared successes, StageCraft uses 55.7% fewer arm-movement commands and 12.0% fewer native steps on memory tasks. Code is available at https://github.com/yy-yi/StageCraft</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:52:12Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yang Yi</name>
+    </author>
+    <author>
+      <name>Heqing Yang</name>
+    </author>
+    <author>
+      <name>Haojun Xu</name>
+    </author>
+    <author>
+      <name>Linjiang Huang</name>
+    </author>
+    <author>
+      <name>Si Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04328v1</id>
+    <title>AfterMath: Predicting 3D World Motion from Human and Robot Actions</title>
+    <updated>2026-12-02T18:50:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.04328v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04328v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX PRO 6000 Blackwell, AfterMath forecasts 21 future frames in one second, with peak GPU memory usage of 8.7 GB. We represent actions through the 3D surface geometry of human hands and robot arms, providing a common geometric input across embodiments. To predict the motion of objects over time, we jointly predict point displacement, velocity, and acceleration, with motion-aware supervision and consistency constraints among these predictions. We evaluate this formulation on human interaction videos and demonstrations from five robot embodiments. On out-of-distribution human evaluations, AfterMath improves dynamics quality (DQS) by 53.3% over state-of-the-art methods. It also reaches comparable dynamics quality with 4.6x fewer training epochs on the human benchmark. Finally, we translate human gestures performed without an object into predicted object trajectories that guide robot execution across five real-world manipulation tasks.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:50:23Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Suyu Ye</name>
+    </author>
+    <author>
+      <name>Yash Jangir</name>
+    </author>
+    <author>
+      <name>Tianmin Shu</name>
+    </author>
+    <author>
+      <name>Homanga Bharadhwaj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04327v1</id>
+    <title>Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks</title>
+    <updated>2026-12-02T18:49:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04327v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04327v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data. In this paper, we propose an Actor-Critic Neural Control Barrier Function (AC-CBF) framework for jointly learning feedback policies and neural CBF certificates that satisfy a subclass of metric temporal logic tasks. We focus on specifications involving the bounded Until operator, where state constraints must be maintained until performance conditions are achieved before a prescribed deadlines,
+  for example, the system must stay in region A during time until region B is reached within a specific time frame. By leveraging the recursive property of the Until operator, we propose a new learning algorithm for a neural barrier critic using a Bellman-style target induced by the logical semantics of the specification. The actor is then optimized to satisfy a discrete-time control barrier condition through the learned critic. We then extend the learning framework to disjunction of metric temporal logic formulas with bounded until operators. Simulation results on holonomic and non-holonomic robotic navigation tasks show that the learned policies satisfy time-constrained goal-reaching objectives while avoiding obstacles. We further visualize the learned barrier functions to illustrate the time-dependent reachability structure captured by the critic.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:49:55Z</published>
+    <arxiv:comment>3 figures,13 pages, actor critic, reinforcement learning, temporal logic, control barrier function, control system</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Shubham Sanjeev Kolhe</name>
+    </author>
+    <author>
+      <name>Jie Fu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04325v1</id>
+    <title>Deterministic vs. randomized query complexity</title>
+    <updated>2026-12-02T18:48:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.04325v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04325v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1989, Nisan proved that every total Boolean function f satisfies D(f) = O(R(f)^3), where D(f) and R(f) denote its deterministic and bounded-error randomized query complexities, respectively. We improve this upper bound to D(f) = O(R(f)^2.943). We obtain this from the degree bound deg(f) = O(R(f)^1.943), where deg(f) is the minimum degree of a real polynomial representing f. This follows from showing that every evasive Boolean function f on n variables (meaning D(f) = n) satisfies R(f) = Omega(n^0.5148), which we prove using a shrinkage lemma for (smoothed) decision-tree depth, analogous to Subbotovskaya's formula-size shrinkage method.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:48:48Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Robin Kothari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04324v1</id>
+    <title>Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching</title>
+    <updated>2026-12-02T18:48:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.04324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable. Our Coverage-Balance Estimator projects both modalities onto one shared dictionary of dynamic semantic atoms and combines a mass gap with a content gap. We instantiate the balance estimator using a lever-inspired formulation in which own-side salience supplies the arm and cross-modal support supplies the force, yielding a statistic that is provably symmetric, approximately scale-invariant, exactly invariant to token duplication, and equal to one only when the two coverage profiles coincide, a property that scalar capacity gaps lack. We then close the loop: a bounded guarded controller supplements the deficient modality from a train-only evidence bank, with proofs of finite termination, monotone descent, coverage-cap feasibility, mass conservation and candidate independence, so supplementation remains candidate-independent and preserves single-pass encoding. Blind human annotation validates the estimator (three-way macro-F1 0.72 vs 0.61 for the strongest learned alternative). CLoSS improves rSum by 6.2/6.1/8.7 on Flickr30K/MSCOCO-1K/MSCOCO-5K over a re-trained matched D2S-VSE baseline, consistent across all five seeds, adds 3.7 points on SugarCrepe, and by design leaves balanced pairs untouched.</summary>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:48:04Z</published>
+    <arxiv:comment>10 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.MM"/>
+    <author>
+      <name>Guangyuan Dong</name>
+    </author>
+    <author>
+      <name>Xuanbo Su</name>
+    </author>
+    <author>
+      <name>Yufei Luo</name>
+    </author>
+    <author>
+      <name>Haodong Jing</name>
+    </author>
+    <author>
+      <name>Jiaye Lin</name>
+    </author>
+    <author>
+      <name>Yuchao Hou</name>
+    </author>
+    <author>
+      <name>Rongchao Zhang</name>
+    </author>
+    <author>
+      <name>Jiaxin Liu</name>
+    </author>
+    <author>
+      <name>Jiayu Fang</name>
+    </author>
+    <author>
+      <name>Yangchen Zeng</name>
+    </author>
+    <author>
+      <name>Xiaojian Lin</name>
+    </author>
+    <author>
+      <name>Shuang Chen</name>
+    </author>
+    <author>
+      <name>Zhen Tian</name>
+    </author>
+    <author>
+      <name>Jiachen Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04323v1</id>
+    <title>Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition</title>
+    <updated>2026-12-02T18:48:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.04323v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04323v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change. We empirically verify TSD across RL pipelines and models up to $\sim$50B parameters, finding it successfully describes measured changes in trait rates. Based on TSD, we predict that increasing RL diversity at fixed compute strengthens the training pressure toward strategies that transfer well across environments, such as reward-seeking, even though the reinforcement within each environment stays the same. TSD holds the potential to serve as a foundation for a principled understanding of RL dynamics that predicts how trait rates change during RL training. However, much work remains to be done: beyond the RL diversity scaling trend, TSD has not resulted in non-trivial discoveries or insights into how RL shapes trait rates. To make ambitious progress on RL dynamics, we invite researchers from a wide range of backgrounds to contribute, both by developing TSD and by exploring other approaches.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:48:01Z</published>
+    <arxiv:comment>100 pages (including references and appendices), 56 figures. Code: https://github.com/ApolloResearch/rl-dynamics Data: https://huggingface.co/collections/apollo-research/rl-dynamics</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Teun van der Weij</name>
+    </author>
+    <author>
+      <name>Paul M. Schindler</name>
+    </author>
+    <author>
+      <name>Joschka Braun</name>
+    </author>
+    <author>
+      <name>Gabriel Wu</name>
+    </author>
+    <author>
+      <name>Richard Qi</name>
+    </author>
+    <author>
+      <name>Buck Shlegeris</name>
+    </author>
+    <author>
+      <name>Alexander Meinke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04322v1</id>
+    <title>What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA</title>
+    <updated>2026-12-02T18:47:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.04322v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04322v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy. We find that what a judge sees can change the construct it measures. When the stated answer is visible, a question intended to measure whether the context determines a unique answer also discriminates correct from wrong answers; for the larger tested judges, its normalized wrong-answer discrimination reaches 94-99% of the support question's. Rewording the instruction reduces this effect little, whereas hiding the answer eliminates pairwise discrimination by construction while preserving substantial variation in determinacy scores. We then examine unanimous model-reference disagreements, which agreement-based checks cannot distinguish by definition. On these items, each of four judges, including the generating model judging itself, separates correct from disagreeing items better when scoring the verified reference answer (AUROC 0.64-0.75; 0.80-0.86 on FinQA) than when scoring the model's answer (0.49-0.62), a paired gap of 0.13-0.17. The judges also side with the model against the reference on largely the same items. These results show that repeatability alone does not establish measurement validity and that the judge's information set should be treated as part of the measurement protocol.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:47:52Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jekaterina Novikova</name>
+    </author>
+    <author>
+      <name>Lovedeep Gondara</name>
+    </author>
+    <author>
+      <name>Sagarika Suresh</name>
+    </author>
+    <author>
+      <name>Jack Ji</name>
+    </author>
+    <author>
+      <name>Jithin Pradeep</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04321v1</id>
+    <title>Unwrite: Deleting Records from Linear Attention Memory without Replay</title>
+    <updated>2026-12-02T18:47:33Z</updated>
+    <link href="https://arxiv.org/abs/2612.04321v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04321v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss the record's effect on later tokens. We propose Unwrite, which addresses both limitations by maintaining the record-free state alongside the model as it reads the text. Specifically, Unwrite runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. This copy reads every later token in the same forward pass as the model and thus captures the record's effect on these tokens. While needing neither the text nor a checkpoint, a single deletion is one addition that equals replay at full rank on purely recurrent models. Empirically, Unwrite matches replay on answers on three linear attention models and removes more of the record's effect than attention masking on a hybrid model. Since its extra work is done during reading, a deletion takes about 1.4 ms and is up to $739\times$ faster than checkpoint replay on Gated DeltaNet 1.3B.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:47:33Z</published>
+    <arxiv:comment>Code: https://github.com/yihao-qiao/Unwrite. Project page: https://yihao-qiao.github.io/Unwrite</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yihao Qiao</name>
+    </author>
+    <author>
+      <name>Sihao Hu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04319v1</id>
+    <title>Generative Curriculum Learning</title>
+    <updated>2026-12-02T18:46:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.04319v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04319v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative curriculum methods to confirm the inconsistency. We find, for example, that a method that helps by 6 percentage points (pp) on one corpus hurts by the same amount on another, and only uniform sampling is robust to the choice of corpus. This leads us to identify a shortcoming of existing curriculum methods: they take the corpus as given and impose an order over it. We argue that this puts the cart before the horse. An arbitrary corpus that was never designed to be progressive may not contain the material a model needs at each stage or the signals required to create a curriculum. We sidestep this problem by turning to synthetic data, which allows us to write the curriculum directly into the data. We define this as generative curriculum learning. In generative curriculum learning, we specify a progression of stages first, and then generate the data for each stage. We demonstrate its efficacy first in math, in which we rewrite math problems using a curriculum of grade level difficulty for grades 1 through 7. Training in grade order beats uniform sampling of the same data by 3-6 pp on GSM8K and MATH-500 pass@8 at both 0.6B and 1.7B parameters. We find that this holds across domains, from mathematics to code. Our results suggest that generating data with an explicitly designed progression is a promising, underexplored axis for curriculum research in LLM pretraining.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:46:04Z</published>
+    <arxiv:comment>labs.datologyai.com/blog/generative-curriculum-learning</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Animesh Jha</name>
+    </author>
+    <author>
+      <name>Karthik Mohan</name>
+    </author>
+    <author>
+      <name>Haakon Mongstad</name>
+    </author>
+    <author>
+      <name>Maximilian Böther</name>
+    </author>
+    <author>
+      <name>Ties Robroek</name>
+    </author>
+    <author>
+      <name>Ari S. Morcos</name>
+    </author>
+    <author>
+      <name>David J. Schwab</name>
+    </author>
+    <author>
+      <name>Matthew L Leavitt</name>
+    </author>
+    <author>
+      <name>Pratyush Maini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04318v1</id>
+    <title>A Pilot of Robots' Last Exam</title>
+    <updated>2026-12-02T18:43:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.04318v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04318v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Can a robot determine what a job requires, carry it out, and recognize when it is complete? We introduce Robots' Last Exam (RLE), a simulation-based benchmark that tests whether frontier models can apply their knowledge of the physical world to complete workflows in realistic work environments. Even a simple task like making milk tea leaves much of the work implicit. A worker uses the recipe to determine how much tea and syrup to dispense and checks the drink before sealing it for pickup. A robot given the same order must use what it sees in the cup to decide when to move on. RLE connects the physical dynamics of materials, tools, and devices with the logic of each workflow. Each subtask has physical prerequisites and a required outcome. The evolving workspace state therefore serves two purposes. It provides the signals a model needs to choose its next action, and it gives the benchmark a basis for verifying whether the job is complete. We evaluate nine models across eight of the ten pilot workplaces. The best model completes 5 of 16 workflows and 46 of 80 independently initialized subtasks in agent mode, while no model completes a workflow in embodied mode. We invite the community to extend the pilot into Robots' World, a shared benchmark where developers can compare frontier models across a growing range of physical jobs and identify which workflows still pose difficulties before deployment on physical robots. The project website and leaderboard are available at https://robots-last-exam.com/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:43:55Z</published>
+    <arxiv:comment>Project website: https://robots-last-exam.com/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yutao Ouyang</name>
+    </author>
+    <author>
+      <name>Jiajun Liu</name>
+    </author>
+    <author>
+      <name>Zonglin Di</name>
+    </author>
+    <author>
+      <name>Jiahao Zhao</name>
+    </author>
+    <author>
+      <name>Qineng Wang</name>
+    </author>
+    <author>
+      <name>Haozhe Lou</name>
+    </author>
+    <author>
+      <name>Zi Wang</name>
+    </author>
+    <author>
+      <name>Zhen Wu</name>
+    </author>
+    <author>
+      <name>Jiatong Xia</name>
+    </author>
+    <author>
+      <name>Chang Dong</name>
+    </author>
+    <author>
+      <name>Lingqiao Liu</name>
+    </author>
+    <author>
+      <name>Yuxin Zuo</name>
+    </author>
+    <author>
+      <name>Jiankun Zhong</name>
+    </author>
+    <author>
+      <name>Yinhe Wang</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+    <author>
+      <name>Yiyou Sun</name>
+    </author>
+    <author>
+      <name>Wenbo Zhang</name>
+    </author>
+    <author>
+      <name>Mengdi Xu</name>
+    </author>
+    <author>
+      <name>Xiaoyu Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04317v1</id>
+    <title>Output-sensitive Algorithms for Pareto sum</title>
+    <updated>2026-12-02T18:43:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.04317v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04317v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Pareto sum of two sets $A, B \subseteq \mathbb{R}^d$ is the Pareto front of their Minkowski sum $A+B$. It arises frequently when multi-criteria optimization algorithms combine partial solutions and is a major bottleneck in route planning. Recent work has led to a thorough understanding of the two-dimensional case, but beyond it many algorithmic and engineering approaches remain unexplored. In particular, already in three dimensions no algorithm is known that avoids both computing and storing all of $A+B$.
+  We fill this gap for every fixed dimension $d \geq 3$ with three new algorithms: Sort \&amp; Skip, Spatial Subdivision and Pareto Sum via maximal empty orthants. Sort \&amp; Skip is a very simple algorithm that already achieves output-sensitive space, and the other two are output-sensitive in both time and space.
+  On the engineering side, we show on real-world data that output-sensitivity matters in practice. We implement our algorithms alongside the state of the art and compare them in an extensive experimental study with up to six competing approaches. Sort \&amp; Skip consistently outperforms the state of the art on both synthetic and real-world data while guaranteeing output-sensitive space. For small outputs, the other two algorithms turn their output-sensitive running time into speedups of orders of magnitude.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:43:14Z</published>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Geri Gokaj</name>
+    </author>
+    <author>
+      <name>Luzie Marianczuk</name>
+    </author>
+    <author>
+      <name>Carina Truschel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04314v1</id>
+    <title>ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</title>
+    <updated>2026-12-02T18:42:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.04314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present ClarifySDK, a benchmark and development kit for developing and evaluating coding assistants that detect and clarify defective task description by asking questions. ClarifySDK extends popular coding benchmarks such as HumanEval and MBPP with task description variants that omit critical requirements, introduce ambiguities, or contain inconsistent specifications. In addition, we introduce a newly constructed private test set comprising 206 coding tasks and 1,414 task description variants, covering ambiguous, incomplete, contradictory, and combined specifications alongside their related well-specified versions. To resolve these uncertainties, assistants can interact with simulated users by asking clarification questions before producing their implementations. Rather than emphasizing the difficulty of the underlying programming tasks, the benchmark challenges assistants to recognize problematic re- quirements and ask targeted questions that elicit the information needed to produce the intended (correct) implementations. The development kit provides a standardized interactive environment for implementing and evaluating different clarification strate- gies. ClarifySDK evaluates assistants in terms of the functional correctness of their implementations and the efficiency of their clarification interactions. ClarifySDK serves as a benchmark for developing and evaluating clarification-aware assistants that must effectively acquire missing information while successfully accomplishing the target task.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:42:04Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Cedric Richter</name>
+    </author>
+    <author>
+      <name>Joshana Shakya</name>
+    </author>
+    <author>
+      <name>Amal Akli</name>
+    </author>
+    <author>
+      <name>Jie JW Wu</name>
+    </author>
+    <author>
+      <name>Mike Papadakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04313v1</id>
+    <title>AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics</title>
+    <updated>2026-12-02T18:41:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.04313v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04313v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural aerodynamic predictors are ranked by whole-surface error. Surface averaging gives small components little weight (error dilution), and force integration cancels opposing local errors (error cancellation). A low global error can therefore conceal poor local predictions. We evaluate nine predictors on each of DrivAerStar and DrivAerML, scoring vehicle components on the original simulation surface and separating drag errors into net, regional, and cellwise levels. Across these evaluations, wheel-pressure root-mean-square error (RMSE) on the median vehicle is 21% to 79% higher than over its whole surface. On DrivAerML, only 4.3% to 17.3% of the cellwise absolute drag error remains in the net drag error. We then use the diagnosed pressure error as a training target. For adapted Transolver and PointNet on 1400 DrivAerStar test vehicles, wheel guidance lowers wheel-pressure error by 2.58% to 2.86% and wheel-force error by 3.68% to 4.97% relative to a control that raises the pressure weight over the whole surface. Force is used only for evaluation in this comparison. We also test wheel guidance on six released architectures and ask whether the predicted wheel-load difference between two similar designs is more accurate. On DrivAerML, the two adapted models reduce wheel-force error using weights selected on DrivAerStar. Regional scores show where errors concentrate, how they enter forces, and whether targeted training corrects them.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:41:56Z</published>
+    <arxiv:comment>56 pages total. Main text has 9 pages, 7 figures, and 2 tables. Code at https://github.com/factnn/AeroPartBench</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Peiyu Zang</name>
+    </author>
+    <author>
+      <name>Chenheng Xu</name>
+    </author>
+    <author>
+      <name>Yixin Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04312v1</id>
+    <title>Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind</title>
+    <updated>2026-12-02T18:41:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.04312v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04312v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit Agency: a generative-AI system quietly steers conceptual production while creators' confidence in the outcome rises above what independent experts grant it. In an illustrative experiment ("Move 78"; 23 entrants, 14 completers) evaluated by 30 design professionals (118 ratings, 24 concepts), participants reported less ownership of their AI-assisted concepts than of a past personal project (5.35 $\to$ 4.13, p = .021), yet rated those concepts above the panel (AGS = +0.72, p = .004), most robustly on Originality (+1.62, p &lt; .001). The gap was larger for collaborative concepts (+1.48 vs. +0.41, p = .019): self-ratings rose; panel scores did not. On average, 59% of a solo concept's vocabulary appeared only in the AI's responses, against 33% in participants' own prompts; similarity between concepts was carried by shared AI vocabulary ($ρ$ = .81; Generative Convergence); and the workshop's stated context barely entered the human-AI exchange (Context Blindness). On the evaluation side, jurors judged AI-generated concept texts human-written, or withheld judgment, in 53.4% of ratings and scored the same concept about one point higher when they believed it human-written (d = 0.66, p = .001; Counterfeit Assessment). Deception thus operates on both sides of the artifact with an inverted locus of unawareness: creators sense that the language is not fully theirs but not that their judgment is miscalibrated; assessors, unable to discern provenance, misprice the work. We argue for "productive struggle" in production and provenance transparency in assessment.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:41:52Z</published>
+    <arxiv:comment>36 pages, 7 figures plus a graphical abstract; includes a supplementary statistical appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Mauricio Manhaes</name>
+    </author>
+    <author>
+      <name>Christine Miller</name>
+    </author>
+    <author>
+      <name>Nicholas Schroeder</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04311v1</id>
+    <title>Grab, Drop, Glue: Formalizing Deep Learning's Data Flows</title>
+    <updated>2026-12-02T18:41:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.04311v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04311v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Functions are broadcast over additional axes, load parameters, save values for backpropagation, and in some cases have random aspects and are hence better described as Markov processes. Components are modules, and their composition captures all these dynamics at once. Indeed, models exhibit additional atypical data transfer dynamics, reusing values and even employing LIFO tapes as in UNets. This packaged, heterogeneous, modular form of deep learning components is critical for developing a perspective which captures and optimizes processes such as backpropagation. In this work, we introduce the heterogeneous taped category to capture these dynamics formally, bringing us closer to developing a mathematically tractable form of deep learning models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:41:42Z</published>
+    <arxiv:comment>21 pages, 23 figures. Lean library: https://github.com/mit-zardini-lab/leanncd</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Vincent Abbott</name>
+    </author>
+    <author>
+      <name>Gioele Zardini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04309v1</id>
+    <title>Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface</title>
+    <updated>2026-12-02T18:40:59Z</updated>
+    <link href="https://arxiv.org/abs/2612.04309v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04309v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface. In this paper, we systematically study how the attack surface affects success by delivering the same attack through different surfaces of an agent. We further study whether a chat LLM is vulnerable to such agentic-style multi-surface attacks when provided with a synthetic agentic context payload. Finally, we study what happens when an agent or LLM is attacked through multiple surfaces simultaneously. We evaluate nine common agent attack surfaces across five large language models and four existing benchmarks. Our extensive experiments show that routing the same malicious prompts through a more vulnerable surface can increase the attack success rate (ASR) by up to 100% relative to the baseline surface. We also show that chat LLMs are similarly vulnerable to agentic multi-surface attacks when we use fake agent-like context payloads. We find that attacking multiple surfaces simultaneously can significantly increase the ASR. However, attacking more surfaces does not necessarily yield a higher ASR and can even make an agent more resistant to attacks, as surfaces can interact both positively and negatively. Based on our findings, we propose a novel multi-surface attack (MSA) approach for any agent or chat LLM that can increase the attack success rate by up to 100%. Finally, we release a comprehensive multi-surface attack benchmark constructed by adapting attacks from four existing benchmarks using our methodology.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:40:59Z</published>
+    <arxiv:comment>37 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Md Touhidul Islam</name>
+    </author>
+    <author>
+      <name>Khan Thamid Hasan</name>
+    </author>
+    <author>
+      <name>Md Shah Imran Shovon</name>
+    </author>
+    <author>
+      <name>Alaena Jayden Flores</name>
+    </author>
+    <author>
+      <name>Mark Tehranipoor</name>
+    </author>
+    <author>
+      <name>Farimah Farahmandi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04304v1</id>
+    <title>Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction</title>
+    <updated>2026-12-02T18:38:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.04304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.PE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:38:22Z</published>
+    <arxiv:comment>40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshops: AI for Drug Discovery - Bridging the Translation Gap (AI4DD), and Generative and Experimental Perspectives for Biomolecular Design (GEM)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Saar Shoer</name>
+    </author>
+    <author>
+      <name>Etowah Adams</name>
+    </author>
+    <author>
+      <name>Robert Steele</name>
+    </author>
+    <author>
+      <name>Mohammed AlQuraishi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04296v1</id>
+    <title>NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation</title>
+    <updated>2026-12-02T18:32:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.04296v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04296v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR primitives across various computational environments, (2) implement a toolchain, \NAME, to compile an input NIR graph into a streaming dataflow accelerator optimised for throughput, and (3) evaluate our claimed advantages using the output accelerator targeting a PYNQ-Z2 FPGA. To evaluate the effectiveness of primitive-level verification, we show the discretisation and quantisation effects of our accelerator, which outlines how an accelerator can be verified bottom up. We demonstrate general applicability by successfully compiling a spiking wavelet encoder for the MIT-BIH dataset and a dense network solving MNIST. The wavelet encoder is able to effectively encode a signal from the MIT-BIH dataset at 2,848 samples per second, and the MNIST network compares favourably in performance and utilisation metrics, processing 2.8x more images than Spiker+. This work demonstrates a novel FPGA dataflow compilation using NIR as the input representation, and lays for future NIR iterations.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:32:16Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Michail Rontionov</name>
+    </author>
+    <author>
+      <name>Francisco Ayala Le Brun</name>
+    </author>
+    <author>
+      <name>Nassim Beladel</name>
+    </author>
+    <author>
+      <name>David Thomas</name>
+    </author>
+    <author>
+      <name>Charlotte Frenkel</name>
+    </author>
+    <author>
+      <name>Jens Egholm Pedersen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04294v1</id>
+    <title>Cadence: Regulating the Speculation Externality in LLM Serving</title>
+    <updated>2026-12-02T18:31:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.04294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token per request. Acceptance varies across requests and over time, and requests with too few accepted draft tokens regress, running slower than under AR decoding. In one step with 112 requests, SGLang's default SD (SGL-SD) raises throughput 13% over AR decoding while 26% of requests regress. We introduce Cadence, a per-step controller that caps each request's delay, the time it loses compared with AR steps. Every step generates at least one token per request, so the most a step can add to any request's delay is its latency beyond one AR step, known before drafting. The caps therefore reduce to one allowed step latency, set by the request closest to its cap. Within this limit, an all-or-none floor makes every speculative step verify each request's first draft token whenever there is headroom for one per request. Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest. On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:31:39Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Swapnil Gandhi</name>
+    </author>
+    <author>
+      <name>Christos Kozyrakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04292v1</id>
+    <title>Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning</title>
+    <updated>2026-12-02T18:30:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.04292v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04292v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR), and a cost-weighted decision tree on the IEEE-CIS Fraud Detection dataset. The experiment used 432 features and selected LightGBM from eight configurations by means of two internal temporal training windows. Its Platt calibrator was fitted on early validation data, and the policies were subsequently evaluated, without refitting, on 84,233 later transactions containing 2,960 frauds. BMR achieved the lowest overall cost in all six hypothetical administrative scenarios. With a review cost of 10 USD, it reduced the total cost by 50.16\% relative to the fixed cutoff and captured 77.79\% of the fraudulent amount, while intervening on 7.91\% of legitimate transactions. This economic improvement is explained by the balance between avoided losses and additional reviews, although the probabilistic quality of Platt calibration did not retain on the test set the improvement observed during validation. The findings support an amount-dependent decision rule under the adopted cost matrix, while their scope remains conditioned by the assumption of ideal intervention, the hypothetical administrative costs, and the historical consultation of aggregated labels from the final period.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:30:12Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Milton Alejandro Cuervo Ramirez</name>
+      <arxiv:affiliation>Universidad de Antioquia</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Oswald David Gutierrez Cortina</name>
+      <arxiv:affiliation>Universidad de Antioquia</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Diego Alejandro Rendon Suaza</name>
+      <arxiv:affiliation>Universidad de Antioquia</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Maria Bernarda Salazar Sanchez</name>
+      <arxiv:affiliation>In2Lab, Universidad de Antioquia</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04288v1</id>
+    <title>PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</title>
+    <updated>2026-12-02T18:26:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.04288v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04288v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:26:12Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Sebastian Dick</name>
+    </author>
+    <author>
+      <name>Peter Skopp</name>
+    </author>
+    <author>
+      <name>Alexander G. Donchev</name>
+    </author>
+    <author>
+      <name>Michael Bergdorf</name>
+    </author>
+    <author>
+      <name>Abhijit Raman</name>
+    </author>
+    <author>
+      <name>Simon Axelrod</name>
+    </author>
+    <author>
+      <name>Milena Mathew</name>
+    </author>
+    <author>
+      <name>Mihail Bogojeski</name>
+    </author>
+    <author>
+      <name>Mark A. Moraes</name>
+    </author>
+    <author>
+      <name>David E. Shaw</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04281v1</id>
+    <title>Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula</title>
+    <updated>2026-12-02T18:22:24Z</updated>
+    <link href="https://arxiv.org/abs/2612.04281v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04281v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive variational upper bounds on the free entropy of single-layer neural networks trained on Gaussian inputs, as the number of examples and weights grow in fixed proportion. The bounds cover bounded Lipschitz losses, including nonconvex losses, and hold uniformly over all deterministic weight priors supported on a sphere. By dividing weight space into thin shells, we extend the bounds to product priors and remove the radius cutoff under a tail condition. For Gaussian-mixture classification with convex losses and confined log-concave product priors, the new upper bound matches the lower bound from our August 2026 preprint. This gives an exact formula for the limiting free energy and yields training and test errors under the stated assumptions on the variational optimizers.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:22:24Z</published>
+    <arxiv:comment>40 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Francesco Camilli</name>
+    </author>
+    <author>
+      <name>Pierluigi Contucci</name>
+    </author>
+    <author>
+      <name>Federica Gerace</name>
+    </author>
+    <author>
+      <name>Emanuele Mingione</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04280v1</id>
+    <title>Catalytic P systems with one catalyst are computationally complete</title>
+    <updated>2026-12-02T18:20:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.04280v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04280v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that catalytic P systems with one membrane and a single catalyst, working in the maximally parallel mode and taking results from halting computations, generate every recursively enumerable set of vectors of natural numbers. This settles a question that has been open since two catalysts were shown to suffice, and it refutes the conjecture that one catalyst is not enough. The proof simulates no zero test. It combines a decrement that blocks on an empty counter, in the spirit of the known simulation of partially blind register machines, with two new ingredients. An object with a non-cooperative rule $U \to UV$ emits one object in every step, so a population of such objects adds its own size to a counter in every step. Two populations that are created together and destroyed with a controlled delay yield an exact product of two counter values. Completeness then follows from the theorem of Matiyasevich, Robinson, Davis and Putnam. As a consequence, it is undecidable whether a P system with one catalyst has a halting computation, and one catalyst is the optimal number.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:20:52Z</published>
+    <arxiv:comment>14 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Petr Sosík</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04276v1</id>
+    <title>Characterizations of Sequential Scoring Rules in Rank Aggregation</title>
+    <updated>2026-12-02T18:15:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.04276v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04276v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In rank aggregation, the goal is to combine multiple input rankings into a single output ranking. In computational social choice, this problem is typically modeled via social preference functions (SPFs), which map profiles of strict and complete input rankings to non-empty sets of output rankings. In this paper, we provide axiomatic characterizations of four sequential SPFs, namely Instant Runoff, Sequential Plurality, and their Veto-based analogues. Our characterizations combine relaxations of the axioms that feature in Young's (1988) influential characterization of the Kemeny rule with novel proportionality and stability properties. These ``Kemeny-style'' characterizations of sequential scoring rules show that they are serious alternatives to the Kemeny rule in rank aggregation, as they share a common normative basis while addressing known stability and proportionality failures of the Kemeny rule.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:15:21Z</published>
+    <arxiv:comment>Accepted at AAAI'27</arxiv:comment>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Patrick Lederer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04275v1</id>
+    <title>Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization</title>
+    <updated>2026-12-02T18:15:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.04275v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04275v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:15:21Z</published>
+    <arxiv:comment>22 pages, including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yangchengyu Zhou</name>
+    </author>
+    <author>
+      <name>Yuhang Zhou</name>
+    </author>
+    <author>
+      <name>Lisha Ji</name>
+    </author>
+    <author>
+      <name>Zhiping Wu</name>
+    </author>
+    <author>
+      <name>Wenbin Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04274v1</id>
+    <title>What Survives Preregistered Testing in Multi-Agent Handoffs?</title>
+    <updated>2026-12-02T18:13:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.04274v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04274v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether they return summaries or structured records, and whether the merger rereads the request. No interface effect held up across task sets. Rereading at merge helped Qwen3-8B on the original tasks (+5.6 points, Holm p = 0.028) but not on fresh tasks (+2.4, p = 0.44). Visibility and handoff-form effects varied across three task sets (I^2 = 86% and 87%). Two early effects came from the instrument: empty summaries and an orchestrator that answered instead of delegating. A replication on five new models, including two GPT-6.1 tiers, added equivalence tests. Every interface contrast (visibility, rereading, handoff form) stayed within +/-10 points for the GPT-6.1 tiers, gpt-oss-20b and Gemma-4-12B. Only GLM-4.7-Flash differed, and only where its outputs hit the length limit. A single agent reading the whole request was the cheapest design for every model, never dominated on quality and cost. With GPT-6.1 it cost under a fifth of any parallel design. Builders should start from a single context and test handoff designs on many task sets.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:13:56Z</published>
+    <arxiv:comment>50 pages, 5 figures, 34 tables. Seven preregistered (hash-frozen) layers (v3-v9): two fresh-root replications, a random-effects meta-analysis, and a final replication on five new models, including two GPT-6.1 tiers, with equivalence tests. Exact scoring, no LLM judge</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xiaobo Chen</name>
+    </author>
+    <author>
+      <name>Genliang Zhu</name>
+    </author>
+    <author>
+      <name>Ziyuan Wang</name>
+    </author>
+    <author>
+      <name>Chu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04273v1</id>
+    <title>PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks</title>
+    <updated>2026-12-02T18:13:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.04273v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04273v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated and bursty, and on this task recurrent baselines and autoregressive baselines with weather inputs are often outperformed by a trivial predictor that returns zero on every time step. We propose PRiCE (Persistence and Residual Cluster-Expert), a two-stage architecture that exploits the sensor-network structure of the problem along two complementary directions. An autoregressive backbone for each sensor captures its temporal dynamics, and a gradient-boosted residual regressor pools weather information within behavioral clusters of sensors. The cluster expert is aggregated with the persistence value via a shifted geometric mean, motivated by the heavy-tailed conditional distribution of the outage counts. On Michigan and California outage datasets, PRiCE improves on multiple comparable models on both root-mean-squared error and mean absolute error in every experiment.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:13:48Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shourya Bose</name>
+    </author>
+    <author>
+      <name>Tomas Kaljevic</name>
+    </author>
+    <author>
+      <name>Yu Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04270v1</id>
+    <title>When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization</title>
+    <updated>2026-12-02T18:11:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.04270v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04270v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agent tools built on them. We ask: do these structures help find the functions a fix has to edit? On the 129 public tasks (117 with function-level labels), we compare nine localization methods that need no LLM calls: keyword search, issue-derived seeds, the released call graph, the released embeddings, and Personalized PageRank (PPR) over the released graph and over a richer AST graph we build. Keyword search over code identifiers puts a gold function in the top 5 for 48.7% of tasks. Every fixed PPR variant is worse, at 31.6% to 36.8% (paired exact test, p &lt;= 0.003 in every comparison), even with richer edge types. 47% of tasks are written in plain language, and there the best structural or lexical method reaches only 29.1%. Across all 127 released graphs, connected nodes have near-identical embeddings (mean cosine 0.988) while vector similarity is uncorrelated with code text (r = 0.03), and the similarity tool cannot accept free text. In contrast, embedding the issue text with an off-the-shelf model (EmbeddingGemma-300m) puts a gold file in the top 10 for 96.6% of tasks (keyword search: 83.8%; p = 0.0001), and fusing it with keyword search puts a gold function in the top 10 for 71.8% (keyword search: 54.7%; p &lt; 0.0001). Adding graph diffusion as an extra vote lowers this to 62.4% (p = 0.001). The bottleneck for small local agents on these tasks is semantic matching of plain-language issues, not graph navigation.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:11:35Z</published>
+    <arxiv:comment>7 pages, 4 tables. Code: https://www.kaggle.com/code/ashshaz/gemma-4-code-graph-localization-audit</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Ayesha Shahzad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04264v1</id>
+    <title>This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics</title>
+    <updated>2026-12-02T18:06:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.04264v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04264v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The relative frequencies of a word's senses change over time as a reflex of interactions between them. Although lexical semantic change has been extensively studied from both theoretical and, more recently, computational perspectives, the nature of interactions between individual word senses and how they evolve has not yet been systematically investigated. Here, we model this evolutionary interplay within the framework of Evolutionary Game Theory using replicator dynamics, a system of ordinary differential equations modeling scenarios such as competition, predation, and cooperation, governed by a matrix of interaction coefficients. To estimate these coefficients from empirical data, we employ methodology based on nonlinear least-squares optimization for fitting the evolutionary model to observed trajectories of word-sense frequencies. Our experiments show that cooperation is the most common interaction type for words with two senses, whereas predation dominates among words with three senses. Surprisingly, direct competition is not the prevailing interaction type, despite being one of the most frequently discussed mechanisms in theories of lexical semantic change.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:06:16Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Michal Olbrich</name>
+    </author>
+    <author>
+      <name>Andreas Baumann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04263v1</id>
+    <title>SparkStreamer: A unified acceleration framework for streaming audio-visual generation</title>
+    <updated>2026-12-02T18:04:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.04263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse attention and MXFP8 quantization enter the pipeline as training stages, each placed where streaming makes it learnable, so the released model is the accelerated model. A 20 s rollout generates 22.0x faster than native H3 on four H200 GPUs (33.0 s DiT, 14.6 fps); on four consumer RTX 5090 GPUs without NVLink, a 20 s rollout of the Stage-5 model finishes end to end in 96.62 s (23.3x faster than 50-step native H3 at 2,250 s) with constant per-chunk latency, and a single RTX 5090 runs this full 33B audio-visual model, finishing a 6.6 s request in 126.7 s within 29.1 GiB.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:04:06Z</published>
+    <arxiv:comment>Code is open-sourced at https://github.com/AlibabaResearch/SparkDiffusion. Project page: https://sparkdiffusion-ar.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuxi Liu</name>
+    </author>
+    <author>
+      <name>Zhengyang Huang</name>
+    </author>
+    <author>
+      <name>Haiming Sun</name>
+    </author>
+    <author>
+      <name>Shikun Ruan</name>
+    </author>
+    <author>
+      <name>Tengxu Sun</name>
+    </author>
+    <author>
+      <name>Tianle Liu</name>
+    </author>
+    <author>
+      <name>Baole Ai</name>
+    </author>
+    <author>
+      <name>Ang Wang</name>
+    </author>
+    <author>
+      <name>Haoyu Li</name>
+    </author>
+    <author>
+      <name>Jiamang Wang</name>
+    </author>
+    <author>
+      <name>Lin Qu</name>
+    </author>
+    <author>
+      <name>Yixiang Cai</name>
+    </author>
+    <author>
+      <name>Zekun Zhang</name>
+    </author>
+    <author>
+      <name>Kun Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04261v1</id>
+    <title>OrthoSLAM: Aerial Localization and Mapping without a Surface Model</title>
+    <updated>2026-12-02T18:02:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.04261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:02:56Z</published>
+    <arxiv:comment>Project page with video: https://tum-vision.github.io/OrthoSLAM/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Oussema Dhaouadi</name>
+    </author>
+    <author>
+      <name>Dominik Muhle</name>
+    </author>
+    <author>
+      <name>Nick Alexander Hübner</name>
+    </author>
+    <author>
+      <name>Markus Gross</name>
+    </author>
+    <author>
+      <name>Daniel Cremers</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04258v1</id>
+    <title>Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU</title>
+    <updated>2026-12-02T18:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.04258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast CPU first-stage model catch novel faults from day one while keeping investigator calls low.
+  We present Superlog Photon 1.0 (Photon), a CPU-first log anomaly detection model built for this two-stage triage loop on unseen systems with no offline warm-up. Photon pairs a compact 33.4M-parameter text encoder for zero-shot scoring with lightweight online adaptation from investigator feedback and simple window-level signals.
+  Evaluated online from the first log line across 29.7 million log lines from four unseen systems (BGL, Liberty, Spirit, Thunderbird), with each model trained only on the other three, Photon achieves 0.9894 Mean F1 (0.9871 +/- 0.0018 across 3 seeds), 0.9813 Mean Recall, and 0.23% mean window false discovery rate, at 0.068-0.103 ms per 100-line window on a single CPU core (10x-85x faster than LSTM/MoE baselines). Versus escalating every unseen template to an investigator, Photon cuts calls 39.5x (6,011 to 152, filtering 98.3% of benign templates); versus Claude Opus with verdict caching, it matches F1 (0.9894 vs. 0.9893) with 3.65x fewer investigator calls and 65,700x lower steady-state per-window latency. On identical chronological 50/50 splits, Photon reaches 0.9809 Mean F1 (0.63% FDR) at a 1% query budget and 0.9824 at 2%, outperforming reproduced LogMoE (0.4747 at 1%) and LogAction (0.8568 at 2%), and achieves 0.9800 F1 (0.20% FDR) on the LogAction 20-line BGL split.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:02:05Z</published>
+    <arxiv:comment>8 pages, 4 figures, 5 tables. Code: https://github.com/superloglabs/photon. Model: https://huggingface.co/superloglabs/photon-1.0</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Arseniy Shishaev</name>
+    </author>
+    <author>
+      <name>Nicolò Magnante</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04257v1</id>
+    <title>Crashtral: A Foundation Model for Full-Vehicle Crash Simulation</title>
+    <updated>2026-12-02T18:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.04257v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04257v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds rather than hours would enable engineers to accelerate this development cycle by orders of magnitude. We introduce \emph{Crashtral}, the first foundation model for frontal full-vehicle crash simulation. It generalizes across vehicles and across their variations in shape, materials, and part thicknesses. As with large language models, this generalization is unlocked by data and scale. We train on the largest crash dataset to date, with 55k simulations (40k for pretraining), and find that generalization emerges as the model grows: with enough capacity, a single Crashtral model outperforms per-vehicle specialists at equal compute. Crashtral is based on the \emph{Armadillo} architecture, a novel multi-scale transformer using geodesic patches, which advances the accuracy--compute Pareto frontier beyond previous state-of-the-art architectures. In industrial settings, AI models are limited by data. Each new vehicle or mesh resolution requires new simulations to train on. On meshes ten times finer than in pretraining, close to industrial fidelity, fine-tuning Crashtral reaches 3\% relative error with $18\times$ fewer simulations than training from scratch. The more vehicle designs Crashtral is pretrained on, the more data-efficient fine-tuning becomes, opening a scalable path toward crash simulation models for industrial use.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:02:05Z</published>
+    <arxiv:comment>Webpage: https://mistral.ai/news/mistral-crash-dynamics</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benjamin Holzschuh</name>
+    </author>
+    <author>
+      <name>Cristiana Diaconu</name>
+    </author>
+    <author>
+      <name>Yann Dreze</name>
+    </author>
+    <author>
+      <name>Louis Serrano</name>
+    </author>
+    <author>
+      <name>Maria Marchenko</name>
+    </author>
+    <author>
+      <name>Bernhard Stadlbauer</name>
+    </author>
+    <author>
+      <name>Quercus Hernández</name>
+    </author>
+    <author>
+      <name>Nathan Simpson</name>
+    </author>
+    <author>
+      <name>Léo Cotteleer</name>
+    </author>
+    <author>
+      <name>Colin Bonatti</name>
+    </author>
+    <author>
+      <name>Iván Cuevas Salazar</name>
+    </author>
+    <author>
+      <name>Aaron Abentheuer</name>
+    </author>
+    <author>
+      <name>Dennis Just</name>
+    </author>
+    <author>
+      <name>Félix Chrétien</name>
+    </author>
+    <author>
+      <name>Gabriel Mitchell</name>
+    </author>
+    <author>
+      <name>Hugo Puflett</name>
+    </author>
+    <author>
+      <name>Miks Mikelsons</name>
+    </author>
+    <author>
+      <name>Nikolay Nikolov</name>
+    </author>
+    <author>
+      <name>Sophia Escheu</name>
+    </author>
+    <author>
+      <name>Vedant Gurav</name>
+    </author>
+    <author>
+      <name>Abdelaziz Bounhar</name>
+    </author>
+    <author>
+      <name>Abhijeet Somani</name>
+    </author>
+    <author>
+      <name>Aditi Kabra</name>
+    </author>
+    <author>
+      <name>Adrian Valente</name>
+    </author>
+    <author>
+      <name>Adrien Petralia</name>
+    </author>
+    <author>
+      <name>Adrien Sadé</name>
+    </author>
+    <author>
+      <name>Alan Jeffares</name>
+    </author>
+    <author>
+      <name>Albert Jiang</name>
+    </author>
+    <author>
+      <name>Alberto Bietti</name>
+    </author>
+    <author>
+      <name>Aleksandr Timashov</name>
+    </author>
+    <author>
+      <name>Alexandre Cahill</name>
+    </author>
+    <author>
+      <name>Alexandre Gavaudan</name>
+    </author>
+    <author>
+      <name>Alexandre Laval</name>
+    </author>
+    <author>
+      <name>Alexandre Sablayrolles</name>
+    </author>
+    <author>
+      <name>Alexandros Sanchez Vassopoulos</name>
+    </author>
+    <author>
+      <name>Amelie Heliou</name>
+    </author>
+    <author>
+      <name>Amos You</name>
+    </author>
+    <author>
+      <name>André Jonasson</name>
+    </author>
+    <author>
+      <name>Andreas Fürst</name>
+    </author>
+    <author>
+      <name>Andrew Bai</name>
+    </author>
+    <author>
+      <name>Andrew Zhao</name>
+    </author>
+    <author>
+      <name>Andy Ehrenberg</name>
+    </author>
+    <author>
+      <name>Andy Lo</name>
+    </author>
+    <author>
+      <name>Angele Lenglemetz</name>
+    </author>
+    <author>
+      <name>Anmol Agarwal</name>
+    </author>
+    <author>
+      <name>Antonia Calvi</name>
+    </author>
+    <author>
+      <name>Antonio Tirone</name>
+    </author>
+    <author>
+      <name>Anupriya Singh</name>
+    </author>
+    <author>
+      <name>Arata Suzuki</name>
+    </author>
+    <author>
+      <name>Arjun Majumdar</name>
+    </author>
+    <author>
+      <name>Arthur Fournier</name>
+    </author>
+    <author>
+      <name>Artjom Joosen</name>
+    </author>
+    <author>
+      <name>Ash Kumar</name>
+    </author>
+    <author>
+      <name>Augustin Lombard</name>
+    </author>
+    <author>
+      <name>Avi Sooriyarachchi</name>
+    </author>
+    <author>
+      <name>Aylin Guliz Akkus</name>
+    </author>
+    <author>
+      <name>Aysenur Karaduman Utkur</name>
+    </author>
+    <author>
+      <name>Bachir Djermani</name>
+    </author>
+    <author>
+      <name>Baptiste Bout</name>
+    </author>
+    <author>
+      <name>Baptiste Rozière</name>
+    </author>
+    <author>
+      <name>Barna Pásztor</name>
+    </author>
+    <author>
+      <name>Baudouin De Monicault</name>
+    </author>
+    <author>
+      <name>Benjamin Tibi</name>
+    </author>
+    <author>
+      <name>Benno Stein</name>
+    </author>
+    <author>
+      <name>Bhargavi Bhaskar</name>
+    </author>
+    <author>
+      <name>Binbing Hou</name>
+    </author>
+    <author>
+      <name>Błażej Osiński</name>
+    </author>
+    <author>
+      <name>Boris van Breugel</name>
+    </author>
+    <author>
+      <name>Brennan Sprinkle</name>
+    </author>
+    <author>
+      <name>Camille Le Scao</name>
+    </author>
+    <author>
+      <name>Chaoran Yu</name>
+    </author>
+    <author>
+      <name>Charlotte Cronjäger</name>
+    </author>
+    <author>
+      <name>Chen-Yo Sun</name>
+    </author>
+    <author>
+      <name>Chris Bamford</name>
+    </author>
+    <author>
+      <name>Christian Wallenwein</name>
+    </author>
+    <author>
+      <name>Christophe Renaudin</name>
+    </author>
+    <author>
+      <name>Clémence Lanfranchi</name>
+    </author>
+    <author>
+      <name>Corentin Barreau</name>
+    </author>
+    <author>
+      <name>Corentin Sautier</name>
+    </author>
+    <author>
+      <name>Cyprien Courtot</name>
+    </author>
+    <author>
+      <name>Daniel Lopes</name>
+    </author>
+    <author>
+      <name>Daniel Marczak</name>
+    </author>
+    <author>
+      <name>Darius Dabert</name>
+    </author>
+    <author>
+      <name>David Pohl</name>
+    </author>
+    <author>
+      <name>Diba Hashemi</name>
+    </author>
+    <author>
+      <name>Dylan Rubini</name>
+    </author>
+    <author>
+      <name>Dzmitry Soupel</name>
+    </author>
+    <author>
+      <name>Elizaveta Demyanenko</name>
+    </author>
+    <author>
+      <name>Elliot Chane-Sane</name>
+    </author>
+    <author>
+      <name>Emilien Fugier</name>
+    </author>
+    <author>
+      <name>Emma Bou Hanna</name>
+    </author>
+    <author>
+      <name>Emmanuel Gottlob</name>
+    </author>
+    <author>
+      <name>Erik Aas</name>
+    </author>
+    <author>
+      <name>Etienne Duchesne</name>
+    </author>
+    <author>
+      <name>Etienne Goffinet</name>
+    </author>
+    <author>
+      <name>Fabian Paischer</name>
+    </author>
+    <author>
+      <name>Fabian Schlager</name>
+    </author>
+    <author>
+      <name>Faruk Ahmed</name>
+    </author>
+    <author>
+      <name>Federico Baldassarre</name>
+    </author>
+    <author>
+      <name>Félix Rosseeuw</name>
+    </author>
+    <author>
+      <name>Filip Szatkowski</name>
+    </author>
+    <author>
+      <name>Filippo Vicentini</name>
+    </author>
+    <author>
+      <name>Florian Wiesner</name>
+    </author>
+    <author>
+      <name>Gabrielle Berrada</name>
+    </author>
+    <author>
+      <name>Gaëtan Ecrepont</name>
+    </author>
+    <author>
+      <name>Gaspard Blanchet</name>
+    </author>
+    <author>
+      <name>Gaspard Donada Vidal</name>
+    </author>
+    <author>
+      <name>Gaurav Mahajan</name>
+    </author>
+    <author>
+      <name>Gauthier Guinet</name>
+    </author>
+    <author>
+      <name>Genevieve Hayes</name>
+    </author>
+    <author>
+      <name>George Christoglou</name>
+    </author>
+    <author>
+      <name>Georgii Novikov</name>
+    </author>
+    <author>
+      <name>Giada Pistilli</name>
+    </author>
+    <author>
+      <name>Gonzague de Carpentier</name>
+    </author>
+    <author>
+      <name>Graeme Nail</name>
+    </author>
+    <author>
+      <name>Guillaume Breton</name>
+    </author>
+    <author>
+      <name>Guillaume Kunsch</name>
+    </author>
+    <author>
+      <name>Guillaume Lample</name>
+    </author>
+    <author>
+      <name>Guillaume Martin</name>
+    </author>
+    <author>
+      <name>Guillaume Raille</name>
+    </author>
+    <author>
+      <name>Guillaume Richard</name>
+    </author>
+    <author>
+      <name>Guillem Simeon Miquel</name>
+    </author>
+    <author>
+      <name>Gunjan Dhanuka</name>
+    </author>
+    <author>
+      <name>Gunshi Gupta</name>
+    </author>
+    <author>
+      <name>Hamza Senhaji Rhazi</name>
+    </author>
+    <author>
+      <name>Han Zhou</name>
+    </author>
+    <author>
+      <name>Hédi Hadiji</name>
+    </author>
+    <author>
+      <name>Himanshu Jaju</name>
+    </author>
+    <author>
+      <name>Hope McGovern</name>
+    </author>
+    <author>
+      <name>Hubert de Parseval</name>
+    </author>
+    <author>
+      <name>Hugo Cisneros</name>
+    </author>
+    <author>
+      <name>Hugo Germain</name>
+    </author>
+    <author>
+      <name>Hugo Thimonier</name>
+    </author>
+    <author>
+      <name>Hugo Venturini</name>
+    </author>
+    <author>
+      <name>Iliass Lasri</name>
+    </author>
+    <author>
+      <name>Ilyas Oulkadda</name>
+    </author>
+    <author>
+      <name>Jacques Sun</name>
+    </author>
+    <author>
+      <name>Jade Hardouin</name>
+    </author>
+    <author>
+      <name>Jan Den Uijl</name>
+    </author>
+    <author>
+      <name>Jan Ludziejewski</name>
+    </author>
+    <author>
+      <name>Jason Rute</name>
+    </author>
+    <author>
+      <name>Jean de Becdelièvre</name>
+    </author>
+    <author>
+      <name>Jean-Malo Delignon</name>
+    </author>
+    <author>
+      <name>Jean Quentin</name>
+    </author>
+    <author>
+      <name>Jessica Chudnovsky</name>
+    </author>
+    <author>
+      <name>Jianchao Li</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+    <author>
+      <name>Joachim Studnia</name>
+    </author>
+    <author>
+      <name>Joep Barmentlo</name>
+    </author>
+    <author>
+      <name>John Harvill</name>
+    </author>
+    <author>
+      <name>Jonas Amar</name>
+    </author>
+    <author>
+      <name>Jonas Schweizer</name>
+    </author>
+    <author>
+      <name>Jonathan Roberts</name>
+    </author>
+    <author>
+      <name>Joséphine Delas</name>
+    </author>
+    <author>
+      <name>Josselin Somerville Roberts</name>
+    </author>
+    <author>
+      <name>Jules Depersin</name>
+    </author>
+    <author>
+      <name>Julia Jankowska</name>
+    </author>
+    <author>
+      <name>Julien Denize</name>
+    </author>
+    <author>
+      <name>Julien Tauran</name>
+    </author>
+    <author>
+      <name>Julien Verlaguet</name>
+    </author>
+    <author>
+      <name>Kartik Khandelwal</name>
+    </author>
+    <author>
+      <name>Kathleen Butler</name>
+    </author>
+    <author>
+      <name>Kelvin Ou</name>
+    </author>
+    <author>
+      <name>Keming Yi</name>
+    </author>
+    <author>
+      <name>Khyathi Chandu</name>
+    </author>
+    <author>
+      <name>Kilian Tep</name>
+    </author>
+    <author>
+      <name>Konstantin Mishchenko</name>
+    </author>
+    <author>
+      <name>Kriz Chan</name>
+    </author>
+    <author>
+      <name>Kush Jain</name>
+    </author>
+    <author>
+      <name>Larissa Laich</name>
+    </author>
+    <author>
+      <name>Laura Calem</name>
+    </author>
+    <author>
+      <name>Laurence Aitchison</name>
+    </author>
+    <author>
+      <name>Laurent Callot</name>
+    </author>
+    <author>
+      <name>Laurent Direr</name>
+    </author>
+    <author>
+      <name>Laurent Fainsin</name>
+    </author>
+    <author>
+      <name>Léonard Blier</name>
+    </author>
+    <author>
+      <name>Loic Chadoutaud</name>
+    </author>
+    <author>
+      <name>Loïck Chambon</name>
+    </author>
+    <author>
+      <name>Lorenzo Proietti</name>
+    </author>
+    <author>
+      <name>Louis Faucon</name>
+    </author>
+    <author>
+      <name>Louis Martin</name>
+    </author>
+    <author>
+      <name>Lu Li</name>
+    </author>
+    <author>
+      <name>Luc Boudier</name>
+    </author>
+    <author>
+      <name>Lucas Fernandes Martins</name>
+    </author>
+    <author>
+      <name>Lucas Mebille</name>
+    </author>
+    <author>
+      <name>Lucile Saulnier</name>
+    </author>
+    <author>
+      <name>Ludovic Ho Fuh</name>
+    </author>
+    <author>
+      <name>Luis Montero</name>
+    </author>
+    <author>
+      <name>Łukasz Borchmann</name>
+    </author>
+    <author>
+      <name>Maarten Buyl</name>
+    </author>
+    <author>
+      <name>Malik Hassan Raza</name>
+    </author>
+    <author>
+      <name>Manon Chossegros</name>
+    </author>
+    <author>
+      <name>Marcin Możejko</name>
+    </author>
+    <author>
+      <name>Margaret Jennings</name>
+    </author>
+    <author>
+      <name>Maria Cuder Vera</name>
+    </author>
+    <author>
+      <name>Martin Alexandre</name>
+    </author>
+    <author>
+      <name>Mathieu Poirée</name>
+    </author>
+    <author>
+      <name>Mathieu Schmitt</name>
+    </author>
+    <author>
+      <name>Mathilde Guillaumin</name>
+    </author>
+    <author>
+      <name>Mathis Felardos Saint Jean</name>
+    </author>
+    <author>
+      <name>Matthieu André</name>
+    </author>
+    <author>
+      <name>Matthieu Dinot</name>
+    </author>
+    <author>
+      <name>Matthieu Futeral</name>
+    </author>
+    <author>
+      <name>Mauro Comi</name>
+    </author>
+    <author>
+      <name>Max Mynter</name>
+    </author>
+    <author>
+      <name>Maxim Hugo Berman</name>
+    </author>
+    <author>
+      <name>Maxime Darrin</name>
+    </author>
+    <author>
+      <name>Maxime Louis</name>
+    </author>
+    <author>
+      <name>Maximilian Augustin</name>
+    </author>
+    <author>
+      <name>Maximilian Müller</name>
+    </author>
+    <author>
+      <name>Mehdi Bouaziz</name>
+    </author>
+    <author>
+      <name>Melina Jingting binti Laimon</name>
+    </author>
+    <author>
+      <name>Mert Unsal</name>
+    </author>
+    <author>
+      <name>Mia Chiquier</name>
+    </author>
+    <author>
+      <name>Michael Pilcer</name>
+    </author>
+    <author>
+      <name>Michał Pietruszka</name>
+    </author>
+    <author>
+      <name>Michał Zając</name>
+    </author>
+    <author>
+      <name>Mickaël Seznec</name>
+    </author>
+    <author>
+      <name>Mikhail Biriuchinskii</name>
+    </author>
+    <author>
+      <name>Minh-Quang Pham</name>
+    </author>
+    <author>
+      <name>Minwoo Kang</name>
+    </author>
+    <author>
+      <name>Mircea Lica</name>
+    </author>
+    <author>
+      <name>Morgane Rivière</name>
+    </author>
+    <author>
+      <name>Namit Katariya</name>
+    </author>
+    <author>
+      <name>Nathan Bout</name>
+    </author>
+    <author>
+      <name>Nathan Grinsztajn</name>
+    </author>
+    <author>
+      <name>Neeraj Aggarwal</name>
+    </author>
+    <author>
+      <name>Neil Mallinar</name>
+    </author>
+    <author>
+      <name>Nick Bührer</name>
+    </author>
+    <author>
+      <name>Nicolas Moreau</name>
+    </author>
+    <author>
+      <name>Nicolas Schuhl</name>
+    </author>
+    <author>
+      <name>Nicolò Lucchesi</name>
+    </author>
+    <author>
+      <name>Ola Mysiak</name>
+    </author>
+    <author>
+      <name>Oliver Leicht</name>
+    </author>
+    <author>
+      <name>Olivier Bousquet</name>
+    </author>
+    <author>
+      <name>Olivier Koch</name>
+    </author>
+    <author>
+      <name>Parag Jain</name>
+    </author>
+    <author>
+      <name>Patricia Wang</name>
+    </author>
+    <author>
+      <name>Patrick von Platen</name>
+    </author>
+    <author>
+      <name>Patryk Saffer</name>
+    </author>
+    <author>
+      <name>Paul Jacob</name>
+    </author>
+    <author>
+      <name>Paul Teiletche</name>
+    </author>
+    <author>
+      <name>Paul Wambergue</name>
+    </author>
+    <author>
+      <name>Paula Kurylowicz</name>
+    </author>
+    <author>
+      <name>Pavankumar Reddy Muddireddy</name>
+    </author>
+    <author>
+      <name>Philippe Formont</name>
+    </author>
+    <author>
+      <name>Philippe Pinel</name>
+    </author>
+    <author>
+      <name>Philomène Chagniot</name>
+    </author>
+    <author>
+      <name>Pierre-André Savalle</name>
+    </author>
+    <author>
+      <name>Pierre Stock</name>
+    </author>
+    <author>
+      <name>Piotr Miłoś</name>
+    </author>
+    <author>
+      <name>Poojan Shah</name>
+    </author>
+    <author>
+      <name>Prateek Gupta</name>
+    </author>
+    <author>
+      <name>Pravesh Agrawal</name>
+    </author>
+    <author>
+      <name>Quentin Desreumaux</name>
+    </author>
+    <author>
+      <name>Quentin Selle</name>
+    </author>
+    <author>
+      <name>Quentin Torroba</name>
+    </author>
+    <author>
+      <name>Quentin Wargnier</name>
+    </author>
+    <author>
+      <name>Ram Ramrakhya</name>
+    </author>
+    <author>
+      <name>Randall Isenhour</name>
+    </author>
+    <author>
+      <name>Ranjit Parva</name>
+    </author>
+    <author>
+      <name>Raphaël Balouka</name>
+    </author>
+    <author>
+      <name>Raphael Rialland</name>
+    </author>
+    <author>
+      <name>Raul Perez Pelaez</name>
+    </author>
+    <author>
+      <name>Rémi Delacourt</name>
+    </author>
+    <author>
+      <name>Rishi Shah</name>
+    </author>
+    <author>
+      <name>Rob Romijnders</name>
+    </author>
+    <author>
+      <name>Rohan Shah</name>
+    </author>
+    <author>
+      <name>Rohin Arora</name>
+    </author>
+    <author>
+      <name>Romain Sauvestre</name>
+    </author>
+    <author>
+      <name>Roman Soletskyi</name>
+    </author>
+    <author>
+      <name>Ronan Riochet</name>
+    </author>
+    <author>
+      <name>Rosalie Millner</name>
+    </author>
+    <author>
+      <name>Ruben Ohlsson</name>
+    </author>
+    <author>
+      <name>Rupert Menneer</name>
+    </author>
+    <author>
+      <name>Sagar Vaze</name>
+    </author>
+    <author>
+      <name>Samira Zahidi</name>
+    </author>
+    <author>
+      <name>Samuel Barry</name>
+    </author>
+    <author>
+      <name>Samuel Belkadi</name>
+    </author>
+    <author>
+      <name>Samuel Humeau</name>
+    </author>
+    <author>
+      <name>Samuele Papa</name>
+    </author>
+    <author>
+      <name>Sanchit Gandhi</name>
+    </author>
+    <author>
+      <name>Sandeep Subramanian</name>
+    </author>
+    <author>
+      <name>Sandeep Suresh Cranganore</name>
+    </author>
+    <author>
+      <name>Sarthak Mittal</name>
+    </author>
+    <author>
+      <name>Saskia Marie Adaime</name>
+    </author>
+    <author>
+      <name>Sean Cha</name>
+    </author>
+    <author>
+      <name>Sebastian Kaltenbach</name>
+    </author>
+    <author>
+      <name>Shashwat Verma</name>
+    </author>
+    <author>
+      <name>Sherif Waly</name>
+    </author>
+    <author>
+      <name>Shrimai Prabhumoye</name>
+    </author>
+    <author>
+      <name>Siddhant Ramesh Waghjale</name>
+    </author>
+    <author>
+      <name>Siddharth Gandhi</name>
+    </author>
+    <author>
+      <name>Simon Lepage</name>
+    </author>
+    <author>
+      <name>Siva Reddy Goli</name>
+    </author>
+    <author>
+      <name>Soham Ghosh</name>
+    </author>
+    <author>
+      <name>Sophie Marbach</name>
+    </author>
+    <author>
+      <name>Srijan Mishra</name>
+    </author>
+    <author>
+      <name>Stanislas Lange</name>
+    </author>
+    <author>
+      <name>Steve Hong</name>
+    </author>
+    <author>
+      <name>Sumukh Aithal</name>
+    </author>
+    <author>
+      <name>Szymon Antoniak</name>
+    </author>
+    <author>
+      <name>Tarun Kumar Vangani</name>
+    </author>
+    <author>
+      <name>Teddy Turquet</name>
+    </author>
+    <author>
+      <name>Teven Le Scao</name>
+    </author>
+    <author>
+      <name>Théo Cachet</name>
+    </author>
+    <author>
+      <name>Thibaut Lavril</name>
+    </author>
+    <author>
+      <name>Thomas Chabal</name>
+    </author>
+    <author>
+      <name>Thomas Coste</name>
+    </author>
+    <author>
+      <name>Thomas Defard</name>
+    </author>
+    <author>
+      <name>Thomas Foubert</name>
+    </author>
+    <author>
+      <name>Thomas Loux</name>
+    </author>
+    <author>
+      <name>Thomas Robert</name>
+    </author>
+    <author>
+      <name>Thomas Wang</name>
+    </author>
+    <author>
+      <name>Tim Dockhorn</name>
+    </author>
+    <author>
+      <name>Tim Lawson</name>
+    </author>
+    <author>
+      <name>Tim Wallis</name>
+    </author>
+    <author>
+      <name>Tobias Kronlachner</name>
+    </author>
+    <author>
+      <name>Tom Bewley</name>
+    </author>
+    <author>
+      <name>Tom Edwards</name>
+    </author>
+    <author>
+      <name>Tomas Hodan</name>
+    </author>
+    <author>
+      <name>Triantafyllos Afouras</name>
+    </author>
+    <author>
+      <name>Tuhin Das</name>
+    </author>
+    <author>
+      <name>Tyler Wang</name>
+    </author>
+    <author>
+      <name>Udit Saxena</name>
+    </author>
+    <author>
+      <name>Ulrick Blé</name>
+    </author>
+    <author>
+      <name>Umar Jamil</name>
+    </author>
+    <author>
+      <name>Umberto Tomasini</name>
+    </author>
+    <author>
+      <name>Valentin Macé</name>
+    </author>
+    <author>
+      <name>Van Phung</name>
+    </author>
+    <author>
+      <name>Vibha Masti</name>
+    </author>
+    <author>
+      <name>Victor Jouault</name>
+    </author>
+    <author>
+      <name>Victor Letzelter</name>
+    </author>
+    <author>
+      <name>Victor Paltz</name>
+    </author>
+    <author>
+      <name>Victor Poucheret</name>
+    </author>
+    <author>
+      <name>Vincent Maladière</name>
+    </author>
+    <author>
+      <name>Vincent Pfister</name>
+    </author>
+    <author>
+      <name>Virgile Richard</name>
+    </author>
+    <author>
+      <name>Vladislav Bataev</name>
+    </author>
+    <author>
+      <name>Wassim Bouaziz</name>
+    </author>
+    <author>
+      <name>Wen Ding Li</name>
+    </author>
+    <author>
+      <name>Will Flanagan</name>
+    </author>
+    <author>
+      <name>William Havard</name>
+    </author>
+    <author>
+      <name>William Marshall</name>
+    </author>
+    <author>
+      <name>Witold Jędrzejewski</name>
+    </author>
+    <author>
+      <name>Xing Han Lu</name>
+    </author>
+    <author>
+      <name>Xinghui Li</name>
+    </author>
+    <author>
+      <name>Xingran Guo</name>
+    </author>
+    <author>
+      <name>Xinyu Yang</name>
+    </author>
+    <author>
+      <name>Xuanyu Zhang</name>
+    </author>
+    <author>
+      <name>Yann Viegas</name>
+    </author>
+    <author>
+      <name>Yannic Neuhaus</name>
+    </author>
+    <author>
+      <name>Yassine El Ouahidi</name>
+    </author>
+    <author>
+      <name>Yassine Turki</name>
+    </author>
+    <author>
+      <name>Yassir Bendou</name>
+    </author>
+    <author>
+      <name>Yeajin Ahn</name>
+    </author>
+    <author>
+      <name>Yessin Moakher</name>
+    </author>
+    <author>
+      <name>Yi He</name>
+    </author>
+    <author>
+      <name>Yihan Wang</name>
+    </author>
+    <author>
+      <name>Yimu Pan</name>
+    </author>
+    <author>
+      <name>Yuying Zhu</name>
+    </author>
+    <author>
+      <name>Yves Martin</name>
+    </author>
+    <author>
+      <name>Zaccharie Ramzi</name>
+    </author>
+    <author>
+      <name>Zhenlin Xu</name>
+    </author>
+    <author>
+      <name>Zsófia Csákány</name>
+    </author>
+    <author>
+      <name>Neil Ashton</name>
+    </author>
+    <author>
+      <name>Dominik Nuss</name>
+    </author>
+    <author>
+      <name>Johannes Brandstetter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04249v1</id>
+    <title>Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering</title>
+    <updated>2026-12-02T17:56:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.04249v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04249v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses localization and tracking of an unknown number of moving jammers in urban areas from crowdsourced received signal strength (RSS) measurements, with focus on global navigation satellite system (GNSS) jammers. The problem combines four challenges: superposition of jammer signals at each sensor, signal propagation dominated by street canyons and building shadowing, sparse sensing, and an unknown number of jammers to estimate and associate over time. The proposed track-after-detect system pairs a convolutional detector trained on ray-traced data with a Poisson multi-Bernoulli mixture (PMBM) filter. The former converts each scan of RSS measurements into jammer detections, while the latter produces jammer tracks. Detector and filter interact through a per-detection clutter intensity, learned from the detector confidence or from how well each detection explains the measured RSS field, and both operating points are selected jointly to minimize the generalized optimal subpattern assignment (GOSPA) metric on validation sequences. The proposed method is validated on realistic ray-traced datasets, which show that both detection and GOSPA performance improve compared with the mean-shift multiple-jammer baseline.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:56:32Z</published>
+    <arxiv:comment>13 pages, 4 figures. Submitted to IEEE Transactions on Aerospace and Electronic Systems</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Mariona Jaramillo-Civill</name>
+    </author>
+    <author>
+      <name>Luis González-Gudiño</name>
+    </author>
+    <author>
+      <name>Tales Imbiriba</name>
+    </author>
+    <author>
+      <name>Pau Closas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04245v1</id>
+    <title>Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility</title>
+    <updated>2026-12-02T17:55:42Z</updated>
+    <link href="https://arxiv.org/abs/2612.04245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for sustainable, intermodal mobility options. The developed ML model is able to predict the availability of shared mobility vehicles in a mobility as a service (MaaS) setting, at fine spatial and temporal resolutions to within one or several meters of walking distance. This detailed prediction enables the use in intermodal trip planning, which combines trips between shared vehicles (bikes, e-scooters) and classical means of public transportation, such as buses, trams and trains. For these combinations, the predicted availability of a shared vehicle at downstream legs of the trip is a crucial component in finding reliable combinations.
+  The paper presents the findings of the practical implementation of a system using real available data in the city of Karlsruhe, using this data for ML-based predictions, and using these predictions in intermodal trip planning in the mobile KVV.regiomove routing app. It shows how these ML-based predictions can be trained in a scalable way that enables use by a wide range of operators, how these predictions can be used in intermodal trip planners, and how the GBFS data standard was extended to enable communicating such predictions. Finally, we present the results of a large-scale study on how ML-based predictions can support convenience in the use of intermodal mobility, showing a high overall acceptance of the developed intermodal routing across different user groups.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:55:42Z</published>
+    <arxiv:comment>8 pages, 8 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>12th IEEE International Smart Cities Conference (ISC2) 2026</arxiv:journal_ref>
+    <author>
+      <name>Uwe Zeltmann</name>
+    </author>
+    <author>
+      <name>Bastian Leferink</name>
+    </author>
+    <author>
+      <name>Reinhard Herzog</name>
+    </author>
+    <author>
+      <name>Tanja Plöger</name>
+    </author>
+    <author>
+      <name>Gabriel Wilkes</name>
+    </author>
+    <author>
+      <name>Martin Kagerbauer</name>
+    </author>
+    <author>
+      <name>Juergen Beyerer</name>
+    </author>
+    <author>
+      <name>Jens Ziehn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04244v1</id>
+    <title>Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation</title>
+    <updated>2026-12-02T17:54:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.04244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Video-to-Multimodal-Script, a multimodal understanding task that converts narrative videos into structured scripts with visual evidence. Each script combines scenes, shots, character actions, and speaker-attributed dialogue with character and scene reference images aligned by identity and time. We build MMScriptBench, a human-verified benchmark of 849 instances from 10 works spanning short dramas, comic dramas, and feature films, totaling 24.28 hours, to evaluate content accuracy, grounding, and media evidence quality. We develop a construction pipeline that uses past-episode context and provides supervision for MMScriptor, a model for direct multimodal-script prediction. MMScriptor improves over its Seed-2.0-Lite backbone by 7.43 Overall points. With shared reference media, MMScript-conditioned reconstructions are preferred over those produced using a recent video-to-script baseline in 72.9% of pairwise comparisons. MMScript-derived supervision also improves subject fidelity and motion smoothness in video generation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:54:53Z</published>
+    <arxiv:comment>21 pages, 10 figures, including appendices</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yujiao Shen</name>
+    </author>
+    <author>
+      <name>Yitian Hu</name>
+    </author>
+    <author>
+      <name>Linfan Dai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04240v1</id>
+    <title>An Obstruction-Free Implementation of test-and-set from Registers with Constant Solo Step Complexity</title>
+    <updated>2026-12-02T17:53:10Z</updated>
+    <link href="https://arxiv.org/abs/2612.04240v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04240v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Determining the expected step complexity of Leader Election and test-and-set from read/write registers against a strong adversary is one of the few major open problems in the theory of asynchronous shared memory. All known lower bounds on the step complexity of these problems assume bounded contention and are proved by bounding the length of solo executions. They extend to randomized algorithms because they hold for every outcome of the coin flips: some process takes many steps when it runs alone from the initial configuration. Hence, these bounds hold with probability 1, even against an oblivious adversary.
+  We show that, without restricting contention, no lower bound on the length of solo executions of obstruction-free algorithms can be super-constant, even for solo executions that start from configurations reached by contended executions. Specifically, we give a deterministic obstruction-free Leader Election algorithm from registers in which a process running alone from any reachable configuration terminates within a constant number of steps. The algorithm is a multi-level variant of Lamport's splitter, where two single-bit gates per level coordinate the process that stops at a splitter with the processes that move on to the next level. Our result shows that the contention assumptions in previous lower bounds are necessary, and that any super-constant lower bound for randomized algorithms against a strong adversary must exploit contended executions, not only solo executions.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:53:10Z</published>
+    <arxiv:comment>10 pages, 1 table, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Dan Alistarh</name>
+    </author>
+    <author>
+      <name>Faith Ellen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04238v1</id>
+    <title>IPTCD: A CMOS Image Sensor Architecture for In-Pixel Temporal Change Detection</title>
+    <updated>2026-12-02T17:50:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.04238v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04238v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Detecting temporal changes at the pixel level can reduce unnecessary data movement by identifying changes before complete image information is transferred to downstream processing circuitry. In this work, we present IPTCD, a CMOS image sensor architecture for in-pixel temporal change detection that integrates photodetection, thresholding, state storage, temporal comparison, and event generation within a two-layer pixel structure. We design the pixel-level processing circuitry using 14-nm FinFET devices and evaluate its operation in HSPICE. A vertically integrated two-layer organization separates the sensing and computation functions, resulting in an estimated pixel pitch of 1.38 um x 1.83 um and a geometric fill factor of approximately 38% based on floorplan calculations. For a simulated sensing-cycle duration of 18 us, the average in-pixel processing energy is approximately 78.3 pJ per cycle, with a quiescent power consumption of 42 nW per pixel. Monte Carlo analysis using 10,000 samples shows pixel decision-threshold standard deviations ranging from 10.4 to 20.4 mV under the considered process-variation conditions. These results demonstrate a circuit-level approach to integrating temporal-change detection directly into CMOS image sensors.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:50:09Z</published>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>Md Rahatul Islam Udoy</name>
+    </author>
+    <author>
+      <name>Cagan Ikikardes</name>
+    </author>
+    <author>
+      <name>Sumeet Kumar Gupta</name>
+    </author>
+    <author>
+      <name>Deep Jariwala</name>
+    </author>
+    <author>
+      <name>Ahmedullah Aziz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04234v1</id>
+    <title>Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System</title>
+    <updated>2026-12-02T17:48:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.04234v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04234v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error. Interestingly, many defects fell outside the taxonomy, particularly those involving inconsistent sources of truth and incomplete change propagation. Only a minority of defects were caught by automated tests. These findings highlight gaps in existing approaches to assessing agent written code. This paper provides an initial dataset for benchmarking defect detection using human directed corrections as reference.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T17:48:11Z</published>
+    <arxiv:comment>3 pages, 1 table. APSEC 2026 Poster Track copyrighted</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Ding Lin Lee</name>
+    </author>
+    <author>
+      <name>Jiaxin Dai</name>
+    </author>
+    <author>
+      <name>Ivonne Wijaya</name>
+    </author>
+    <author>
+      <name>Fang Li</name>
+    </author>
+  </entry>
+</feed>

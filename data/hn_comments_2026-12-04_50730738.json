@@ -1,0 +1,46 @@
+{
+ "title": "NSA advises immediate transition to post-quantum cryptography",
+ "score": 2705,
+ "comments": [
+  {
+   "author": "RobinL",
+   "score": 0,
+   "text": "From a separate press release, also dated today: > Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind. https:&#x2F;&#x2F;www.nsa.gov&#x2F;Press-Room&#x2F;Press-Releases-Statements&#x2F;Pre..."
+  },
+  {
+   "author": "eric_trackjs",
+   "score": 0,
+   "text": "I work in certificate lifecycle automation. We deal with hundreds of customers using legacy workloads. Old Palo's, Fortigates, Netscalers, IIS, Cisco (anything), on-prem Exchange, RDS, ADFS. All the things that \"regular\" businesses use to keep their IT running. Many of these tools will only work with RSA 2048 certs. Many of them have terrible upgrade stories. Half can barely be automated as it is, and require heroics to do it. The vendors are woefully behind on supporting modern crypto standards. I honestly don't see any path forward where these important workloads become PQC compliant in the near future. For goodness sake, Microsoft itself is still wildly behind the times with certificate management. I'm glad folks are thinking about this, but here in the real world most IT is still behind the 8-ball when it comes to even automating the certificates they do have."
+  },
+  {
+   "author": "6thbit",
+   "score": 0,
+   "text": "I believe it's best treating this as a where there's smoke there's fire situation. At the same time I don't think they are ringing the bell on an RSA&#x2F;ECDSA breakage. Their language is \"transition\" and \"must prioritize implementation\". Another situation would call for language involving \"must immediately stop\" using non-PQC, and that's not here. NSA pushing for PQC will help in increasing adoption, and will move up the timeline, especially in enterprise service providers. Cloudflare had set a 2029 target for full PQC [0] for example. It's likely that target will now become 2028, but I doubt we'll get there by mid 2027. I'll be interested in reading updates to their roadmap based on this. [0] https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;post-quantum-roadmap&#x2F;"
+  },
+  {
+   "author": "thesz",
+   "score": 0,
+   "text": "From 2015 [1]: In August 2015 the U.S. National Security Agency (NSA) released a major policy statement on the need for post-quantum cryptography (PQC). This announcement will be a great stimulus to the development, standardization, and commercialization of new quantum safe algorithms. However, certain peculiarities in the wording and timing of the statement have puzzled many people and given rise to much speculation concerning the NSA, elliptic curve cryptography (ECC), and quantum-safe cryptography. Our purpose is to attempt to evaluate some of the theories that have been proposed.\" The NSA can break PQC. One theory about the NSA’s motives is based on the observation that most quantum-resistant systems that have been proposed are complicated, have criteria for parameter selection that are not completely clear, and in some cases (such as NTRU) have a history of successful attacks on ear"
+  },
+  {
+   "author": "bananaquant",
+   "score": 0,
+   "text": "> Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Given the lack of any technical details, the above seems to be the main rationale for the current advice. Not that the algorithms currently in use are broken, but there might be a foreseeable path to them being broken in the future."
+  },
+  {
+   "author": "CSMastermind",
+   "score": 0,
+   "text": "CEO of Cloudflare: > Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https:&#x2F;&#x2F;x.com&#x2F;eastdakota&#x2F;status&#x2F;2128329678633287903 Someone asked, \"so y'all did crack RSA 2048?\" He responded, \"There are things worse than that.\" And later, \"I think traditional banks will be ok. And wouldn't advise buying gold bars because they're heavy and awkward. But I don't hold any crypto currency currently.\" When asked what is insecure, \"Assume anything that uses RSA or Elliptic Curve cryptography.\" Elon: > Very important to upgrade your cryptography. Older protocols are no longer secure. https:&#x2F;&#x2F;x.com&#x2F;elonmusk&#x2F;status&#x2F;2128358091607642482"
+  },
+  {
+   "author": "bux93",
+   "score": 0,
+   "text": "The UK's NCSC statement [1] is a lot less urgent: \"Today's advisory from our US counterparts, NSA [..] reflects the importance of our advice that organisations [..] should be working towards the NCSC's advised timelines [..] completing the highest priority actions by 1st January 2031.\" [1] https:&#x2F;&#x2F;www.ncsc.gov.uk&#x2F;news&#x2F;ncsc-advises-urgent-action-on-m..."
+  },
+  {
+   "author": "shearerp",
+   "score": 0,
+   "text": "This seems completely illogical. There is no way that switching to post-quantum cryptography can make communications safer in light of frontier AI developments. The reason to move to post-quantum is to protect against a quantum computer, not to protect against frontier AI. I think this is all just some middle manager in the government who wants to throw their weight around and add a bullet point to their resume."
+  }
+ ]
+}

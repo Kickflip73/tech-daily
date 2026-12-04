@@ -1,0 +1,31 @@
+{
+ "title": "Agent harnesses need their eBPF",
+ "score": 282,
+ "comments": [
+  {
+   "author": "nostrebored",
+   "score": 0,
+   "text": "There is an entire domain of classical planning that people developing harnesses are rediscovering. We have had SMT constraints running in production for two years, and it is largely a useful endeavor. The entire gist of this can be summed up by saying that configs should be strongly typed and enforced. The fact that people run agents without these constraints or this level of auditability should be concerning! The harnesses that people use and solutions built for them are generally just a sandbox and a prayer. Even for relatively simple agents, building these SMT constraints should give people a healthy fear over the amount of branching that they have in their agents today. Relatively simple agents can have state spaces that overflow 2^64 (and that is only if you're asserting on presence and not value). Cool to see people poking around here, jump in, the water is warm."
+  },
+  {
+   "author": "simonw",
+   "score": 0,
+   "text": "I wish eBPF had chosen a different name. BPF = Berkeley Packet Filter. But it's way more than a packet filter - it's a fundamental technology for hooking into the system calls and other events used by a software. I spent years assuming it was just a network firewall. I bet I'm not the only person who made that mistake."
+  },
+  {
+   "author": "mjg59",
+   "score": 0,
+   "text": "This is not relevant to the material content of the article at all, but: The acknowledgements section references \"The Author\", but the citations section and header list two authors. I know that I'm an outlier here coming from an academic background, but that's just an incredible number of red flags. An incredibly straightforward thing to get right is wrong."
+  },
+  {
+   "author": "agentdev001",
+   "score": 0,
+   "text": "I don't understand why folks go with Claude Code for these things. You cannot read the source code- why do something 'researchy' on top of it?"
+  },
+  {
+   "author": "Dayshine",
+   "score": 0,
+   "text": "Does anyone know of any projects, or even paid services, which support even really basic policies like this agent sandbox can access these package repos and these authenticated APIs? With https MITM, a way to get git in and out without exposing your actual git service, cost limits, reasonable UX for terminal, etc?"
+  }
+ ]
+}
