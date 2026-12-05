@@ -1,0 +1,472 @@
+{
+ "ecc_nsa_50762585": {
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "score": 714,
+  "url": "https://an.dywa.ng/ecc.html",
+  "comments": [
+   {
+    "by": "mlmonkey",
+    "text": "I took a course in Cryptography in grad school. Our professor was an old coot with decades of experience in the field. He had several interesting stories to tell involving the NSA and Cryptography. (Now, this is from memory, as the course was decades ago and grad school is a blur now, and memories from the course have been garbge collected decades ago). This is from the time when DES was Da Bomb. It was supposed to be unbreakable. It had 16 rounds of these &quot;shuffle&quot; and &quot;exchange&quot; boxes (I may be screwing up the terms here, so pardon the ignorance). It had been around for a couple of decades and resisted everything thrown at it. Until someone came up with an attack for ciphers built with those specific boxes. And everybody started panicing .... except that this attack worked only on ciphers up to 15 such boxes in sequence, and not 16 (as was the case with DES). His cl"
+   },
+   {
+    "by": "snailmailman",
+    "text": "My grad level cryptography professor had a paranoid stance of not liking RSA, and I remember he recommended that if we had to use it, we use rsa keys that were 8192 or higher. It’s not supported in very many places, but because of him I have used 4096-bit RSAs keys everywhere that I could. He may have been paranoid, but in cryptography it’s often not wrong to be paranoid. His advice was a decade ago and still mostly holds up today, even if it’s hopefully overkill today as well. But it’s left me feeling more secure everywhere that I’ve used higher-than-recommended key lengths and crypto-standards."
+   },
+   {
+    "by": "monocasa",
+    "text": "We know now that the NSA strengthened DES against mathematical attacks, but weakened it against brute force attacks."
+   },
+   {
+    "by": "jazzyjackson",
+    "text": "Intentionally or as a tradeoff? And source?"
+   },
+   {
+    "by": "wat10000",
+    "text": "Similarly, the initial SHA-1 proposal was published, then withdrawn, then republished with a minor unexplained change. An attack against the initial version was found (in public) about ten years later."
+   },
+   {
+    "by": "hinkley",
+    "text": "Differential analysis was a state secret during the DES era. I don’t recall if that was still true when SHA came out."
+   },
+   {
+    "by": "trentnix",
+    "text": "Blakley?"
+   },
+   {
+    "by": "cvwright",
+    "text": "Not the OP but I did take Blakley’s course about 25 years ago, and yes there were lots of good stories like this."
+   },
+   {
+    "by": "mlmonkey",
+    "text": "No, unfortunately I don&#x27;t recall his name now. I just took one course with him, this Crypto course."
+   },
+   {
+    "by": "yeahitsnotworki",
+    "text": "Whatever it was that got us believing Americans were ahead of anything it ain’t working anymore. I have a hard time believing they can maintain their current tech let alone be ahead. It’s just not credible anymore if it ever was. It’s dying and we all know it except they don’t, yet."
+   }
+  ]
+ },
+ "p256_broken_50767100": {
+  "title": "I just heard from a reliable source that ECC P-256 was broken",
+  "score": 209,
+  "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+  "comments": [
+   {
+    "by": "hackthemack",
+    "text": "I posted about this 21 hours ago. https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50755705"
+   },
+   {
+    "by": "root_axis",
+    "text": "Bruce is a fairly sober character, so I don&#x27;t take his claims lightly, but we need to stop this pattern of leaking vague rumors from unofficial sources."
+   },
+   {
+    "by": "antonvs",
+    "text": "It might be an official source! But I suppose you meant anonymous."
+   },
+   {
+    "by": "thrownawaysz",
+    "text": "This comment from reddit seems to be the best guess? &gt;My bet is a n1&#x2F;3 algorithm for computing the discret logarithm in elliptic curves over the integers modulo p. This brings down the security of p-256 (as well as curve25519&#x2F;x25519&#x2F;ed25519), this would drop the security level of such curves from 2128 to something around 285. Way below than what it would be considered cryptographicaly secure, but way beyond any thing a common person would have access to. This is a nation state level computational power. https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;cryptography&#x2F;comments&#x2F;1yci3g3&#x2F;bruce..."
+   },
+   {
+    "by": "viraptor",
+    "text": "Downvoted. The random guesses from Reddit mean nothing. There&#x27;s enough speculation, no point fuelling that."
+   },
+   {
+    "by": "zamalek",
+    "text": "1&#x2F;3 (specifically) is still unconfirmed. The crypto crowd call something &quot;broken&quot; even if it is a fraction of a *single* bit."
+   },
+   {
+    "by": "bawolff",
+    "text": "Sure, but we aren&#x27;t reacting to someone calling it &quot;broken&quot;, we are reacting to the super rapid deprecation plan. It is all wild speculation no matter how you slice it."
+   },
+   {
+    "by": "rdtsc",
+    "text": "A good observation from Bruce. From NSA release: https:&#x2F;&#x2F;media.defense.gov&#x2F;2026&#x2F;Dec&#x2F;01&#x2F;2004039413&#x2F;-1&#x2F;-1&#x2F;0&#x2F;CSA... &gt; algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, ...) Bruce points out: &gt; This implicates X25519&#x2F;Curve25519&#x2F;Ed25519 along with P-256. &gt; They are not calling out RSA."
+   },
+   {
+    "by": "dingaling",
+    "text": "That was pointed out three days ago when the NSA went public. The implications were clear then and so we didn&#x27;t need explicit ciphers to be named as suspects. &gt; They are not calling out RSA. RSA is excluded from CNSA 2.0; stop using it: &quot;NSS owners and operators must prioritize implementation of Commercial National Security Algorithm Suite 2.0&quot;"
+   },
+   {
+    "by": "United857",
+    "text": "&gt; They are not calling out RSA. Cloudflare CEO tweeted to assume RSA and ECC were affected: https:&#x2F;&#x2F;x.com&#x2F;eastdakota&#x2F;status&#x2F;2128333858798186982 Wondering if this was a overreaction on his part"
+   }
+  ]
+ },
+ "actor_os_50758542": {
+  "title": "An OS with no threads: The Actor Model",
+  "score": 283,
+  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "comments": [
+   {
+    "by": "zoom6628",
+    "text": "OLd(er) person here. If you want look at earliest Actor models then look at COBOL programs from 70s that used queues (it&#x27;s part of COBOL standard). Programs would read from specific queues for input data, transform that data and then write some to data stores and some to downstream queues. This created DAG environments for data and transaction flow. Scaling in these environments was done by monitoring load and back pressure in the queues and firing multiple readers. Transaction Processing Monitors like VRX and CICS managed this at OS level and the COBOL programs managed at unit level. COncurrency was running multiple units reading from same queue to do same function. this is one reason why a ton of these older systems still running. DAG workflow, automatic balancing, queue based actor models with transactions. Seems like what is old is new again."
+   },
+   {
+    "by": "dapperdrake",
+    "text": "Thank you. This is the kind of knowledge and wisdom I come to HN for. Seriously. The systems from the 60s and 70s and 80s were designed by brilliant people. What is old is new again."
+   },
+   {
+    "by": "christophilus",
+    "text": "COBOL systems and the related hardware was excellent. I remember our company running Unisys mainframes way back in the days, and they were absolute beasts. I think we need a modern equivalent. COBOL was truly an unpleasant language (to me) and yet pretty elegant in many ways."
+   },
+   {
+    "by": "antonvs",
+    "text": "COBOL did not implement the actor model. There are several devils in the details here which distinguish the actor model from the similarities to COBOL systems. One of the biggest differences is that in actor systems, there&#x27;s no intermediate queue-like channel that messages are sent to. Messages are sent directly between actors, peer-to-peer. Each actor manages its own private message queue. Similarly, each actor has logically isolated state, so actors can&#x27;t affect each other except by sending messages. To achieve the kind of queue-based concurrency you mentioned, the idiomatic actor pattern is to spawn a new actor per request. In the Erlang BEAM VM for example, an actor (Erlang calls them processes) typically spawns within a few hundred nanoseconds. If you want a shared queue, you can implement an actor to serve that purpose, and there are standard implementations of this. This"
+   },
+   {
+    "by": "adrian_b",
+    "text": "&gt; Messages are sent directly between actors Such a thing cannot exist whenever more than 1 actor can be executed simultaneously. An actor may have a single input queue, and all other actors can send messages to that unique input queue. In this case, because there is a 1-to-1 mapping between input queues and actors you could identify the input queues with the actors. But inside the code implementing the actor, you must have a loop that extracts messages from the input queue, so you must be aware that the input queue exists and it is not the same thing as the actor. If you had a bad actor implementation without a unique input queue, than you would need something like a separate mailbox for every other actor, where the other actors would deposit messages and each actor would have to poll continuously all such mailboxes, to catch the arrival of any messages, which would be very inefficien"
+   },
+   {
+    "by": "speed_spread",
+    "text": "Message queues never went away but were certainly set aside during the personal computer revolution. One thing that changed is that users now expect timely if not immediate results; Actor models like Erlang&#x27;s bring a notion of realtime constraints that AFAIK didn&#x27;t exist in previous batch processing architectures."
+   },
+   {
+    "by": "DonHopkins",
+    "text": "So Factorio."
+   },
+   {
+    "by": "torginus",
+    "text": "I am a bit skeptical of the non-blocking claims, as actor systems usually make several tradeoffs, that handle the classical &#x27;blocking&#x27; issue differently (by which I mean I read a 100MB file synchronously on the UI thread, and the program appears to freeze). Classical actor systems at their simplest only support sending one-way messages, and these are indeed non-blocking. But they are not very powerful either. People usually introduce the &#x27;remote procedure call&#x27; on top of this, by which actor A can call actor B and expect B to respond. You can do this with corellation IDs for example. The question is what does actor A do while waiting for &#x27;B&#x27;? In the simplest form it continues to serve other messages, making the actor reentrant, which can create incredibly surprising scenarios as code executes while you don&#x27;t expect to changing actor fields in unexpected"
+   },
+   {
+    "by": "gwbas1c",
+    "text": "You are right. I inherited an early version of a product built in the Actor model, and we quickly had to go to a hybrid approach doing some of the things you describe. Specifically, we introduced a single actor that manipulated shared state and was responsible for some critical IO. Other actors could see the shared state in a non-blocking manner, so there ended up being a lot of &quot;refresh my shared state&quot; or &quot;abort if the shared state changed&quot;. My longer-term conclusion was that the actor model wasn&#x27;t correct for the product, because it obscured the procedural nature of what happened in each operation. It should have been multithreaded (or green threads) with each operation spawning a thread; and then classical read&#x2F;write locks (with timeouts) on shared state. In some cases where batching happened (for some API calls), some kind of message passing would be ne"
+   },
+   {
+    "by": "timmisiak",
+    "text": "It&#x27;s non-blocking through the use of stackless futures. The ReplyTo gives you enough to get back to your future, so you can restore your state and continue execution. It might feel like splitting hairs, but it lets you get rid of threads. As for &quot;callback hell&quot;, you only get the async&#x2F;await pattern inside stateless tasks that can send a message back to the parent actor when the task is complete. Then the parent actor can update its own internal state &quot;atomically&quot; with no interruptions. Is it a panacea? No, certainly not. But I do think it provided some interesting capabilities and tradeoffs that are useful to think about."
+   }
+  ]
+ },
+ "intellectual_debt_50757517": {
+  "title": "Intellectual Debt After Generative AI",
+  "score": 455,
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "comments": [
+   {
+    "by": "yodsanklai",
+    "text": "I disagree with this take, at least it&#x27;s not my personal experience. I don&#x27;t write code anymore, but I still need to pilot the AI and do a variety of tasks that require my expertise. I may be losing some expertise for whatever the AI does, but why is that an issue? Besides, AI is a great learning tool. If I need to build new expertise, AI is clearly an accelerator. I&#x27;m confident that AI is going to make us smarter rather than the opposite."
+   },
+   {
+    "by": "bentt",
+    "text": "This makes me think of the physical debt that was incurred in the past 50-100 years. Used to be that strength was such an asset in the world and was part of a person&#x27;s employability, self-worth, etc. If you could dig, lift, carry, big things for a long time, you could earn money. Physical strength as attractiveness wasn&#x27;t just visual, it meant you could provide. There was a lot loaded into it. Fast forward to now and physical strength and muscles have far, far less utility in the world. People work out to stay healthy, not to do their job. In fact, people need to work out specifically because their job doesn&#x27;t demand much from them physically. We&#x27;re likely headed towards the intellectual version of this, whatever that looks like."
+   },
+   {
+    "by": "z3t4",
+    "text": "[delayed]"
+   },
+   {
+    "by": "ragequittah",
+    "text": "I really do wonder what everyone thinks the day of an average human looks like right now. Like take away the top 20% of the curve and do we think most humans wake up, do their crossword puzzle, read a chapter of Godel Escher Bach, go to their job solving complex mathematical problems, come home and do their kid&#x27;s AP homework with them, then fall asleep only after they&#x27;ve finished their ultra hard Sudoku puzzle? Most humans are already in this world we seem to be dreading in this thread. The most complex thing most people did this month is likely robbing a bank in GTA6."
+   },
+   {
+    "by": "calvinmorrison",
+    "text": "maybe not, but more americans are employed in white collar jobs , its a lose term, some are lumping in things like services versus blue collar jobs. So... maybe not everyone is doing high maths but most people are not digging trenches."
+   },
+   {
+    "by": "FeteCommuniste",
+    "text": "Mog the competition by doing advanced math and speaking multiple languages without the help of any electronics."
+   },
+   {
+    "by": "wry_xy",
+    "text": "In order to compete, you must both be able to be more productive, by using the tools, but also signal that you could crush the competition in a head-to-head, without any assistance. You can be neither braindead slopmonger, nor stubborn Luddite."
+   },
+   {
+    "by": "AspireOne",
+    "text": "Don&#x27;t forget composing emails by using only the power of your own mind."
+   },
+   {
+    "by": "gortok",
+    "text": "It feels like that future is indistinguishable from idiocracy."
+   },
+   {
+    "by": "randcraw",
+    "text": "Fabulous article. The most insightful and best documented philosophy piece on AI I&#x27;ve read in years. One big contrary point occurs to me: does the technical debt incurred by the use of AI need to be paid by humans? Or by AI agents? If the software&#x27;s future maintenance and evolution is going to be coordinated not by humans, then humans won&#x27;t need to repay the debt. AI agents will. And if the knowledge needed to build the app was sufficient to ship a useful app, then does this debt really ever need to be paid? Won&#x27;t the next gen of AI agent that is tasked with repairs or code replacement thereby obviate the need for humans to understand it? Perhaps not even the original AI agent needs to understand more than what it needed to create the app. Thus there is no debt, only cognitive abstraction, which every speaker of any language has depended on to convey any thought to ev"
+   }
+  ]
+ },
+ "banks_ssn_50759957": {
+  "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+  "score": 639,
+  "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+  "comments": [
+   {
+    "by": "rkagerer",
+    "text": "To make it a little more egregious, they&#x27;re apparently sending them before the user even hits Submit. Although what&#x27;s actually being sent are hashes, the article points to an FTC post outlining that since there are only about a billion possible SSN&#x27;s, it&#x27;s not hard to deobfuscate using a precomputed lookup table. (I&#x27;m not clear if they&#x27;re using a random salt but nothing in the article gave me that impression) More importantly - why the heck would a bank think this kind of behavior is OK? Here&#x27;s a relevant comment I made a couple months back: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50144520"
+   },
+   {
+    "by": "throwaway173738",
+    "text": "It’s even worse because if you’re old enough your SSN is not random. If you know someone’s birthday and where they were born you can get it down to three digits pretty quickly."
+   },
+   {
+    "by": "tialaramex",
+    "text": "And thus, you can reverse it, so we can go from &quot;Susan Smith&quot; and an SSN to figuring out which Susan Smith this is - it&#x27;s the one born in East Springfield in early 1989... and from there we can guess where she went to school etc."
+   },
+   {
+    "by": "smeej",
+    "text": "If you&#x27;re old enough, though, your SSN also was not necessarily issued on your birthday. My sister and I had consecutive numbers, but were born two years apart. Even if you knew my birthday, you wouldn&#x27;t know when my SSN was issued."
+   },
+   {
+    "by": "jimmaswell",
+    "text": "It was kinda neat how I saw my friend&#x27;s SSN and recognized she was born in the same hospital a year or two earlier."
+   },
+   {
+    "by": "soulofmischief",
+    "text": "I roomed with a guy once who was born in the same city as me, was the same age as me, and our numbers were nearly the same."
+   },
+   {
+    "by": "5555624",
+    "text": "I think you mean if you&#x27;re &quot;young&quot; enough. It was the Tax Reform Act of 1986 that require SSNs for tax deductions of kids. Prior to that, most people got a SSN when they got a job. A few years ago, we had a smug new hire saying he could tell us where we were born by the first three digits of our SSN (the Area Number). He did pretty good until he got to the dinosaurs in the group. (One guy, born on a U.S. military base overseas offered him something like 45 guesses.)"
+   },
+   {
+    "by": "mapontosevenths",
+    "text": "Many people believe that anything which is not explicitly illegal is moral and acceptable. With banks, I actually prefer that approach to the &quot;we&#x27;ll ban your account if you operate an OnlyFans or sell items we don&#x27;t personally enjoy&quot; version."
+   },
+   {
+    "by": "Goronmon",
+    "text": "With banks, I actually prefer that approach to the &quot;we&#x27;ll ban your account if you operate an OnlyFans or sell items we don&#x27;t personally enjoy&quot; version. I think it&#x27;s important to clarify who is being &quot;bound&quot; by a specific rule. I would prefer that banks have more regulations&#x2F;laws&#x2F;guard-rails around what actions they can take, compared to the customers of the bank. So &quot;Bank customers having an OnlyFans&quot; is an entirely different context of problem then &quot;Bank sharing personal info&#x2F;details about their customers to third-parties&quot; to the point of basically being totally unrelated concerns."
+   },
+   {
+    "by": "nickff",
+    "text": "&gt; &quot;Many people believe that anything which is not explicitly illegal is moral and acceptable.&quot; I think you&#x27;re right, and that it is the inevitable consequence of the regulatory state; it is a corollary to the sense of safety and security which people feel, and which often causes them to act recklessly (such as when Americans abroad violate foreign laws which are dissimilar to US ones)."
+   }
+  ]
+ },
+ "thunderbird_50764602": {
+  "title": "Our next chapter: Thunderbird Technologies Corporation",
+  "score": 155,
+  "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+  "comments": [
+   {
+    "by": "nubinetwork",
+    "text": "No, I don&#x27;t want to sign up for your email service. Just let me use the client to check my IMAP mail like I have for the past 20 years."
+   },
+   {
+    "by": "cam_l",
+    "text": "Granted, this post is meaningless corporate speak, but they had very clear post previously when they first launched the new webmail service confirming that the Thunderbird desktop client will continue to be developed and continue to be foss. And one of the reasons to develop webmail services was that is the entry point for most users for email, but also, this is what users of their paid email service asked for. Seemed reasonable.. They also renamed TB Pro to Thundermail earlier this year just to make the distinction clearer from Thunderbird. Anyway, I hope all this remains true."
+   },
+   {
+    "by": "cromka",
+    "text": "But also finally add a full maildir support without myriad of issues and quirks"
+   },
+   {
+    "by": "1970-01-01",
+    "text": "Couldn&#x27;t agree more with the take. The spirit of Thunderbird is to strive to be the open source replacement for Outlook. And not modern Outlook. Outlook 2003-2010, just as Firefox was the open source replacement for IE. Thunderbird should have one and only one job. Now it&#x27;s a corporation? This is just stupid."
+   },
+   {
+    "by": "xp84",
+    "text": "I disagree. If it has “only one job,” that itself is a good reason to consider it being an independent legal entity. The various people in charge of a many-faceted organization, one who sees Thunderbird as, at best, one of many initiatives, or, at worst, a distraction from what they consider their “only one job,” are extremely likely to make decisions that a purist who believes in this “one job” idea will hate."
+   },
+   {
+    "by": "_heimdall",
+    "text": "There are reasons to make a corporation even if its for a single product or job. I don&#x27;t know if their vision fits with what you may want from them, but the legal entity shouldn&#x27;t really matter much should it?"
+   },
+   {
+    "by": "molticrystal",
+    "text": "Every time, donate to an organization and get burnt... I just want money to go to Thunderbird client, ensuring future compatibility and expanding my capabilities and options of the client itself, not unneeded and unasked for side hosting projects like Send and their keep busy projects like setting up email servers and screwing with the api(though a lot but not all of that is Mozilla&#x27;s fault) and thus having my addons continuously degrade."
+   },
+   {
+    "by": "mschuster91",
+    "text": "The problem with donations is they&#x27;re inherently single-shot, which is bad for an organization that has recurring expenses (e.g. staff on payroll, rent, tax&#x2F;non-profit auditors, ...). And with AI destroying people&#x27;s livelihoods left, right and center, it&#x27;s a good idea to account for a lot of people cutting back on all sort of expenses with little perceived benefit. That&#x27;s where all these &quot;unasked for&quot; side projects come from, a desperate attempt to obtain revenue that can be somewhat relied upon."
+   },
+   {
+    "by": "ActionHank",
+    "text": "ok, but where can I insert my AI to receive your money?"
+   },
+   {
+    "by": "dr_pardee",
+    "text": "https:&#x2F;&#x2F;www.thunderbolt.io"
+   }
+  ]
+ },
+ "gotpqc_50759568": {
+  "title": "Got PQC?",
+  "score": 291,
+  "url": "https://www.gotpqc.com",
+  "comments": [
+   {
+    "by": "mosura",
+    "text": "A lot of people will be waiting for Let’s Encrypt. The web people have it easy though. Spare a thought for all those IoT devices with soon to be worthless hardware accelerators and tiny CPUs, let alone anyone responsible for trying a rollout. Realistically maybe rotating ECC keys at much higher frequency will be the answer. Edit to add: https:&#x2F;&#x2F;letsencrypt.org&#x2F;2026&#x2F;12&#x2F;03&#x2F;crypto-algorithms"
+   },
+   {
+    "by": "piaste",
+    "text": "&gt; A lot of people will be waiting for Let’s Encrypt. I&#x27;m confused. All my sites use Let&#x27;s Encrypt certs, using Caddy&#x27;s default settings, and this site greenlights them. Specifically: Key exchange X25519MLKEM768 TLS version TLS 1.3 Cipher suite TLS_CHACHA20_POLY1305_SHA256"
+   },
+   {
+    "by": "traceroute66",
+    "text": "That&#x27;s the Key Exchange, if you look closely the certs will still be non-PQ. Its the same &#x27;work-around&#x27; as SSH which you can make use PQ exchange. Strictly speaking if you are using this &#x27;work-around&#x27; then you should configure Caddy accordingly (i.e. limit the cipher list, just like you would with SSH)."
+   },
+   {
+    "by": "teekert",
+    "text": "Same here, but is this LE or Caddy? I&#x27;d think Caddy, the cert is just for proving identity right?"
+   },
+   {
+    "by": "dutchbart",
+    "text": "All those IOT devices are probably not that much in danger if the traffic is ever read at a _later_ moment. Just screwed if you can do it live. In that case quick rotation can indeed help."
+   },
+   {
+    "by": "ncr100",
+    "text": "Let&#x27;s Encrypt PQC is reportedly available Feb 2027 ( https:&#x2F;&#x2F;gbhackers.com&#x2F;lets-encrypt-post-quantum-tls-certific... )"
+   },
+   {
+    "by": "xorcist",
+    "text": "Does it matter that much? I fail to see the emergency. Most TLS certificates are still RSA, which is presumably secure against whatever unknown attacks exists against P256. If you are worried, use larger keys. Even NSA seems to indicate it is fine for the time being. What people are concerned about now are future decryption attacks. As long as the session key exchange is post quantum, you are secure against those. That doesn&#x27;t require any new certificates, only support at the end points."
+   },
+   {
+    "by": "ojhhhh",
+    "text": "[dead]"
+   },
+   {
+    "by": "lxgr",
+    "text": "What hardware accelerators do you mean? AES is often HW accelerated, and that&#x27;s not at risk; the asymmetric key exchange usually happens in software these days, as far as I know, since even RSA-4096 is not that big of a deal anymore for embedded systems, and even less for anything ECDH&#x2F;ECDSA. The only embedded systems with &quot;asymmetric crypto coprocessors&quot; I know are smartcards, and even those are increasingly based on ARM CPUs instead of legacy 8 bit microcontrollers."
+   },
+   {
+    "by": "bobmcnamara",
+    "text": "Asymmetric accelerators aren&#x27;t required but aren&#x27;t uncommon on chips targeting IoT applications https:&#x2F;&#x2F;docs.espressif.com&#x2F;projects&#x2F;esp-idf&#x2F;en&#x2F;stable&#x2F;esp32p... https:&#x2F;&#x2F;support.arm.com&#x2F;downloads&#x2F;-&#x2F;arm-security-algorithm-a..."
+   }
+  ]
+ },
+ "emudhra_50758376": {
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "score": 342,
+  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "comments": [
+   {
+    "by": "nopurpose",
+    "text": "Reminded me of a story I read long ago, where inventor of ping was &quot;jealous&quot; (jokingly) that he didn&#x27;t think of traceroute."
+   },
+   {
+    "by": "breitling",
+    "text": "About ~25 years ago in college, a friend was getting harassed on her hotmail email by seemingly someone she knew in real life. I used tracert to track the mail back to a specific machine at the Mississauga library (in Ontario Canada). Then we called the library and they told us who was logged to that machine at that specific time. Turns out, she knew the guy and the mystery was solved."
+   },
+   {
+    "by": "srean",
+    "text": "&gt; Then we called the library and they told us who was logged to that machine at that specific time. Libraries entertain requests like that even if they do not originate from a law enforcement body ?"
+   },
+   {
+    "by": "pixl97",
+    "text": "I&#x27;ve you&#x27;ve worked in the industry a long time it&#x27;s likely you&#x27;ve stepped on a lot of really serious bugs or idea without realizing it. When I was in school we had Netware and if you typed a bunch of garbage over 8 characters on login it would freak out. Turns out you could buffer overflow the login application and control program execution if you typed the correct magic in. I had no idea about buffer overflows so I missed the implication and didn&#x27;t get to control my school network at root level. A few years later with an early version of IE back in the dial up days I damaged a link&#x2F;URL to Microsoft Netmeeting and it came up with a BUFFER OVERFLOW error in Win95. I still had no idea about controlling program execution flow so I likely saved myself getting federally prosecuted after spreading a hack around online when I was still young and dumb. There was jus"
+   },
+   {
+    "by": "stackghost",
+    "text": "Traceroute is a weird tool. In all my years it’s only helped me a single-digit number of times but it was invaluable when it did so. The best one was getting to ask Shaw if they’d turned their router off and then back on again."
+   },
+   {
+    "by": "magneticstain",
+    "text": "In my experience, I&#x27;ve found it to be most valuable when troubleshooting network issues on a network you don&#x27;t manage or have any insight into. For example, I used to work at an MSSP that sold managed IPS devices that customers would put in their network. If there was a connectivity issue to something you know is up, traceroute was typically the first tool in the arsenal."
+   },
+   {
+    "by": "hdgvhicv",
+    "text": "On the other hand I use it almost every day"
+   },
+   {
+    "by": "skrebbel",
+    "text": "Googled it so you don’t have to: Shaw was a Canadian internet provider."
+   },
+   {
+    "by": "cowlevel",
+    "text": "I&#x27;ve just seen a video on front-page YouTube about a project I tried 10 years ago and didn&#x27;t continue with."
+   },
+   {
+    "by": "fzeindl",
+    "text": "Would it be feasible to run a crawler that connects to all HTTPS ips on the internet and tries to bruteforce the key with a time budget of a couple of seconds? Alternatively make browsers brute force keys when connecting via HTTPs, maybe distributing the work by checking a registry of keys that were already tried by some other user with the same browser?"
+   }
+  ]
+ },
+ "vibe_coding_50763084": {
+  "title": "The spectrum between coding and vibe coding",
+  "score": 133,
+  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+  "comments": [
+   {
+    "by": "crtified",
+    "text": "The pro- and anti- AI debate is underpinned by identity concerns regarding &quot;developer&quot; vs &quot;non-developer&quot;. One group has technical legitimacy to steer these ships. The other group is lacking. None could deny the basis of that truth. In my interest areas - chiefly, retro and vintage computing - I see quite a bit of a third group, which I believe fits the bill of this article well : Lifetime techs who did not become Software Developers (et al). In my circles, this includes the one who&#x27;s a walking encyclopedia for the finest detail of 2+ decades of computing platforms, the ones who started with early 8bit (or prior) systems and deeply understand the fundamentals of computing, the ones who branched into other technical arms of IT. Even myself, I never use the title Developer and never will (I don&#x27;t really vibe code either, but that&#x27;s by-the-by - I could and"
+   },
+   {
+    "by": "CoolestBeans",
+    "text": "My issue with compromise positions is that using AI tends to be beget more AI usage. AI tends to excel in human written codebases or when there is some reference because the API and patterns encode information that both other humans and AI can exploit to write their changes. Think of it like lane lines on the street. A self-driving car doesn&#x27;t have to learn how to orient itself relative to all other cars, it just has to learn how to follow the line (oversimplification). So if you want to maintain that baseline performance you need to stop the bot so often it limits its utility. On the flip side, if you let the bot run wild it will produce structures that while they probably work are tedious and grueling to work through. So you will be essentially forced to use an agent yourself to make sense of the code base because an AI doesn&#x27;t get exhausted like you or I do. Furthermore, whe"
+   },
+   {
+    "by": "rhipitr",
+    "text": "At work I still review things pretty closely and have more back and forth with agents as I code, but the amount of time I check every specific thing is decreasing. For one off ui&#x2F;app things I make for just me, I care less about the code and more about how it works. The feedback loop of deploying small apps that do something just for me is fast enough I care less about the internal quality and more about its direct function I interact with."
+   },
+   {
+    "by": "smlavine",
+    "text": "One additional level between vibezero and vibereview is &quot;vibe search&quot;. Taking advantage of agentic search and research capabilities without using it directly on code."
+   },
+   {
+    "by": "M3Henry",
+    "text": "Something like this is typically what I do, I mostly just use it to interrogate my understanding of concepts. Or search through some log, &quot;what&#x27;s going on here&quot; But I don&#x27;t find it is particularly good at that. Just keep it away from my IDE."
+   },
+   {
+    "by": "glouwbug",
+    "text": "[delayed]"
+   },
+   {
+    "by": "merksoftworks",
+    "text": "I think this is a reason not to really believe in `Vibezero` as a concept. Prior to LLMs one would look on stack overflow for pieces of finicky but well comprehended code that wasn&#x27;t worth rederiving or pulling in a library for. Now most search engines just show LLM output as the top result. You can&#x27;t &quot;Pretend it doesn&#x27;t exist&quot; if it makes up too much of the information environment. It&#x27;s only going to get increasingly less practical to be AI sober."
+   },
+   {
+    "by": "ada-h00k",
+    "text": "I mostly use vibejunior. I make the design decisions, but I don&#x27;t read most of the code. There are rare instances where I have to step in because my LLM doesn&#x27;t understand what I want or keeps making a specific mistake. Then I&#x27;ll do a little hand coding, but other than that, an LLM can do it better than I can anyway. What has worked very well for me is simply having very comprehensive tests that simulate various usage scenarios and are then run with every commit."
+   },
+   {
+    "by": "ricardobeat",
+    "text": "Calling it &#x27;vibejunior&#x27; is a bit of a misnomer since in my experience this is the mode senior developers operate in."
+   },
+   {
+    "by": "throw-the-towel",
+    "text": "Yes, the LLM is the junior, and the human is the senior who makes hard decisions and delegates implementation to the junior."
+   }
+  ]
+ },
+ "weavon_50762625": {
+  "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+  "score": 207,
+  "url": "https://github.com/weavon/weavon",
+  "comments": [
+   {
+    "by": "zmmmmm",
+    "text": "It definitely seems like a huge challenge to the GPL that people can do this. It will raise some significant questions eventually I think. GPL seems to have been successful in an empirical sense in that a lot of GPL projects exist and are highly used. Did that happen because of the GPL? If we believe that, are we losing something valuable by obviating it? To the extent that all GPL facilitated was protection of the intellectual effort in writing code, you can argue that we aren&#x27;t losing anything fundamental because LLM&#x27;s do that now. But was GPL protecting more than just the code effort? If it was, does re-implementation mean we are losing that? Is it the community around it? The actual intellectual ideas that were protected by a shield of code but now are so trivially re-implementable? We&#x27;ve seen significant projects that survived via dual licensing, allowing commercial e"
+   },
+   {
+    "by": "manoDev",
+    "text": "As the effort and cost of coding and testing goes to zero, the value of everything else will get relatively more valuable. There will be a mountain of vibe coded repositories, but only a few will have an active steward, conceptual integrity, constant updates, and a community around. Network effects will still apply. And maybe, we should start paying more attention to documenting and copyrighting&#x2F;copylefting higher-level concepts, not particular implementations."
+   },
+   {
+    "by": "loufe",
+    "text": "Completely besides the point, but, man, the author&#x27;s personal website is one of the coolest personal website&#x27;s I&#x27;ve ever seen. This sort of thing can be tacky, but the implementation is clean and performant. Check the &quot;full site&quot; button if curious. https:&#x2F;&#x2F;dvgyl.com&#x2F;"
+   },
+   {
+    "by": "seer",
+    "text": "Thank you for sharing this, I think in this world of achievements and goals we often neglect these little bits of personal expression, how many devs have millions of tokens at their disposal every day, but chose to use them on building tooling or just working for the man, where something like this is technically easy to do, but requires artistic creativity and just taste and vision. Dev if you are reading this thank you I now have one more reason to do a similar personal project! And if you ever encounter bulgarians in the wild - sorry your surname does sound like a swear word in bulgarian :)"
+   },
+   {
+    "by": "deyvium",
+    "text": "Reading this made my day, thank you. If it pushes you to build your own personal project, that is even better than the Show HN itself. And thanks for the warning about Bulgaria, I will keep that in mind if I ever visit :)"
+   },
+   {
+    "by": "sheesdev",
+    "text": "Wow it really is amazing. It&#x27;s very clean. I&#x27;m a big fan of portfolios and I spent a little over 2 years myself on mine. ( https:&#x2F;&#x2F;shees.dev ) (I even consider mine, albeit egotistically, one of the better ones). I stay alert for other really cool ones and this has got to be one of the best. It oozes personality."
+   },
+   {
+    "by": "gandreani",
+    "text": "Has anyone contacted you for work or opportunities through it? I&#x27;ve always wondered if they are a good marketing avenue for clients&#x2F;job prospects or if they just end up being fun personal projects"
+   },
+   {
+    "by": "LoganDark",
+    "text": "First thing I tried was making the &quot;click on objects to interact&quot; sign roll over by spam clicking it... Did not work :("
+   },
+   {
+    "by": "deyvium",
+    "text": "really cool, I really like yours"
+   },
+   {
+    "by": "stronglikedan",
+    "text": "I think my impostor syndrome just got worse after perusing that site, lol. Well done, whoever that is!"
+   }
+  ]
+ }
+}
