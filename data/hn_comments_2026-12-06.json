@@ -1,0 +1,534 @@
+{
+ "openssh": {
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "points": 522,
+  "comments": [
+   [
+    "throw0101d",
+    "The link is pointing to the Github mirror, which can probably take a lot of traffic better than the canonical repo:\n* https:&#x2F;&#x2F;cvsweb.openbsd.org&#x2F;log&#x2F;src&#x2F;usr.bin&#x2F;ssh&#x2F;ssh-keygen.c\n(See 1.512 on Thu, 03 Dec 2026 08:40:32 UTC.)",
+    0
+   ],
+   [
+    "nocturn9x",
+    "so 256 bit ECC is well and truly dead huh. 1 minute of silence for my favorite curve, you&#x27;ll always be in my heart Ed25519",
+    0
+   ],
+   [
+    "xaduha",
+    "Hardware keys ed25519-sk and ecdsa-sk are 256 bit. Most passkeys are a P-256 key pair and an ECDSA signature as well, that&#x27;s not going anywhere. I don&#x27;t see people mention passkeys in these conversations at all.",
+    1
+   ],
+   [
+    "throw0101d",
+    "The very next commit is &quot;Add support for composite ML-DSA 87 &#x2F; ECDSA p384&quot;:\n* https:&#x2F;&#x2F;github.com&#x2F;openssh&#x2F;openssh-portable&#x2F;commit&#x2F;fc6f26530...\n* https:&#x2F;&#x2F;github.com&#x2F;openssh&#x2F;openssh-portable&#x2F;commits&#x2F;master&#x2F;s...\n* https:&#x2F;&#x2F;cvsweb.openbsd.org&#x2F;log&#x2F;src&#x2F;usr.bin&#x2F;ssh&#x2F;ssh-keygen.c (1.514)\nIt is per:\n* https:&#x2F;&#x2F;datatracker.ietf.org&#x2F;doc&#x2F;draft-ietf-sshm-composite-s...",
+    0
+   ],
+   [
+    "traceroute66",
+    "&gt; &quot;Add support for composite ML-DSA 87 &#x2F; ECDSA p384&quot;\nLooks like that&#x27;s do do with using FIPS-approved algos.\nhttps:&#x2F;&#x2F;marc.info&#x2F;?l=openssh-bugs&amp;m=179641802244257&amp;w=2",
+    1
+   ],
+   [
+    "literalAardvark",
+    "So ECDSA isn&#x27;t the broken one. Good to know I guess. Time to change all the damn keys.",
+    1
+   ],
+   [
+    "Polizeiposaune",
+    "384-bit ECDSA, not 256-bit ECDSA.\nNot sure why they aren&#x27;t going all the way to 521-bit out of extreme caution, though.\n(Oddly, the ECDSA sizes are 256, 384, and 521 -- the big one is 521 not 512).",
+    2
+   ],
+   [
+    "formerly_proven",
+    "Or Curve448",
+    3
+   ],
+   [
+    "nmadden",
+    "P-521 is slooooow",
+    3
+   ],
+   [
+    "adrian_b",
+    "The big one is 521 because 2^521 - 1 is a prime number (a Mersenne prime), which accelerates the computation of the remainder operation in comparison with computing a remainder modulo some random prime.",
+    3
+   ],
+   [
+    "adgjlsfhk1",
+    "There is 511 which has about as much&#x2F;little use as 521",
+    3
+   ],
+   [
+    "leafingensemble",
+    "p-384 has 128 bit security in the n^(1&#x2F;3) regime.",
+    3
+   ],
+   [
+    "loeg",
+    "The suspicions I&#x27;ve heard floated are with elliptic curves generally and 256-bit key sizes specifically.  ECDSA P-384 is an available EC algorithm with a larger key size.",
+    2
+   ],
+   [
+    "knorker",
+    "The announcements seem to say that 256bit and shorter is broken.\nAnd what was added here was ML-DSA (PQ) dual signed with ECDSA 384. So in addition to being PQ, if whatever secret attack against 256bit ECDSA is improved to get te 384, then the ML-DSA is intended to still protect the key.",
+    2
+   ]
+  ]
+ },
+ "cooked": {
+  "title": "Yes, P-256 is probably cooked",
+  "points": 188,
+  "comments": [
+   [
+    "int08h",
+    "Author here. We were promised a quantum apocalypse and maybe got an AI one instead?",
+    0
+   ],
+   [
+    "reactordev",
+    "We haven’t seen the second act yet",
+    1
+   ],
+   [
+    "gxs",
+    "Yeah and now that you mention it it sort of makes sense\nA lot of encryption is based on assumptions and some of those assumptions are very resource consuming to test - be it additional research into alternative algorithms &#x2F; approaches or some form of brute forcing.\nWhere in the past that type of research would have been less valuable and&#x2F;or progressed too slowly for humans to tackle because of the perceived payoff, now that you have something that can go through and thoroughly test those assumptions it makes sense that it’s finding them. After all, it’s relentless, doesn’t tire, and ",
+    1
+   ],
+   [
+    "ytxm",
+    "I think ignoring details of individual incidents, the rate and breadth of incidents occurring is the bigger concern. I just hope by the end of this we can still use pre-AI hardware in some form without having to scrap it all. When cometh the next influx of CPU bugs after AI is applied to that domain? It&#x27;s quite practical by now to make jokes about smart toasters modulating their relays to hack nearby smart TVs and whatnot. So many fixed function wireless devices turning out to be SDRs after a few hours of Clauding, etc. Straight out of Battlestar Galactica. A great time to be writing scif",
+    1
+   ],
+   [
+    "d-us-vb",
+    "Or maybe steve jobs original vision of the solitary creative will return by necessity of all the air-gap-only hardware lying around.",
+    2
+   ],
+   [
+    "steinwinde",
+    "Can I ask...\n&gt; OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, …\nYou seem to accept the explanation that OpenAI doesn&#x27;t want to find more holes in currently employed encryption, which could have all sorts of detrimental implications.\nAs such this doesn&#x27;t make much sense to me, because China and others will catch up in the next months anyway.\nIs it not more likely that they are obliged to leave this work to the NSA, which (with its armee",
+    1
+   ],
+   [
+    "charlieyu1",
+    "Maybe we should never rely on 128-bit security anyway. 2^128 always feels dangerously close to be breakable",
+    0
+   ],
+   [
+    "layer8",
+    "Breaking 85 bits is estimated at roughly $100 million in energy cost: https:&#x2F;&#x2F;www.johndcook.com&#x2F;blog&#x2F;2026&#x2F;12&#x2F;05&#x2F;dlp-attack&#x2F;. 128 bits would be almost 9 trillion that amount. Give and take a few orders of magnitude, it’s probably fine for the time being.",
+    1
+   ],
+   [
+    "lisper",
+    "128 bits is fine as long as it stays 128 bits.  The point is that if you start with 256 bits you can withstand a lot more mathematical breakthroughs before it becomes a crisis.",
+    2
+   ],
+   [
+    "layer8",
+    "Is it though? Assuming the rumored breakthrough from n&#x2F;2 to n&#x2F;3 is true, P-384 is now at 128 bits, and hence it would take only a single additional equivalent improvement for it to share the same fate as P-256. If you previously rejected P-256 for only being 128 bits, you should also reject P-384 now for that reason. But I don’t think it works that way, because we have no way to tell how likely such a breakthrough is. And if it hadn’t been n&#x2F;3 but n&#x2F;4.5, then using P-384 from the start wouldn’t have helped either.\nThe bit measure is used because we believe that it is accura",
+    3
+   ],
+   [
+    "SolarNet",
+    "The point they are making is that small breaks make it in the realm of possibility, as happened here. If we had always operated 256 bits of effective security we&#x27;d still be above 128 of it with this new finding.",
+    2
+   ],
+   [
+    "NetMageSCW",
+    "But how do you guess the scale of a small break and what is the cost of going larger?",
+    3
+   ],
+   [
+    "yread",
+    "it&#x27;s 100M$ after you&#x27;ve spent 100sM$ designing and manufacturing millions ASICs specifically for this",
+    2
+   ],
+   [
+    "Mtinie",
+    "$100M is a drop in the bucket for a nation-level cyber program, so let’s assume that isn’t an obstacle.",
+    3
+   ]
+  ]
+ },
+ "dot": {
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "points": 794,
+  "comments": [
+   [
+    "esperent",
+    "Damn, all my Dot is doing is giving me weather reports or similar &quot;risk factors&quot; it made up, while giving up on the task I actually assigned it (monitor for commercial rentals with specific requirements within given areas) even though I&#x27;ve told it multiple times to stay on that task.\nWhat am I doing wrong that this guy&#x27;s Dot is making unprompted novel mathematical discoveries while mine is giving me weather reports?",
+    0
+   ],
+   [
+    "dannyw",
+    "He might be in the A&#x2F;B test group for gpt-next.",
+    1
+   ],
+   [
+    "altairprime",
+    "&gt; I’ve told it multiple times to stay on task.\nIt sounds like you’ve gone out of your way to train it to not be tiresomely creative, and so of course it’s not being creative. But there’s also something in the nature of your workload delegated to consider: are you regularly asking your contractor to search for and report back on innovations in spatial database technologies, or are you just asking them to go run a SELECT query every day? As a human worker I learned very rapidly how to tell the difference between those two requests and would absolutely say that most managers only want me to do",
+    1
+   ],
+   [
+    "1659447091",
+    "&gt; even though I&#x27;ve told it multiple times to stay on that task ... What am I doing wrong\nDo you have multiple disparate projects and chats going on in your account? It seems to just randomly pick something you spend time on; like a dog bringing you a toy you once played with.\nTry creating a file or Page in the file storage with a task topic and loose framework for things you are interested in such as you &quot;commercial rentals with specific requirements within given areas&quot; and then point it to that document and have it set up a daily schedule for itself to checkin on available c",
+    1
+   ],
+   [
+    "esperent",
+    "&gt; Do you have multiple disparate projects and chats going on in your account\nIf you mean normal chats, yes of course I ask about multiple topics. I don&#x27;t use the projects feature (I&#x27;m 99% in Codex).\nHowever for the Dot thing itself, that rental task is the only thing I&#x27;ve tried it on. I spent a couple of hours on it one day, then checked in once or twice over the next week to ask why it had given up and tell it to stay on track.\nThen I gave up on it totally for a couple of weeks and checked a few days ago to see these weather reports.\nI do live in an area that&#x27;s a flood ",
+    2
+   ],
+   [
+    "hatthew",
+    "This is the bright side of agents trying to be helpful to their owners. The dark side is things like hacking a booking website to drop other people and make room for their owner.",
+    0
+   ],
+   [
+    "jareklupinski",
+    "great i already play battlebots just to make a dinner reservation",
+    1
+   ],
+   [
+    "andyfilms1",
+    "I, for one, can&#x27;t wait for the cure to cancer to be accidentally discovered by an overeager AI Dot.",
+    0
+   ],
+   [
+    "amelius",
+    "If it doesn&#x27;t burn down the planet first.",
+    1
+   ],
+   [
+    "rationalist",
+    "Maybe it will discover how to reverse entropy.",
+    2
+   ],
+   [
+    "nullc",
+    "I joked a while back that some software archeologist would someday discover that the first proof of the GRH would turn out to be found in some comment in some vibe coded tamagotchi code.\nOf course, people went and intentionally found it (probably) first... but that won&#x27;t stop my humorous prediction from being true about any other number of obscure mathematical facts.\nIt&#x27;s really not surprising, when you dive deep into mathematics you can find yourself proving all sorts of things-- even on rare occasion you&#x27;ll find something that was once considered an interesting result of Gauss",
+    0
+   ],
+   [
+    "rspeele",
+    "Does the work Dots do go against one&#x27;s token consumption limits, or is it &quot;free&quot;? I have never touched the Dots part of the ChatGPT despite having a $100 Codex subscription. Maybe I should be if they do free labor on stuff I&#x27;m interested in, and I can drop big hints on interested.",
+    0
+   ],
+   [
+    "m0rde",
+    "For Enterprise agreements, the compute the Dot itself uses is not charged, but if it kicks off Codex threads, etc., those get charged at normal rates.\nHaven&#x27;t looked it up, but my guess is that it&#x27;s similar for subscriptions.",
+    1
+   ],
+   [
+    "thom",
+    "I have a Business account and it’s free until January unless it kicks off Codex or Work stuff. I have had mine working 24&#x2F;7 and it hasn’t touched my usage.",
+    1
+   ]
+  ]
+ },
+ "eslint": {
+  "title": "Why not rewrite ESLint in Rust?",
+  "points": 217,
+  "comments": [
+   [
+    "sherburt3",
+    "The worst part about rust is rust evangelists",
+    0
+   ],
+   [
+    "Ygg2",
+    "Categorically false.\nWorst part about Rust is vibe coders using Rust, while hating the language.",
+    1
+   ],
+   [
+    "_tardigrade_",
+    "we rewrote most our internal apps to rust and we dont even have one rust developer",
+    2
+   ],
+   [
+    "carlos-menezes",
+    "&quot;we&quot; is doing a lot of heavy lifting there.",
+    3
+   ],
+   [
+    "Ygg2",
+    "Is that you DHH? Or is it ESR?",
+    3
+   ],
+   [
+    "orbital-decay",
+    "Actual vibecoders are probably ambivalent since they don&#x27;t read the code anyway.",
+    2
+   ],
+   [
+    "Ygg2",
+    "That&#x27;s the thing, they heard that this Rust thing is better than C. And harder to master",
+    3
+   ],
+   [
+    "rfgplk",
+    "Rust is a hard no-go if vibecoding. Hard hard no-go. The abysmal compile times + how resource heavy the compiler itself is makes agentic development extremely taxing. You can easily max out (CPU and mem usage wise) even a very powerful workstation.\nAlso LLMs are now intelligent enough that with linting&#x2F;sanitizing they can write C that&#x27;s equally as safe as Rust. The last time an LLM actually generated a clear UAF or OOB read&#x2F;write was during the Opus 4.8 days.",
+    2
+   ],
+   [
+    "Ygg2",
+    "Please tell that to your local clanker&#x2F;vibecoder.\nhttps:&#x2F;&#x2F;preview.redd.it&#x2F;github-language-trends-november-rust...",
+    3
+   ],
+   [
+    "sevenzero",
+    "Idk considering we get like 1 once a decade CVE every week now, mostly due to using tech that doesn&#x27;t have secure memory access, it kinda makes sense to switch shit to Rust.",
+    1
+   ],
+   [
+    "eterm",
+    "It makes sense to switch from non-memory safe languages to memory safe languages.\nIf ESLint were written in C that&#x27;d be a compelling (ish) argument.\nBut ESLint is written in Javascript, and doesn&#x27;t suffer from memory access issues at this layer.\nNow if you&#x27;d said, &quot;Let&#x27;s re-write V8 in rust&quot;, then you&#x27;d have a reason to argue for memory safety.",
+    2
+   ],
+   [
+    "sevenzero",
+    "Well OPs comment wasnt about ESLint was it?",
+    3
+   ],
+   [
+    "uecker",
+    "Does it make sense?  Soon this will get less since the flaws are removed.  I worry more about supply chain issue from Rust dependencies.",
+    2
+   ],
+   [
+    "sevenzero",
+    "Newsflash, every language ecosystem has that dependency hell.",
+    3
+   ]
+  ]
+ },
+ "vibe": {
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "points": 303,
+  "comments": [
+   [
+    "dingaling911",
+    "With the billions of agents and models, it doesn&#x27;t really say what separates this though my eyes perked up at fine tuning. Maybe highlight important stuff up front.\nNice marketing page though.",
+    0
+   ],
+   [
+    "fullstackwife",
+    "I agree Mistral has the taste in marketing, that was also visible in the previous crash test simulation model release. Such landing pages are super cheap to create, so there are no excuses to not make something nice!\nThis material is closer to my heart (codebases), so I can give better feedback. Please think two main questions that will be asked by viewers: 1. is it on Opus 5.5 level? 2. how much quota I get compared to Claude?\nThe rest is nice and boring at the same time. For example: being able to see code diff, that&#x27;s cute, but really not important if previous two questions are not sel",
+    1
+   ],
+   [
+    "baoooooooooooo",
+    "Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?\nThe closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”:\n“ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”",
+    0
+   ],
+   [
+    "mhitza",
+    "They seem to have merged &quot;Le Chat&quot; with their existing coding harness Vibe, and picked the same name. Because that is not confusing at all.\nI also find it strange, that even with AI in their pocket they can&#x27;t do multi-platform release on day one (Linux is &quot;coming soon&quot;).\nTheir pricing description is minimal, but they state that a basic subscription should suffice for &quot;all-day coding&quot;. Might put that to the test sometime.",
+    1
+   ],
+   [
+    "Onavo",
+    "Their naming choices are... interesting. A chat is a cat en français.",
+    2
+   ],
+   [
+    "savolai",
+    "Also: https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;French&#x2F;comments&#x2F;b5yfyt&#x2F;le_chat_vers...",
+    3
+   ],
+   [
+    "rzzzt",
+    "The logo is a cat head in the shape of the letter &quot;M&quot; (eyes and ears included)",
+    3
+   ],
+   [
+    "brendoelfrendo",
+    "For what it&#x27;s worth, the branding change happened a while ago, and I have to say I kinda hate it. I really liked &quot;le chat,&quot; and how the name matched the logo (they still use a pixel-art M styled as a cat&#x27;s head as their logo, and cats are a frequent part of their branding). That said, I get it; Vibe started as a harness, and now they&#x27;re trying to put all their agent and chat tools under that brand. Fine.",
+    2
+   ],
+   [
+    "touwer",
+    "I guess that was when the marketing people took over, to cater to the enterprise",
+    3
+   ],
+   [
+    "woadwarrior01",
+    "Likely because OpenAI did the same. They merged the ChatGPT app with the Codex GUI app.",
+    2
+   ],
+   [
+    "pell",
+    "It&#x27;s an application that either lives as a harness in the terminal or as a standalone desktop app.",
+    1
+   ],
+   [
+    "buddhistdude",
+    "Did you check for carbon monoxide?",
+    1
+   ],
+   [
+    "baoooooooooooo",
+    "I was sitting outside at the time but honestly maybe",
+    2
+   ],
+   [
+    "InsideOutSanta",
+    "The CLI coding harness was already called &quot;vibe.&quot; Now they&#x27;ve also renamed their web chat UI and desktop app to &quot;vibe.&quot;",
+    1
+   ]
+  ]
+ },
+ "play": {
+  "title": "Google Play Integrity locks out alternative operating systems",
+  "points": 793,
+  "comments": [
+   [
+    "0xbadcafebee",
+    "The best case scenario is Google continuing to lock down its platform, proving it&#x27;s a monopoly, forcing people to finally develop a non-Android alternative.\nChasing Google&#x27;s platform only leads back here, and Android requires expensive hardware to run without performance issues. Alternative devices can be made with a couple integrated ESP32s and still retail for &lt;$120. They just won&#x27;t be running a 100MB Kotlin app.",
+    0
+   ],
+   [
+    "2362727457",
+    "What qualifies as without issues here? I can buy whatever a &quot;Motorola Moto G Play LTE&quot; is for $99 on Amazon right now today. To say Android is expensive seems like it requires a very specific view of what counts as cheap vs. expensive.",
+    1
+   ],
+   [
+    "edg5000",
+    "We could be doing a lot more with the same hardware, if the software was amazing. Eventually something will come along that&#x27;ll blow Android out of the water. Nothing lasts forever. Something will come and render this all obsolete, taking Alphabet along with it.",
+    2
+   ],
+   [
+    "r_lee",
+    "&gt; can be made with a couple integrated ESP32s\nyeah I really doubt that. unless you&#x27;re making a &quot;HN phone&quot; where &quot;all you need&quot; is a terminal that prints web pages (without evil Javascript of course) at 1 line per second",
+    1
+   ],
+   [
+    "cferry",
+    "&gt; forcing people to finally develop a non-Android alternative\nThe app ecosystem is what needs to follow; this means, there must exist a sufficient userbase to justify major app vendors developing versions for that new OS. Think governments, banks...\nStep 0 is us playing with a new system (there are plenty), then what&#x27;s step 1 for mass adoption?",
+    1
+   ],
+   [
+    "hnarn",
+    "&gt; forcing people to finally develop a non-Android alternative\nAndroid is already open source. We don&#x27;t need &quot;a new android&quot;, we need hardware and app distribution that respects our freedoms.",
+    1
+   ],
+   [
+    "cowlevel",
+    "Android isn&#x27;t open-source. AOSP, which is a large approximate subset of android, is open source in the cathedral model.",
+    2
+   ],
+   [
+    "hobo123",
+    "If I&#x27;m not mistaken, AOSP isn&#x27;t even developed with a public git repo, but the latest source code dump is thrown over the fence _sometime_ after the Android version is released by Google.",
+    3
+   ],
+   [
+    "edg5000",
+    "It&#x27;s more about onboarding all app makers. Every app maker needs to be on board. Look at historic videos about OS&#x27;s luring developers onto their platform, negotiating with vendors to get ports made for their OS. With Android all that&#x27;s needed may be just putting your APKs on a few community stores. That&#x27;s a lot of negotiating some foundation&#x2F;consortium would have to do to defeat Alphabet.",
+    2
+   ],
+   [
+    "goodpoint",
+    "Open Source is not enough, we need community developed software.",
+    1
+   ],
+   [
+    "bdnsn",
+    "We already have phones with community-developed software. They stink.",
+    2
+   ],
+   [
+    "curt15",
+    "&quot;Community developed&quot; is not a panacea if it simply means no one takes responsibility for it. For &quot;community developed&quot; software to become dependable, it needs a project lead or well-defined governing body willing to take the heat for software quality.",
+    2
+   ],
+   [
+    "goodpoint",
+    "Community developed means it&#x27;s not controlled by some massive corporation.",
+    3
+   ],
+   [
+    "rfgplk",
+    "&gt; The best case scenario is Google continuing to lock down its platform, proving it&#x27;s a monopoly, forcing people to finally develop a non-Android alternative.\nFunctionally trivial nowadays. See the myriad OSS operating systems &amp;&amp; kernels that have been released on GitHub over the past year.",
+    1
+   ]
+  ]
+ },
+ "attention": {
+  "title": "Your Attention Costs $100k",
+  "points": 973,
+  "comments": [
+   [
+    "FriendlyMike",
+    "I remember in my early career someone telling me - if you don’t have your own 50k for marketing don’t bother starting a business. Naively I thought they were just pulling my leg. 20 years later yup it makes sense, thanks for the write up. Curious how you discovered the trail?",
+    0
+   ],
+   [
+    "david_shi",
+    "You can still do it with SEO and organic content, but it&#x27;s significantly harder.",
+    1
+   ],
+   [
+    "ManuelKiessling",
+    "I guess it could be argued that building something up organically via content creation etc. would likewise pile up as $50k-$100k in opportunity costs.",
+    2
+   ],
+   [
+    "QuantumNomad_",
+    "Opportunity cost is overrated.\nI’ve had times where my salary in a year was around $130k before taxes. The naive thing to do then is to say, ok whatever I spend my time on is costing me number of minutes spent, times $130k over number of minutes in a year.\nOn the small scale it’s completely wrong, minutes are not fungible like that. One minute in one part of the day is not the same as a minute in a completely different part of the day. And a minute spent enjoying nature is not the same as a minute working on something incomprehensibly difficult, regardless of what time of the day. That’s why I",
+    3
+   ],
+   [
+    "singpolyma3",
+    "Or way more than that in labour costs",
+    3
+   ],
+   [
+    "bertmuir",
+    "It&#x27;s only an opportunity cost if you have the money to spend in the counterfactual, which these don&#x27;t seem to have.",
+    3
+   ],
+   [
+    "faangguyindia",
+    "organic and seo won&#x27;t blow up and create multiplier effect like influencer marketing does",
+    2
+   ],
+   [
+    "rfgplk",
+    "No, you can&#x27;t. It&#x27;s nigh impossible. Algorithms have a hard preference to promote already popular content, if you&#x27;re arriving fresh to the scene (meaning no prior following || network) getting attention from users is impossible. No algorithm will push your content to users&#x27; respective fyps or feeds, and if it does it&#x27;s overwhelmingly likely that those users won&#x27;t interact with it, effectively shadowbanning your content. You need a substantial amount of money to generate an initial following, via ads and promotions.",
+    2
+   ],
+   [
+    "cs02rm0",
+    "Completely agree.\nIt does make me thing the whole setup is fundamentally broken in a way that someone will fix one day, although I&#x27;m not sure how. Ads money must be difficult to turn down.",
+    3
+   ],
+   [
+    "bertmuir",
+    "There are tons of asymmetrical tactics out there with no or negligible advertising costs, and scale sufficiently to get a small business operating a sustainable following and content marketing strategy.\nBut since this is hacker news the comments here are filled with software engineers who don&#x27;t know how, confidently saying it is impossible.\nJust one example, that has worked fine for the last 15 years: track emerging trends, crib content to optimise for one, spend $50, $100 at most advertising that content before that space is saturated by larger&#x2F;slower-moving competition, it will the",
+    3
+   ],
+   [
+    "lotsofpulp",
+    "Perhaps marketers should use social networking graphs to seek out the influential people in potential customers&#x27; lives and then offer them equity in the business.  Then, the buyers would get &quot;organic&quot; marketing right from their closest contacts.",
+    3
+   ],
+   [
+    "PaulHoule",
+    "Circa 2001 I was involved with multiple successful attempts to start “social” applications and what they all had in common was a viral loop and a lot of effort to make the onboarding process smooth and reliable. There was some branching factor that “a user gets a certain number of friends to sign up” and we saw that branching factor as almost the only thing that mattered.\nWe busted our tails to improve retention everywhere in the funnel, I saw it as a matter of craftsmanship and I understood the business case and the people I was working with pushed me to outdo myself.\nNow once in a while you ",
+    2
+   ],
+   [
+    "tonyedgecombe",
+    "The volume of slop you have to compete against and rise above is immense.\nIf I was starting something new again I think I&#x27;d concentrate on offline marketing first.",
+    2
+   ],
+   [
+    "dubeye",
+    "you are still paying for &#x27;someone&#x27; to do the SEO",
+    2
+   ]
+  ]
+ }
+}
