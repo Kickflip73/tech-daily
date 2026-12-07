@@ -1,0 +1,192 @@
+{
+  "hymath": {
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "score": 735,
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "comments": [
+      "I feel that this &quot;study&quot; has a level of honesty rarely seen in major LLM labs. And IMHO it also shows how much open-weight models are actually benchmaxxed.",
+      "This is a pretty good study. Benchmaxxing has been a problem and real world performance varies a lot. I wont put all the open-weight in the same category though.",
+      "&gt; The Chinese models (Hy4, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4-Max, and GLM-5.4) were run under the Claude Code harness, while the GPT models were run under Codex. Each problem was run independently at least twice. Final proofs were graded by GPT-6 Astra (max) as the judge model, supplemented by human expert verification. It&#x27;s a very weird flex to say you used your competitors&#x27; harness and competitor&#x27;s model as the judge, and then also post results where your model is half the pass rate of the competitor&#x27;s second best?!?!",
+      "Should they have benchmaxxed and cheated instead?",
+      "Maybe it&#x27;s not a ... &quot;flex&quot;?",
+      "Perhaps it&#x27;s not a flex but rather a fair assessment?",
+      "I actually see the problem is that they used a model as judge. The judging really should have been some kind of deterministic mechanism, which leaves nothing open to interpretation. Use a model to write a judging criteria, verify the criteria and then use THAT to judge.",
+      "Isn&#x27;t it literally easier and more verifiable to have the proofs written in Lean*&#x2F;some other formal proof software, than rely on another LLM to judge the proof? https:&#x2F;&#x2F;lean-lang.org&#x2F; ",
+      "I mean those are universally seen as the benchmark. So it&#x27;s honest. Not everyone needs a cutting edge model to solve math problems. At lot of IT work is far less high brow. Besides, top US models are increasingly safety restricted and have become nearly useless for decompilations, extraction of assets, etc. GLM with Codex or OpenCode for the harness works great for that sort of stuff. You don&#x27;t need frontier intelligence for this sort of thing, it&#x27;s well understood, but tedious work.",
+      "it&#x27;s crazy to see how hard anthropic is locking their products down considering the competition is not that far behind for most use cases. That plus Dario is going to be anthropics downfall.",
+      "The moat is only 6 months long, we keep having to learn this",
+      "This is all very impressive but could this also show that, contrary to frontier lab hype over the last few months, so-called unsolvable problems aren’t what they’re cracked up to be? I know these are far from Millennium Prize problems, but, 65 of them? "
+    ]
+  },
+  "llm_ui": {
+    "title": "LLM UI smells and how to avoid them",
+    "score": 642,
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "comments": [
+      "&gt; The exact same sickness has infected AI-generated software. I&#x27;m not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from human direction for a while. &gt; In UI&#x2F;UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction. This seems like a fundamental principle of UI&#x2F;UX that isn&#x27;t understood. The modern interpretation of UX does seem to be that &#x27;We must give the User an Experience (that they will remember)&#x27;, while to me the ideal UX ",
+      "This comment is better than the linked text.",
+      "Scroll driven animations are the most egregiously offensive example of Modern UX. I&#x27;ve only ever seen a few examples where it actually improves the UX. More often than not, I rage quit the site, even when it&#x27;s a topic I genuinely have interest in",
+      " &gt; If I&#x27;m consciously experiencing the interface, it&#x27;s probably in the way. I think bespoke UIs are probably going to go away for many LOB apps, replaced by MCP + operator agent. The way the spec is shaping up, it no longer makes sense to ask users to learn your UI instead of providing access to the system of record and letting them build the workflow around that.",
+      "&gt; User must rarely Experience anything. Helvetica was supposed to have solved design. UI designers are those guys around a campfire that keep fiddling with it. It might help it in the long-term, but it likely does and adds nothing.",
+      "The thing you have to remember about a UI is the first time you see it often isn&#x27;t at the time you&#x27;re going to use it. All those tricks that we hate look really good in a demo when you see some salesman doing it and you&#x27;re not trying to get something done. Which means a UI that pulls those stupid things is going to sell better than one that&#x27;s easy to use.",
+      "&gt;while to me the ideal UX is the opposite: a User must rarely Experience anything. Depends on the experience right? Taken to the logical extreme, this is akin to saying “doing things should not be as enjoyable as completing things” and what kind of world does that get us? Superfluous and vanity driven interactions are obviously mostly fluff — but try and imagine how many “Experiences” are in, say, driving a sports car.",
+      "This is indeed a real problem. While working on my side projects as well as my professional work, the hodge-podge of badges and emojis is what i spend so much time undoing.",
+      "This little article would really benefit from images.",
+      "Right?!?! It&#x27;s the first thing I thought. How can you post this and not include a single image???",
+      "100%",
+      "Waterluvian&#x27;s Law: &gt; The more an article would benefit from photos, the less likely it’ll have them."
+    ]
+  },
+  "local_models": {
+    "title": "Local models are good enough now",
+    "score": 494,
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "comments": [
+      "Great article. I would have liked to see more coverage of the 70B+ class mixture-of-experts models, which are a reasonable choice for many users who bought RAM when it was far less expensive. I was forced to compromise on the card (16 GB RTX 5080) but was able to make use of a large RAM pool.",
+      "That definitely doesn&#x27;t apply to me, haha. In my circle, many people I know have no more than 32gb. 64gb is cutting it close and may result in memory pressure. So I wrote for people who fit this more common scenario.",
+      "I agree I recently upgraded to flash next from 27B and I find that it is quite a bit more powerful. Now with strata and basalt, I’m actually getting higher speed with the bigger model than I got with 27B. (Dual 5060ti on a 12700k getting 85 tok&#x2F;sec)",
+      "I find Qwen 3.8 Flash Next quite capable on a 64GB RAM&#x2F;12GB VRAM setup using Strata. Not the fastest, but fast enough to me for interactive sessions.",
+      "Also worth a mention are hybrid setups, which ease the transition. With a LLM router like Nvidia Nemo Switchyard, you can back a local model with a cloud option.",
+      "I didn&#x27;t realize that some subscriptions could be used with Switchyard, which apparently is a plugin for LiteLLM (I only use the latter, not the former). Someone who had anxiety about using too many per diem tokens would probably find Switchyard to be an easy transition tool.",
+      "What harness do you recommend? I have a claude code subscription and also Qwen on OpenCode, but I haven’t started a serious exploration of alternative harnesses just yet.",
+      "I’m using Qwen coder for a local agent when I’m running with Qwen 3.8 flash next. I figure since it’s made by the same company. It’s probably the best harness for that model. I did put it in a docker container just to be safe though.",
+      "Depends on whether you want a more minimal start or a more &quot;configure more for me&quot; start. Pi&#x2F;Hermes are 2 nice candidates there and eventually pairing them up with tailscale for remote access may make you start thinking about all the possibilities.",
+      "IME OpenCode is just fine if you want something batteries-included without being too overblown. There&#x27;s certainly questionable design decisions presumably due to the heavily LLM-supported development process, but most harnesses will be subject to that (though few move as rapidly as OC). Token efficiency used to be bad, but v2 has caught up enough that it shouldn&#x27;t matter much anymore. Some people recommend minimal harnesses instead but I don&#x27;t think there&#x27;s anything resembling empiric evidence that they are really more effective. It&#x27;s more of a &quot;I configured it ju",
+      "oh-my-pi ( https:&#x2F;&#x2F;omp.sh ) has features for dealing with local models (&quot;advisor&quot; that keeps them on track, good compaction).",
+      "pi was the only one I could settle on. It has the minimal tooling out of the box that, with an appropriate model (qwen3.8-27b in my case), you can add your own extensions to it as necessary."
+    ]
+  },
+  "agent_memory": {
+    "title": "The bitter lesson for agent memory",
+    "score": 554,
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "comments": [
+      "Neat analysis, but they didn&#x27;t test how effective vector search is in addition to their simple FTS. For example, in the DolphinBench sample, it&#x27;s unclear how &quot;blue bottle&quot; gets recalled as a restaurant when the query is &quot;order one small latte&quot;. I suspect the simple FTS plus embeddings of the raw events would have the strongest results overall.",
+      "Why would vector search return &quot;blue bottle&quot; near &quot;order one small latte&quot; either?",
+      "FTS plus query term expansion using the very same frontier LLM is the answer. You pay a one-time cost when indexing each document to effectively bake your semantic search.",
+      "I had good experiences with deepcq to manage the different types of memories. Many agents conflate conversational short term memory with the state of the agent and long-term evidence storage making it difficult to confirm relevance for the intent.",
+      "Great project name Re: https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;CQ_%28call%29 ",
+      "The conclusion seems somewhat unsurprising: it&#x27;s more effective to keep unedited logs and let agents search those than compress&#x2F;compact&#x2F;summarize. As ever, many companies will be happy to store your data and sell access back to you. The good news is it&#x27;s easier than ever to retain ownership of your data in sqlite or markdown files.",
+      "You can back up your own codex&#x2F;claude code logs. In fact, you probably should be, if we get to the point where we can more easily customize open models of fully create our own you&#x27;ll absolutely kick yourself if you don&#x27;t. We&#x27;re apparently not allowed to generate sessions for this purpose but keeping the ones you generate organically...well... Fuck you I won&#x27;t do what you tell me.",
+      "I hope they figure out a highly effective way that scales. I&#x27;ve found the built in method in Claude is a disaster. I make the only memory a rule that there are no memories allowed. When working on large projects I find it will add all sorts of memories for things it can just figure out JIT and I&#x27;ll turn around it is injecting 50Kb worth of memories into each session. I&#x27;ve tried claude-mem and wasn&#x27;t impressed with the results. Perhaps those methods work for smaller projects but at scale it seems to be a lot of noise. I&#x27;ve become a context purist, prefer absolutely mini",
+      "In a related vein I’m a prompt purist, minimal prompt to kick things off, if there are questions it will ask. In contrast to my peers who spend hours drafting (or asking ai to draft) huge spec documents. They perform being busy better but we’re achieving the same impact.",
+      "I built an AI assistant ( https:&#x2F;&#x2F;stavrobot.stavros.io&#x2F; ) that uses a plain SQL database with some niceties (important memories injected directly into the context, less important memories get titles injected and the agent can request the whole note, everything else just gets search) and it works perfectly. It&#x27;s not something you plug into Claude Code, but I don&#x27;t see why you can&#x27;t just give Claude Code a SQLite database, a skill, and just tell it to store stuff there. It&#x27;s literally that simple.",
+      "&gt;I make the only memory a rule that there are no memories allowed. i think i should try this. i&#x27;m generally annoyed at claude any time it decides it needs to store a memory, and any time it retrieves those memories and gives them preferential weight over other instructions or things it&#x27;s learned in the current session. in general, i find that the only time i ever want claude to remember something is if i&#x27;ve explicitly told it &quot;remember that information that we just learned last turn&quot;",
+      "I have many repos across the org and agents are spawning workers in other repos, so I had thousands of memories spread across the world. Plus I use a mixture of codex, Claude, Qwen and others. I turned off auto memory in Claude (the main orchestrator) and have the agents log to a central git repo. It’s been working so far. I wonder if I should adapt some SQL shape to it per the article"
+    ]
+  },
+  "openssh_mldsa": {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "score": 404,
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "comments": [
+      "While these changes are long time coming, welcome, and long term beneficial, what are the chances for booboos to happen when so many projects change so many things all at once? (I&#x27;d place it to a non-trivial probability)",
+      "100%",
+      "Yes, I have heard this song before also. It&#x27;s the chorus that everyone seems to always forget.",
+      "What kind of &quot;booboos&quot; are you referring to? Fundamental issues with the algorithms&#x2F;implementations? Or do you mean all the assumptions that are broken like small public keys and fast computation (as least with ECC) causing problems? I would say the latter is more likely, for sure. But I&#x27;m glad PQC adoption is accelerating; trying to get anyone before all this to care was hard. Hopefully we&#x27;ll see PQ support in a lot more places like embedded software.",
+      "Cool thing about these primatives is they&#x27;re both supported in Apple&#x27;s secure enclave, so we can use them with hardware exfiltration protection. It&#x27;s only a few lines of swift, or wait until secretive support it in 4.1",
+      "For those who&#x27;d been using Yubikey for doing their SSH authentication - there&#x27;s a related PQC Beta Program at Yubikey, which is also adding support for ML-DSA. https:&#x2F;&#x2F;www.yubico.com&#x2F;pqc-beta-program&#x2F; ",
+      "The firmware of Yubikeys can&#x27;t be updated, so what good is that beta program for Yubikey users?",
+      "Pico Fido already supports 384 bit curves. By executing the firmware from Flash (XIP) you lose the signed firmware security but you can free up enough memory on a RP2350 to deal with the larger algorithms like Kyber (ML-KEM). In theory it should also fit in RAM together with the firmware.",
+      "If you are looking for an open hardware alternative consider NitroKey with discussions starting in https:&#x2F;&#x2F;support.nitrokey.com&#x2F;t&#x2F;post-quantum-cryptography&#x2F;785... you might even want to contribute.",
+      "Related: OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot; https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50772977 ",
+      "Composite MLDSA87_P384 is excellent. Maybe we’ll eventually figure out why the NSA (and therefore NIST) was so strongly against hybrid&#x2F;composite for so long; but for now, nobody can really complain.",
+      "They obvious answer is that it&#x27;s much harder for them (NSA) to break hybrid&#x2F;composite."
+    ]
+  },
+  "intel_ht": {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "score": 301,
+    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "comments": [
+      "I doubt this is that important when it&#x27;s taken them years just to find the issue.",
+      "Not sure because hard to find doesn&#x27;t mean not important. It likely happens in corner-case situations",
+      "Depends. AVX512 was also a great invention until they found out that the CPU heats up too much while using and clocking its core down because of it. Rendering other - theoretically slower calculation paths - more efficient. Issue is fixed with new latest generation of CPUs. But back then it needed a Compiler fix avoiding these instructions.",
+      "Unless this can trigger a dos in shared environments, eg clouds. Or unless it can be used as a covert comm channel.",
+      "IIRC, Intel&#x27;s onboarding video strongly emphasized the importance of candor about processor issues, using the FDIV debacle as a case study. This seems at odds with that.",
+      "FDIV is getting on for one entire chip developer career ago, I think? The Pentium project started in 1989; there cannot be that many current Intel employees who were designing silicon then who are involved with silicon design now. So most people are working from the war story, rather than the shared experience. People begin to forget, but Chesterton&#x27;s Fence pops up everywhere. (FDIV was interesting — it seemed like everyone knew all of a sudden computers could be fallible at maths. Really random people who you would not expect to know would joke &quot;I hope a Pentium didn&#x27;t come up ",
+      "Every Intel CPU, like every CPU made by any other company, has dozens or even hundreds of errata. So it makes sense that they do not have a press release for each one of them. Intel has the euphemistically named documents &quot;Specification Update&quot;, which contain the list of bugs and workarounds. The corresponding lists of AMD bugs have also an euphemistic name: &quot;Revision Guide&quot;. Any developer facing low-level problems, like compiler writers, device driver writers, operating system contributors, must search and read Intel&#x27;s &quot;Specification Update&quot; documents and AM",
+      "Candor, now that Intel isn&#x27;t accountable for defective product.",
+      "Intel still owns me at least $75 for the 13th gen issue they refused to acknowledge, before finally releasing a microcode patch that turns my processor into one that cost $75 less. Candor about processor issues is a complete lie. Incidentally, I&#x27;ve never purchased another Intel product since then.",
+      "Okay is this just a minor performance bug where some workloads become a tiny bit slower than they normally would? This really doesn&#x27;t seem like a big deal. But the article makes no attempt what so ever to describe the impact. What&#x27;s up with that?",
+      "It&#x27;s probably not &quot;a tiny bit slower&quot;, but something like doing an instruction that locks up the sibling thread for 200 billion cycles like in https:&#x2F;&#x2F;github.com&#x2F;xoreaxeaxeax&#x2F;asm-hall-of-shame . Doesn&#x27;t matter for single-user machines, but cloud providers might care a bit.",
+      "Intel says &quot;Due to this erratum, system software may not behave as expected&quot;"
+    ]
+  },
+  "ecdlp": {
+    "title": "How fast can you break an elliptic curve?",
+    "score": 207,
+    "url": "https://ecdlp.live/",
+    "comments": [
+      "From the title I kinda hoped it was going to have me pull out a calculator and do it by hand.",
+      "Does using a calculator count as doing it by hand? I mean I do agree with you re: the title, but if you’re using a calculator then it’s not really doing it ‘by hand’.",
+      "Or simulate a trade desk and purchase of computer from whatever markets that have any.",
+      "&gt; From the title I kinda hoped it was going to have me pull out a calculator and do it by hand. Not a slide ruler? Or abacus?",
+      "I can hold your beer",
+      "s&#x2F;126&#x2F;84",
+      "That&#x27;s a syntax error without the last slash.",
+      "I was thinking yesterday how strange it is that Satoshi&#x27;s 18 year old DSA-1024 PGP key with 80 bits of security hasn&#x27;t been cracked. Imagine if a wealthy firm invested the money to crack it, signed &quot;I&#x27;m dumping it all&quot;, then made billions on options trades in the immediate panic. It seems like the kind of project an AI lab would do first now and sign something like &quot;Anthropic broke this key don&#x27;t trust it anymore&quot;.",
+      "I wouldn&#x27;t be surprised to learn that nation state actors (like North Korea) are already doing&#x2F;trying this.",
+      "Even if you are short you still have counterparty risk",
+      "Kind of the best indicator.. if you had a real break you can easily make 10s maybe even 100s of billions of dollars…",
+      "For many years I thought bitcoin had no legitimate use, but it turns out it does have one... serving as a prize bank for cryptographic vulnerabilities."
+    ]
+  },
+  "knuth": {
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "score": 220,
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "comments": [
+      "&gt; The 30th annual Christmas lecture Thursday, December 3, 2026 NVIDIA Auditorium or Livestream 5:00 PM PST &gt; Significant advances in “artificial intelligence” during recent months have produced new tools that were unthinkable five years ago and unreliable a year ago. But now they are becoming amazingly helpful. &gt; Dr. Knuth will try to explain the current status, based on his own experiences as he continue to create new copy for The Art of Computer Programming and to revise the existing volumes of that series of books. &gt; Furthermore, if time permits, Dr. Knuth will explain the crypt",
+      " NVIDIA Auditorium What an appropriately named venue for this particular lecture.",
+      "I was on the Stanford campus, visiting the Cantor Arts Center, on the same day and at the same time as this lecture! If I had known about it, I would have come.",
+      "The YouTube video started the first minute after I was forced to sign into my Google account, then turned off because it was switched to a private video while it played. He starts to talk about Claude… Shannon of course.",
+      "privated as of writing this comment... how long does it usually take to be posted publicly?",
+      "It was made private because the video had private email addresses in etc that weren&#x27;t blurred out.",
+      "I was there, it was a lot of fun, and he obviously had fun doing the presentation. He shared a lot of private email conversations (printed out), including email addresses and real home addresses, they may want to blur those? Up until last week he still manually checked each error, even though hundreds of them came in through Claude. He keeps track of all his actions so carefully! He doesn&#x27;t use Claude for programming himself, to make sure he doesn&#x27;t loose his capability (he answered that question from the audience) Here my the 10 seconds short intro of his talk: https:&#x2F;&#x2F;you",
+      "&gt; He doesn&#x27;t use Claude for programming himself, to make sure he doesn&#x27;t loose his capability (he answered that question from the audience) I&#x27;m extremely pleased to read this and be phrased this way. This is just the right and correct answer to give anywhere to anyone when asked why not use an agent.",
+      "Prof. Knuth also answered details about his unique traditional embroidered jacket: it was hand made by a woman in Laos, who he met, mother of 7 if I recall? She is&#x2F;was another craftsman. (btw I consider myself a craftsman too: still writing rigid body physics simulators for over 30 years, games, movie&#x2F;vfx and for robotics now. Coding and reverse engineering Commodore assembly since 1986. Since 3 months I use Claude Opus 5.5 but review the C++&#x2F;CUDA output, surely not as thorough as Don reviews the error reports, but with curiosity!. In a way I&#x27;m proud I helped build Claude a",
+      "Why is the video private? Anyone have a link. Not sure why they even ask you to sign-up to view the stream. Kind of stupid to gate keep that way.",
+      "Apparently some private info was shared, and they have to edit that out. They&#x27;ll publish the video once they remove those parts.",
+      " https:&#x2F;&#x2F;online.stanford.edu&#x2F;donald-e-knuth-lectures &quot;Note: Thank you for joining us for the December 3, 2026 lecture. It will be uploaded to this page after editing.&quot;"
+    ]
+  },
+  "mai_transcribe": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "score": 404,
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "comments": [
+      "I&#x27;ve really enjoyed using the previous version although I can only access it via open router and frequently the (open router) rate limit is reached. It&#x27;s extremely accurate and very cheap for my use case of dictation on an Android device. I use https:&#x2F;&#x2F;dictatekeyboard.com&#x2F; (i didn&#x27;t write it) but any openrouter compatible keyboard works",
+      "I&#x27;ve been using 2.5 since yesterday and it&#x27;s a total winner, but yeah, it&#x27;s so frustrating to get rate limited by openrouter. The macOS client that I created makes parallel queries to different providers to ameliorate this issue.",
+      "Same situation here, I am thrilled to see that the price is the same as version 2. I&#x27;ll definitely be making use of the increased limit that 2.5 provides for domain-specific vocabulary, since I&#x27;ve been using it for my county&#x27;s police&#x2F;local government P25 radio systems, I can finally add the NATO phonetic alphabet and all of the `10-` radio codes",
+      "Is the speed factor linear? Or how does it look for short transcriptions (30s-2m)?",
+      "Short transcription for me are under 4 seconds. Those are the only transcriptions Whisper (which I am otherwise happy with) won&#x27;t add &quot;thank you&quot; to the end.",
+      "Microsoft is cooking, unexpected breakouts recently. I am still enjoying the competitiveness in the AI space. I think it will still be another decade before we start to filter through who is Myspace and who is Facebook.",
+      "You think investors will be happy to wait a decade before someone builds moat enough to justify the investments?",
+      "I struggled to login to Azure cloud and was about to give up, but Claude pointed me to https:&#x2F;&#x2F;playground.microsoft.ai&#x2F; instead It did require a Microsoft login but Transcribe 2.5 worked there. I was able to transcribe a 24 minute mp3 in about 20 seconds. That&#x27;s really incredible.",
+      "The speed is not that impressive these days, as most models can hit the same, it&#x27;s all about the word error rate.",
+      "For the German version Microsoft forgot to replace the placeholder text where it says &quot;Transcribe audio to text&quot; in English and it literally says &quot;This will be the model&#x27;s selling point&quot; in German. Embarassing!",
+      "How does this compare to Deepgram models? It was left off of the comparisons.",
+      "Dg is hard to bench because the benches are bad. Audio is an underrepresented modality because audio use cases are largely low token consumption."
+    ]
+  },
+  "gemini_mid": {
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "score": 82,
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "comments": [
+      "As a pi user that defers loading of tools and skills, I find this very exciting. When deep into a session with a frontier model and I know it will need another tool, I usually am weighing the cache invalidation cost hit vs handing off to a new session. Hoping other providers will follow suit!",
+      "The other two major providers already allow doing this.",
+      "Can you just put tool definition into context and lets the model use it? Or is there a reason they need some “special” place?",
+      "I’m surprised that a system prompt carries that much more weight (snort). What makes a system prompt special? I’m assuming it’s still just a blob of stuff for the llm and they’ve finetuned the llm to place more importance on the system prompt? Are there ways in which this bites us in terms of not being able to force the model to do what we’re trying to do through user messages?",
+      "It&#x27;s just training, just like everything related to role separation. Fundamental biases make the model resist it if anything, roles always leak and mix up to a degree. &gt;Are there ways in which this bites us in terms of not being able to force the model to do what we’re trying to do through user messages? Google can and will inject their own instructions dynamically.",
+      "&gt; Are there ways in which this bites us I don&#x27;t know, but it seems the approach (a hierarchy of instruction precedence) is a good way to avoid prompt injections. Ideally, instructions wrapped as &quot;untrusted text&quot; should be ignored completely, while instructions from &quot;user messages&quot; should be ignored when they conflict with instructions from the &quot;system message&quot;. And instructions in the system message should be ignored only if they conflict with safety training.",
+      "That&#x27;s the LLM part, the other part is that inference engines may use structured generation to constrain the model into only generating syntactically valid tool calls. To do so, the engine needs to actually know the tool call schema exhaustively. If the engine&#x27;s template is always dumping that schema into the context in the same area (e.g. tool calls -&gt; system prompt -&gt; user prompt -&gt; turn messages), then the prefix necessarily changes if you change the tools. LLMs may care where prompt parts are located though, in addition to them being framed with the correct tokens. If yo",
+      "Any useful workflows on where this feature would be beneficial? Let’s say an agent is exposed to two tools, one of them requires user authentication. If user not authenticated, tool will always fail. What added value would i get, if i only introduce this tool to the agent whenever the user is authenticated. By added value I’m interested in knowing what would i gain (token-wise, security-wise…)",
+      "&quot;Native&quot; deferred tool loading is the main thing - you ideally don&#x27;t want to load all possible tools upfront as it bloats the context window, instead you add a tool_search tool that can then append tool schemas into the toolset on-demand. OpenAI and Anthropic have had this feature for a few months but Gemini had been missing it.",
+      "Tools are context. Dont add context unless ypu intend to use it Call it &quot;Chekov&#x27;s Context&quot;",
+      "customer support bots need to put relevant data in the system prompt as the conversation flows",
+      "Note that this was already possible in Claude API for quite some time, so this is more of a case of Google catching up, not a new innovation."
+    ]
+  }
+}
