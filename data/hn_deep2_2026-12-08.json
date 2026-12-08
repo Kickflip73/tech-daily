@@ -1,0 +1,154 @@
+[
+  {
+    "title": "A Better UTF-8 Automaton",
+    "score": 81,
+    "descendants": 10,
+    "url": "https://orlp.net/blog/utf8-dfa/",
+    "comments": [
+      {
+        "by": "ape4",
+        "text": "In case anyone doesn&#x27;t know, DFA is\n https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Deterministic_finite_automaton "
+      },
+      {
+        "by": "i2talics",
+        "text": "This is very cool, especially the part about using Z3 to generate constants."
+      },
+      {
+        "by": "Jaxan",
+        "text": "Isn’t this exactly the same automaton as in  https:&#x2F;&#x2F;bjoern.hoehrmann.de&#x2F;utf-8&#x2F;decoder&#x2F;dfa&#x2F;  ? Only the sync state is added. EDIT: oh the article also links to that. It seems the automata are the same, but the implementation is different?"
+      },
+      {
+        "by": "balgyeon",
+        "text": "[dead]"
+      },
+      {
+        "by": "7bit",
+        "text": "Am I blind or does the article not explain why it is better? I&#x27;m no UTF expert, so it&#x27;s not obvious to me."
+      }
+    ]
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "score": 172,
+    "descendants": 88,
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "comments": [
+      {
+        "by": "deckar01",
+        "text": "&gt; If anyone at GitHub is out there. Look at the stats for how many different projects on average that a user PRs a day (that they aren’t a maintainer of). My analysis of a recent day using gharchive showed 99% 1, 1% 2, 0.1% 3. There are so few people PRing 5+ repos I was able to review them manually. They are all bots&#x2F;scripts. Please rate limit unregistered bots.  https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47269450 "
+      },
+      {
+        "by": "themaxdavitt",
+        "text": "I have had Claude offer to open up PRs on my behalf multiple times to upstream changes from a local fork. Presumably some of this spam is just well-intentioned developers accepting similar offers, not thinking about the effect they’re having on the OSS ecosystem."
+      },
+      {
+        "by": "nixpulvis",
+        "text": "Collective moderation would require codified community standards in order to not punish people in one part of the community for rules only valid in another. This is going to be a mess, and care needs to be given to avoid well-intentioned developers from being punished. We need to steer people in the right way as we all are still learning the evolving norms."
+      },
+      {
+        "by": "wavemode",
+        "text": "Many projects at this point just don&#x27;t accept unsolicited pull requests. For example the Lean project has a bot auto-close new PRs unless you&#x27;re approved. You would only get approved by opening an issue and having a discussion with the maintainers about what you want to change and why. If the issue is not really an issue you just close it. If it truly is an issue, and you discuss and agree in advance on the proposed approach on how to solve it, the subsequent PR becomes much easier to review since now you have a mental model for the code changes and their rationale."
+      },
+      {
+        "by": "nerdypepper",
+        "text": "tangled has got the vouch network, with very similar ideas [0]. individuals vouch&#x2F;denounce for trusted accounts, thereby forming a &quot;blocklist&quot; or &quot;trustlist&quot; for themselves. when viewing an untrusted account, the UI tells you if anybody on your trustlist has vouched&#x2F;denounced them, forming an N+1 network of trusted discovery. [0]:  https:&#x2F;&#x2F;blog.tangled.org&#x2F;vouching&#x2F; "
+      },
+      {
+        "by": "dualvariable",
+        "text": "&gt; However, because I know that the only human involved is playing telephone through an LLM, I don’t see any reason to do one or two rounds of iteration on something that I can just do locally (with my own LLM, as needed). There&#x27;s a real problem here. If we&#x27;re all doing LLM-assisted coding then the value for the human comes in the back-and-forth with the LLM, reading the plan, adjusting the plan, hitting issues and trying different ideas, etc.  That is now how authors maintain some connection with their own codebase. For a PR thrown over the wall, as the contributor disappears into the ether, so does that information about what choices were made and (most importantly) why. The end result of this, I think, is that PRs will wind up needing to get turned off on open source projects.  Maintainers will need to be the ones generating the code.  Then the maintenance burden will shift to issue triage."
+      }
+    ]
+  },
+  {
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "score": 145,
+    "descendants": 112,
+    "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+    "comments": [
+      {
+        "by": "auntienomen",
+        "text": "At some point, this wildfire will burn out and we&#x27;ll find out which problems and conjectures were AI-resistant.  Are there any obvious candidates to survive? P=NP?  Collatz?  The computation of homotopy groups of spheres?"
+      },
+      {
+        "by": "gus_massa",
+        "text": "Recent related discussion  https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50769342  (260 points | 2 days ago | 165 comments). IIUC the OpenAI version has two different proof but only one of them is verified in Lean, and here the author tries to start a crow sourced approach to verify the other proof in Lean because it&#x27;s his favorite topic."
+      },
+      {
+        "by": "injidup",
+        "text": "I have no idea about the math but something struck. How are all the new conjectures and proofs going to be named if AI&#x27;s are the ones generating them?"
+      },
+      {
+        "by": "JumpCrisscross",
+        "text": "&quot;The last great problem of geometric topology has apparently just succumbed to the AIs&quot; What does this mean? Is the field now more or less solved?"
+      },
+      {
+        "by": "EduardLev",
+        "text": "Is apparently false some math term of art? If not, then I would have expected the title &quot;Apparently, the smooth ... is false&quot; EDIT: Looks like &quot;apparently&quot; some 60 years ago meant &quot;obviously&quot;, which is maybe why it sounds strange as an adverb"
+      },
+      {
+        "by": "krisoft",
+        "text": "I don&#x27;t know what kind of lasagna that is, but i would bite into it. Joking aside. Is &quot;lasagna modules&quot; and &quot;lasagna fillings&quot; a topology term, or just a motivating example here?"
+      }
+    ]
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "score": 233,
+    "descendants": 97,
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "comments": [
+      {
+        "by": "HarHarVeryFunny",
+        "text": "&gt; Think of algorithm design as being a game where there are a few hundred types of Lego bricks, and if you arrange them together in the right way, you get a useful algorithm. Human math is doing that with the constraint that we humans are only able to keep 5-9 objects in our heads at once. AI math is the same, using the same basic Lego bricks, but keeping 6089 objects in its head at once instead - and being able to make much more complicated constructions to show for it. This is a better stated version of what people are referring to as AI math proofs being &quot;brute force&quot;. These aren&#x27;t proofs designed by and for human minds. It&#x27;s not exactly MCTS, but siccing&#x2F;directing an RLVR-trained agent swarm to attack a problem does seem to have a bit of that flavor - exploring a space much larger than a human could while using RLVR-induced sensibilities to limit&#x2F;prune what is being searched. In any case, for now the &quot;lego pieces&quot; being used by AI proofs a"
+      },
+      {
+        "by": "ketzu",
+        "text": "I enjoyed reading this! The opinion part is essentially an answer to the question I&#x27;ve been asking myself recently around the cryptography discussions:     Have us humans been incompetent at research up to now?\n  \nIf we believe that our researchers were competent, then we should extrapolate our results to smarter versions (or one with bigger short term memory) and have faith in our results so far. That&#x27;s essentially the opinion here: We closed in on asymptotically optimal solutions and AI will get us closer (or even) to the asymptote. However, if we believe we were incompetent... AI will possibly shatter our understanding and find solutions beyond our imagination. Personally, I&#x27;ve always felt our cryptographers were fairly competent, so I agree with the conclusions&#x2F;beliefs in the article."
+      },
+      {
+        "by": "jkhdigital",
+        "text": "The explanation of the proof is dense and only worth skimming, unless you’re a math PhD I guess. But the opinion piece afterward is definitely worth reading and I largely agree with it."
+      },
+      {
+        "by": "mocamoca",
+        "text": "I see some posts referring to the author simply as &quot;the author&quot;. He is Vitalik Buterin, co-creator of Ethereum."
+      },
+      {
+        "by": "adrian_b",
+        "text": "I completely agree with the list of predictions located at the end of TFA. At least with the information publicly available for now, that list of predictions appears to be the most likely to happen."
+      },
+      {
+        "by": "ComplexSystems",
+        "text": "What I find interesting about Vitalik&#x27;s argument is that, in the absence of mathematical proofs of the security of cryptographic primitives, much of his optimism seems to come from extrapolating from the kinds of mathematical discoveries current AI systems are making. But there is a big difference between betting that practical algorithms to break these cryptosystems do not exist, and betting that future AI systems will simply not be able to discover them. The latter amounts to betting on the limitations of a technology we&#x27;ve only had about four years of widespread experience with. I&#x27;m not sure I&#x27;d take that bet. Do we want the security of the entire internet to hinge on whether somebody from Stanford comes up with a fundamentally better AI architecture ten years from now? The case doesn&#x27;t make sense. What I would really like to see are prominent figures, researchers, start calling loudly to get the theoretical side of this settled as quickly as possible. There"
+      }
+    ]
+  },
+  {
+    "title": "If you use Tokio, you should override the default allocator",
+    "score": 137,
+    "descendants": 88,
+    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "comments": [
+      {
+        "by": "jph",
+        "text": "Context for newcomers: Tokio is an asynchronous runtime for the Rust programming language. Tokio provides the building blocks needed for writing network applications. The article recommends changing from the default operating system memory allocator to a custom memory allocator more-suitable for a production networking application.  https:&#x2F;&#x2F;crates.io&#x2F;crates&#x2F;tikv_jemallocator  - The prefix &quot;tikv&quot; stands for &quot;Titanium Key Value&quot; which is the database project that needed a better allocator. - The suffix &quot;jemallocator&quot; is because this is the Rust wrapper for the jemalloc memory allocator. - The &quot;je&quot; is because the author is Jason Evans, and the &quot;malloc&quot; is because it&#x27;s a memory allocator. The jemalloc has a 20+ year history in FreeBSD and continues to improve: - It&#x27;s fast be because it minimizes lock contention and reduces memory fragmentation, and aims for high concurrency predictable performance. - It&#x27;s "
+      },
+      {
+        "by": "maxjustus",
+        "text": "A while back, I compared glibc malloc, jemalloc, mimalloc, and snmalloc on a project involving concurrent streaming ZIP construction and uploads to S3, and found that snmalloc nearly doubled upload throughput while using significantly less CPU. Of course, every use case is different, and it’s possible that certain aspects of my implementation gave rise to the performance gap, but snmalloc’s design strikes me as particularly well suited to certain types of workloads you end up running with Tokio.  https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;snmalloc "
+      },
+      {
+        "by": "epochbtc",
+        "text": "Happened to me several times: 1. Write a new network service in Rust 2. Put it into production 3. Hmmm. Memory usage seems to be climbing linearly over time. Must be a memory leak. 4. Spend hours&#x2F;days tracing through the code, trying to find the leak. 6. Out of frustration, finally just switch the allocator 7. Magically solved! Memory gets periodically returned to the OS instead of climbing forever. I&#x27;m not entirely sure why the default allocator is like this but I&#x27;m at the point of using jemalloc for every new project right at the start."
+      },
+      {
+        "by": "hobofan",
+        "text": "For server applications everyone should at least try jemalloc instead of glibc once. Not exactly the pattern outlined in the blog post, but there have been almost a dozen projects I&#x27;ve joined over the years that for no obvious reasons in the code appeared to have some kind of memory leak (memory profiling didn&#x27;t yield any insights), and those memory leaks just disappeared when switching to jemalloc."
+      },
+      {
+        "by": "__s",
+        "text": "note you shouldn&#x27;t use mimalloc crate tho, which is stuck on 3.3.2. Microsoft has since added a rust crate to upstream, but don&#x27;t publish it. Ended up having to vendor it  https:&#x2F;&#x2F;github.com&#x2F;ClickHouse&#x2F;walshadow&#x2F;pull&#x2F;339 "
+      }
+    ]
+  }
+]
