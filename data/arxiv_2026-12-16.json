@@ -1,0 +1,362 @@
+[
+  {
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget spec",
+    "id": "http://arxiv.org/abs/2612.22962v1",
+    "published": "2026-12-14T18:59:51Z"
+  },
+  {
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limi",
+    "id": "http://arxiv.org/abs/2612.22960v1",
+    "published": "2026-12-14T18:59:41Z"
+  },
+  {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires",
+    "id": "http://arxiv.org/abs/2612.22959v1",
+    "published": "2026-12-14T18:59:36Z"
+  },
+  {
+    "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+    "summary": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is ",
+    "id": "http://arxiv.org/abs/2612.22954v1",
+    "published": "2026-12-14T18:59:19Z"
+  },
+  {
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given ",
+    "id": "http://arxiv.org/abs/2612.22953v1",
+    "published": "2026-12-14T18:59:16Z"
+  },
+  {
+    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+    "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conve",
+    "id": "http://arxiv.org/abs/2612.22952v1",
+    "published": "2026-12-14T18:59:13Z"
+  },
+  {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet exist",
+    "id": "http://arxiv.org/abs/2612.22951v1",
+    "published": "2026-12-14T18:59:05Z"
+  },
+  {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten de",
+    "id": "http://arxiv.org/abs/2612.22942v1",
+    "published": "2026-12-14T18:58:06Z"
+  },
+  {
+    "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+    "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step.   We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference",
+    "id": "http://arxiv.org/abs/2612.22941v1",
+    "published": "2026-12-14T18:58:03Z"
+  },
+  {
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such",
+    "id": "http://arxiv.org/abs/2612.22939v1",
+    "published": "2026-12-14T18:57:58Z"
+  },
+  {
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "summary": "Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn such behaviors from interaction data but may struggle with complex task reasoning and failure recovery. We introduce PRIORA, a RUA harness built around an MLLM. PRIORA integrates multimodal reasoning and learned action priors through a shared action interface. Motion proposals from the action found",
+    "id": "http://arxiv.org/abs/2612.22936v1",
+    "published": "2026-12-14T18:57:45Z"
+  },
+  {
+    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+    "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout serv",
+    "id": "http://arxiv.org/abs/2612.22935v1",
+    "published": "2026-12-14T18:57:31Z"
+  },
+  {
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduc",
+    "id": "http://arxiv.org/abs/2612.22933v1",
+    "published": "2026-12-14T18:57:06Z"
+  },
+  {
+    "title": "FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search",
+    "summary": "Short-video search pre-ranking must score thousands of candidate videos per query under strict latency constraints. The prevailing two-tower architecture, though efficient, lacks early cross-side interaction and struggles to capture query-conditioned matching signals. Existing interaction-enhanced methods mostly follow a discriminative alignment paradigm that fits one tower toward averaged representations, which weakens fine-grained supervision and obscures the inherent semantic diversity among relevant videos. We propose FiGen, a Fine-grained Generative alignment framework that reformulates c",
+    "id": "http://arxiv.org/abs/2612.22932v1",
+    "published": "2026-12-14T18:57:03Z"
+  },
+  {
+    "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+    "summary": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (VR) human demonstrations. First, the ImPress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting",
+    "id": "http://arxiv.org/abs/2612.22931v1",
+    "published": "2026-12-14T18:57:03Z"
+  },
+  {
+    "title": "The minimax regret of convex bandits on an interval",
+    "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the su",
+    "id": "http://arxiv.org/abs/2612.22929v1",
+    "published": "2026-12-14T18:56:14Z"
+  },
+  {
+    "title": "Exact (Min-Cost) Arborescence Packing and Tree Packing in Almost-Linear Time",
+    "summary": "We give a randomized algorithm for min-cost exact arborescence packing in $m^{1+o(1)}$ time when the cost is bounded by a polynomially large $W$, which improves previous works [Gab95, BHKP08, Zho26] even when costs are not involved. In undirected graphs, we also give min-cost $k$-tree packing when the graph contains $k$ edge-disjoint spanning trees in $m^{1+o(1)}$ time independent of $k$. The results also extend to the min-cost version of $k$-intersection [Gab95] and forest packing for general graphs, by a simple reduction.   Our algorithm extends the novel iterative arborescence sampling proc",
+    "id": "http://arxiv.org/abs/2612.22926v1",
+    "published": "2026-12-14T18:56:04Z"
+  },
+  {
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion trans",
+    "id": "http://arxiv.org/abs/2612.22925v1",
+    "published": "2026-12-14T18:55:41Z"
+  },
+  {
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrai",
+    "id": "http://arxiv.org/abs/2612.22924v1",
+    "published": "2026-12-14T18:55:40Z"
+  },
+  {
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared represent",
+    "id": "http://arxiv.org/abs/2612.22921v1",
+    "published": "2026-12-14T18:54:06Z"
+  },
+  {
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "summary": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier ta",
+    "id": "http://arxiv.org/abs/2612.22920v1",
+    "published": "2026-12-14T18:54:04Z"
+  },
+  {
+    "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+    "summary": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, complicating its interpretation. For the QT interval, delayed adaptation to heart rate is well established as QT-RR hysteresis; T-amp may exhibit similar heart-rate dependence, differing between exercise and recovery at the same rate, while a single average value cannot capture these dynamics. Further",
+    "id": "http://arxiv.org/abs/2612.22916v1",
+    "published": "2026-12-14T18:52:48Z"
+  },
+  {
+    "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+    "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection for cone-beam rigid motion. We combine geometry gradients through a forward projector, its exact discrete adjoint (transpose), backprojection and FBP operators for 2D CT. We present TorchTomo, a PyTorch library for parallel-, fan- and cone-beam CT in which the per-view angles, detector and source sh",
+    "id": "http://arxiv.org/abs/2612.22915v1",
+    "published": "2026-12-14T18:52:31Z"
+  },
+  {
+    "title": "Automated discovery of quantum-enhanced telescopes",
+    "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements. When two telescopes share a single path-entangled auxiliary photon, passive local measurements can access at most half of the available phase infor",
+    "id": "http://arxiv.org/abs/2612.22914v1",
+    "published": "2026-12-14T18:52:28Z"
+  },
+  {
+    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+    "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Yet its results may change depending on the training seed. In this study, the effect of training seeds is measured, and the trained UDF is compared with a training-free precomputed point-cloud distance grid (PDG), combined with caching and pla",
+    "id": "http://arxiv.org/abs/2612.22913v1",
+    "published": "2026-12-14T18:52:09Z"
+  },
+  {
+    "title": "Unified Weakly Modular Function Guarantees",
+    "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively. Both problems can be formulated as maximizing a monotone set function under a cardinality constraint. A natural approach is batch greedy, which selects in each round the items with the largest individual marginal gains. The performance of b",
+    "id": "http://arxiv.org/abs/2612.22912v1",
+    "published": "2026-12-14T18:51:28Z"
+  },
+  {
+    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+    "summary": "Reliable transport of magnetic solitons such as skyrmions is hindered by material inhomogeneities that can pin or deflect their motion. Here, we demonstrate that reinforcement learning exploits the skyrmion's motion to achieve adaptive transport without prior knowledge of the defect landscape. Using only recent skyrmion motion and applied currents, the controller adjusts the drive-direction. A strategy trained exclusively on single defects transfers to multi-defect landscapes without retraining, while curriculum learning further improves transport through complex disorder. The controller also ",
+    "id": "http://arxiv.org/abs/2612.22908v1",
+    "published": "2026-12-14T18:50:45Z"
+  },
+  {
+    "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+    "summary": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or task, however, often requires costly demonstrations. With one demonstration per task on LIBERO, we find that nearly 30% of failures in a video-pretrained WAM arise from acting on the wrong object or at the wrong stage. We present Spotlight-WAM, which employs interaction grounding as a prior to specify what to act on at each stage of the task. The policy takes a signed distance map of the active tar",
+    "id": "http://arxiv.org/abs/2612.22905v1",
+    "published": "2026-12-14T18:49:33Z"
+  },
+  {
+    "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+    "summary": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language models is not well understood. In this paper, we present the first controlled study of how code-switching emerges in language models during bilingual pre-training. We pre-train English-German bilingual language models on controlled corpora without mixed-language documents, and show that these models ca",
+    "id": "http://arxiv.org/abs/2612.22901v1",
+    "published": "2026-12-14T18:47:20Z"
+  },
+  {
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automated design rule check (DRC). Only 206 (31%) met every applicable engineering criterion. In layouts t",
+    "id": "http://arxiv.org/abs/2612.22897v1",
+    "published": "2026-12-14T18:46:28Z"
+  },
+  {
+    "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+    "summary": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four benchmarks, the binding constraint is zero coverage: items that no pool member answers correctly. In two-model pools near 0.3B, 43-63% of items receive no correct answer from any member in one attempt each; by 4B this falls to 5% on GSM8K but remains 22% on MATH-500. On free-response tasks the norma",
+    "id": "http://arxiv.org/abs/2612.22896v1",
+    "published": "2026-12-14T18:46:24Z"
+  },
+  {
+    "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+    "summary": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Consequently, there remains a critical gap in tools that visually and interactively capture how individual convolutional kernels evolve holistically across training epochs, independent of specific target classes. To address this, we present SeeNN Visualizer, an open-source interactive visualization and interpretability pipeline designed to foster intuitive comprehension of CNN training dynamics. Drawin",
+    "id": "http://arxiv.org/abs/2612.22894v1",
+    "published": "2026-12-14T18:46:05Z"
+  },
+  {
+    "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+    "summary": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released weights (POTATR) gets 85% of tables exactly right on pages with up to 20 cells, but only 40% on pages with more than 250 (exact match columns of Table 8, Appendix C). We present AE3-TL, which pairs the D-FINE real-time detection transformer with a relation head for captions and footers. Starting from an ImageNet backbone, it is trained on table crops and then on full pages, in about 200 H100-hours",
+    "id": "http://arxiv.org/abs/2612.22892v1",
+    "published": "2026-12-14T18:45:03Z"
+  },
+  {
+    "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+    "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine Move-Only Rust (edition 2024), and Linear Stim QEC (evaluated strictly under the classical Stim stabilizer simulator rather than physical quantum hardware), paired with four-way formal verifi",
+    "id": "http://arxiv.org/abs/2612.22881v1",
+    "published": "2026-12-14T18:40:46Z"
+  },
+  {
+    "title": "Recovering Smooth Signals from Noisy Adaptive Measurements",
+    "summary": "Suppose one of $n$ adaptive continuous measurements is exact and each of the others has error at most $1/2$ on a scale of $[-1,1]$. For the unit ball of $H^1_0(0,π)$ with the derivative norm, the optimal worst-case $L^2$ recovery error is of order $1/n$ if the exact measurement comes first and $2^{-n}$ if it comes last. We determine the error for any prescribed sequence of precisions. In particular, when every error is at most $δ$, the optimal error is of order $[L\\log_2(1+2^n/L)]^{-1}$, where $L=\\log_2(1/δ)$. Our lower bound matches Colbrook's upper bound uniformly for $n\\ge1$ and $0<δ\\le1/2$",
+    "id": "http://arxiv.org/abs/2612.22873v1",
+    "published": "2026-12-14T18:36:24Z"
+  },
+  {
+    "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+    "summary": "In software development, design, test design, verification and repair, and specification change are often treated in separate frameworks, so analysis from an earlier stage fails to carry over to the next decision. We use SHIGURE, the edition of Algebraic Architecture Theory (AAT) that introduces schemes and stacks, to formulate structures, quantities, and permitted changes from a family of required rules (Laws) as a single geometric space. Contrasting observations with permitted edit operations on this space determines when a repair can be chosen without uniquely identifying the implementation",
+    "id": "http://arxiv.org/abs/2612.22869v1",
+    "published": "2026-12-14T18:33:47Z"
+  },
+  {
+    "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+    "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than ",
+    "id": "http://arxiv.org/abs/2612.22864v1",
+    "published": "2026-12-14T18:31:53Z"
+  },
+  {
+    "title": "Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight Analysis of $k$-Opt",
+    "summary": "The (1,2)-TSP is a special case of the TSP in which each edge has cost either 1 or 2. The best previously known approximation ratio for this problem is $\\frac{8}{7}$. In this paper, we show that the approximation ratio of the $k$-Opt algorithm for the (1,2)-TSP is at most $\\frac{11}{10}+O\\left(\\frac{1}{\\log(k)}\\right)$. This asymptotic bound matches the lower bound of $\\frac{11}{10}$ for every fixed $k$. In particular, for every fixed $ε>0$, the $k$-Opt algorithm with sufficiently large constant $k$ yields a polynomial-time $\\left(\\frac{11}{10}+ε\\right)$-approximation algorithm.",
+    "id": "http://arxiv.org/abs/2612.22863v1",
+    "published": "2026-12-14T18:31:32Z"
+  },
+  {
+    "title": "The Integrality Gap for Path TSP is 3/2",
+    "summary": "We prove that the integrality gap of the standard Held--Karp linear programming relaxation for metric $s$-$t$ Path TSP is $3/2$. This matches the well-known lower bound and improves the previous upper bound of $1.5273$ by Zhong (2020). The proof is constructive: a deterministic polynomial-time algorithm rounds any feasible solution $x$ of the relaxation into a path from $s$ to $t$ that visits every vertex exactly once and costs at most $\\frac{3}{2} c^\\top x$, where $c$ is the vector of edge costs. For TSP, Wolsey's analysis of Christofides' algorithm bounds the cost of a minimum spanning tree ",
+    "id": "http://arxiv.org/abs/2612.22861v1",
+    "published": "2026-12-14T18:31:04Z"
+  },
+  {
+    "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
+    "summary": "Coding agents often try a task several times, and a scoring model picks the attempt to keep. We checked those picks against the projects' real test suites on two SWE benchmarks: 35% and 45% of the committed trajectories were silent failures, where the agent said it was done, the scorer agreed, and the tests failed. The proposed safeguard is disagreement among a second panel of critics: when four independent reward models give the pick very different scores, flag it. We pre-registered this test and ran it on the trajectories the scorer actually committed, measured against the scorer's own score",
+    "id": "http://arxiv.org/abs/2612.22849v1",
+    "published": "2026-12-14T18:24:34Z"
+  },
+  {
+    "title": "Reins: Agentic Autonomous Driving",
+    "summary": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, and commits to a driving trajectory. In the CARLA simulator, Gemini 4 Neon sets a new camera-only state-of-the-art result on Bench2Drive ahead of GPT-6.2 Sol and Claude Opus 5.5, and",
+    "id": "http://arxiv.org/abs/2612.22840v1",
+    "published": "2026-12-14T18:15:58Z"
+  },
+  {
+    "title": "A 1.94281-Approximation for $k$-MST",
+    "summary": "The $k$-minimum spanning tree problem ($k$-MST) asks for a minimum-cost tree on exactly $k$ vertices of an edge-weighted graph. We give a deterministic polynomial-time $1.94281$-approximation for connected undirected graphs with nonnegative rational edge costs. The algorithm uses past component growth to pay for new connections. It then varies a common vertex budget and reuses a single purchased tree to preserve part of the saving while adjusting the output to exactly $k$ vertices.",
+    "id": "http://arxiv.org/abs/2612.22839v1",
+    "published": "2026-12-14T18:14:59Z"
+  },
+  {
+    "title": "Attaining the limits of quantum hypothesis testing: Optimal errors up to constant factors",
+    "summary": "Quantum Stein's lemma concerns distinguishing two quantum states by making use of many identical copies of them. One constrains the probability of rejecting the first state when it was prepared and minimizes the probability of accepting it when the second was prepared. The negative logarithm of this minimum has a leading term linear in the number of copies and a known square-root correction. For every fixed error tolerance in $(0,1)$, we prove that the next term in the negative logarithm of the minimized error probability is one-half the logarithm of the number of copies, with a bounded remain",
+    "id": "http://arxiv.org/abs/2612.22836v1",
+    "published": "2026-12-14T18:12:40Z"
+  },
+  {
+    "title": "Explicit Lower Bounds on Multiplicative Complexity",
+    "summary": "The multiplicative complexity $C_\\wedge(f)$ of a Boolean function $f \\colon \\mathbb{F}_2^n \\to \\mathbb{F}_2$ is the minimum number of binary AND gates in a circuit over $\\{\\wedge,\\oplus\\}$ with negations on wires computing $f$ (equivalently, the minimum number of nonlinear gates in a circuit over the full binary basis). By a counting argument, almost all $n$-bit Boolean functions have multiplicative complexity $Θ(2^{n/2})$. Yet, surprisingly, in the nearly four decades since Mirwald and Schnorr (1987) and Schnorr (1988), the best known lower bound for an explicit family of Boolean functions re",
+    "id": "http://arxiv.org/abs/2612.22834v1",
+    "published": "2026-12-14T18:11:33Z"
+  },
+  {
+    "title": "BlitzRank++ with Decision Models: Effective Reranking at Lower Cost",
+    "summary": "Decision models such as Jev return probabilities over explicit answer options, allowing retrieved candidates to be judged through relevance grades or direct choices. We show that these models are effective and efficient rerankers out of the box, without taskspecific fine-tuning. Across TREC DL, BEIR, BRIGHT, and Mr. TyDi, the cheapest tested decision model, pplx-decider, exceeds Cohere Rerank 5 Pro and Voyage rerank-3, two hosted pointwise rerankers from fall 2026, by 1.8 and 0.6 points in four-benchmark average nDCG@10, respectively, at only 59% and 52% of their API cost. To achieve these res",
+    "id": "http://arxiv.org/abs/2612.22833v1",
+    "published": "2026-12-14T18:11:30Z"
+  },
+  {
+    "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+    "summary": "Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some. We introduce MATCHA, a scheduler that takes the best of existing trackers to finish a task as the user wants. A user or an LLM agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. Because handovers between trackers succeed only from suit",
+    "id": "http://arxiv.org/abs/2612.22832v1",
+    "published": "2026-12-14T18:10:43Z"
+  },
+  {
+    "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+    "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared w",
+    "id": "http://arxiv.org/abs/2612.22831v1",
+    "published": "2026-12-14T18:10:32Z"
+  },
+  {
+    "title": "The FIFO Queue Is in Common2",
+    "summary": "We show that the FIFO queue is in Common2, answering a question open since Afek, Weisberger and Weisman defined the class in 1993. For every $n \\ge 2$, we construct a deterministic, wait-free, linearizable $n$-process FIFO queue from registers and test-and-set bits in which every operation takes $O(n)$ steps. This step complexity is optimal, since Dequeue requires at least $n-1$ steps from any historyless base objects. Rather than agreeing on an order for their items, enqueuers publish nested prefixes of a counter vector, and dequeuers match numbered tickets to items from these prefixes using ",
+    "id": "http://arxiv.org/abs/2612.22825v1",
+    "published": "2026-12-14T18:07:52Z"
+  },
+  {
+    "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
+    "summary": "Rewards for learned robot policies are generally designed for trainability and against reward hacking, not to state the semantic intent of the task. Signal Temporal Logic (STL) states the intent of complex behaviors directly, as requirements over bounded time windows, so a runtime monitor of an STL specification checks what the robot does against what the task demands. An exact online STL monitor decides a bounded specification once the observed prefix settles it, while learned monitors commit earlier with statistical guarantees that are not checked exactly against it. We build learned STL mon",
+    "id": "http://arxiv.org/abs/2612.22822v1",
+    "published": "2026-12-14T18:06:01Z"
+  },
+  {
+    "title": "Polynomial-Size Multicut-Mimicking Networks and Polynomial Kernels for Edge Multiway Cut and Edge Multicut",
+    "summary": "A multicut-mimicking network preserves the minimum number of edges needed to separate any prescribed set of terminal pairs in a graph. Wahlström (2022) asked whether such networks of size polynomial in the total terminal degree $κ$ exist and can be constructed efficiently. We answer both questions affirmatively. For every undirected unweighted graph, we construct in deterministic polynomial time a network with at most $κ^6+κ$ edges, improving the previous quasipolynomial bound.   A threshold version of the construction yields deterministic kernels for two important cut problems. For Edge Multi",
+    "id": "http://arxiv.org/abs/2612.22821v1",
+    "published": "2026-12-14T18:05:27Z"
+  },
+  {
+    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+    "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce an interactive simulation benchmark for evaluating diagnostic assistants across the symbolic to neura",
+    "id": "http://arxiv.org/abs/2612.22815v1",
+    "published": "2026-12-14T18:01:33Z"
+  },
+  {
+    "title": "Improvements in determining the order of irreducible quadratic polynomials",
+    "summary": "The order of an irreducible polynomial over a finite field is a foundational concept across Applied Mathematics and Computer Science. However, finding the order $r$ of a degree-$n$ irreducible polynomial $f(x)$ over $\\mathbb{F}_q$ by brute force is computationally intractable because $r$ divides $q^n - 1$, which grows rapidly as $q$ or $n$ increases. To address this, this study presents improved methods for determining the order of irreducible quadratic polynomials over any finite field. It focuses on determining the quasi-order $ρ$ of $f(x)$. Since $ρ$ is guaranteed to be a positive integer d",
+    "id": "http://arxiv.org/abs/2612.22811v1",
+    "published": "2026-12-14T17:59:30Z"
+  },
+  {
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), O",
+    "id": "http://arxiv.org/abs/2612.22806v1",
+    "published": "2026-12-14T17:57:26Z"
+  },
+  {
+    "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+    "summary": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additional facilities to leverage past search information in decision-making. Rather than considering SO, AMP, and VNS as separate and/or sequential approaches, we show how they are related. VNS provides a specific approach for controlling neighborhood changes, while SO and AMP provide a m",
+    "id": "http://arxiv.org/abs/2612.22803v1",
+    "published": "2026-12-14T17:56:36Z"
+  },
+  {
+    "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+    "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHEESE, co-designing proactive learned KV eviction with a low-intrusion sparse serving runtime. A light",
+    "id": "http://arxiv.org/abs/2612.22802v1",
+    "published": "2026-12-14T17:55:25Z"
+  },
+  {
+    "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+    "summary": "We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) judging. On MATH-500, our baseline GRPO run does not measurably improve pass@1 over the base model (p=0.88; 95% CI [-1.4, +1.2] pp). PROF-filtered training reliably outperforms this baseline (+2.9 pp, p<0.001), but the comparison cannot show that PROF mitigates entropy collapse: the c",
+    "id": "http://arxiv.org/abs/2612.22800v1",
+    "published": "2026-12-14T17:52:54Z"
+  },
+  {
+    "title": "Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction",
+    "summary": "Recursive learning, which trains a model on synthetic data generated by the model itself, is an important training paradigm in machine learning. Understanding why and when such self-feedback improves model performance remains an intriguing challenge. To provide insights into this phenomenon, we consider recursive learning with least-squares gradient flow under a high-dimensional linear model. We show that, although synthetic outcomes generated by the model itself add no new measurements, they can improve prediction through implicit ensembling. Specifically, we derive an exact representation of",
+    "id": "http://arxiv.org/abs/2612.22799v1",
+    "published": "2026-12-14T17:52:34Z"
+  },
+  {
+    "title": "BEP: Enforcing Energy Budgets for Individual Sessions in Adaptive Video Streaming",
+    "summary": "Delivering high quality of experience (QoE) within a limited energy budget is challenging for adaptive bitrate (ABR) streaming. However, fixed energy weights cannot directly constrain individual session consumption under varying network conditions. We propose Budget Enforcement via Projection (BEP), which preserves the BOLA bitrate proposal, estimates the energy required for the remaining video, and adaptively allocates surplus energy to constrain each bitrate decision. Experiments on network traces demonstrate that BEP meets a 3.50 Wh budget in 92.9% of sessions, compared with 73.6% for weigh",
+    "id": "http://arxiv.org/abs/2612.22795v1",
+    "published": "2026-12-14T17:51:47Z"
+  },
+  {
+    "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+    "summary": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark for s",
+    "id": "http://arxiv.org/abs/2612.22794v1",
+    "published": "2026-12-14T17:51:40Z"
+  },
+  {
+    "title": "Last-Iterate Convergence with Optimal Regret from Action Counts Alone",
+    "summary": "Two players can converge almost surely to a mixed equilibrium in their current strategies while guaranteeing $O(\\sqrt T)$ regret against every opposing action sequence, even when each observes only the date and the opponent's cumulative action count. This disproves a conjecture of Muthukumar, Phade and Sahai. For every fixed competitive two-action game, we determine the sharp almost-sure rate of convergence. A pair of jointly designed count tables attains $O(t^{-1/8}\\sqrt{\\log\\log t})$, even with bounded count errors fixed before play. With exact counts, every pair of deterministic count table",
+    "id": "http://arxiv.org/abs/2612.22793v1",
+    "published": "2026-12-14T17:51:37Z"
+  }
+]
