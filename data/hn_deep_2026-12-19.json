@@ -1,0 +1,1971 @@
+[
+  {
+    "id": 50940325,
+    "title": "Mistral 5 Nano and Flash",
+    "score": 1643,
+    "descendants": 388,
+    "url": "https://mistral.ai/news/mistral-5/",
+    "comments": [
+      {
+        "by": "unsloppable",
+        "text": "We're getting really close to having something flip the math on a Claude subscription. Noting the models don't need to be better than Claude opus. What they need is to be cheaper than a max plan and good enough to get real work done. It does not require the models to be as good for the math to work. Simply no longer providing capital to anthropic and having real privacy by running your own models on spot instances is enough for many people to forego a questionable amount of reasoning ability. Most of my harness worked fine on opus 4. 5.5 is leaps and bounds better but better enough to keep me supplying anthropic with training material and paying for the privilege? Not so sure."
+      },
+      {
+        "by": "segmondy",
+        "text": "Their last 4 models I have downloaded have been not lived up to their benchmark. I hope the nano is true tho. The flash loses to the latest deepseek despite being larger, deepseek is faster, cheaper and smarter. However the nano beats inkling2small, qwen3.8flashNext. so seems like a good replacement if benchmark lives up to it, qwen4-35b still beats it for the GPU poor. I'm rooting for Mistral, hope they get a solid foot back in the game, EU needs at least 1 solid player."
+      },
+      {
+        "by": "ttul",
+        "text": "My broader conclusion is that Mistral has made a significant breakthrough in parameter efficiency, but even with Mistral 5, they are still quite far from the Pareto frontier. Still, WAY closer than before, which is awesome. According to Artificial Analysis, gpt-6.2-sol uses approximately 65% fewer output tokens to complete the same benchmark suites. Consequently, despite charging 16.7 times as much per output token as Mistral 5 Flash, Sol at maximum reasoning effort costs only 22% more per benchmark task to deliver better outputs. Benchmarks are not everything, but they are _something_. I think what this means is that, for now, closed models are safe. But if for some reason you have to use an open model, Mistral's new batch are maybe good enough that you won't notice much of a difference for many workloads. And that's undeniably good news."
+      },
+      {
+        "by": "meetpateltech",
+        "text": "Mistral 5 HF repo is now live: https://huggingface.co/collections/mistralai/mistral-5"
+      },
+      {
+        "by": "SwellJoe",
+        "text": "Nano scoring so high on the cybersecurity benchmarks makes it very useful in the context of always-on security scanning/auditing. Cheap and fast enough to run on every commit, smart enough to catch the stuff a lot of attackers are using Kimi K3.1 to find (both score 64 on the AA cyber index). It's also locally runnable on relatively modest hardware; a DGX Spark or a Strix Halo can run a 5-bit or 6-bit quantization very comfortably and with a big context (though I assume it loses a little intelligence at the smaller quantizations)."
+      },
+      {
+        "by": "bsboxe",
+        "text": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Prev... Nano is benchmarking very well compared to Qwen 3.8 FN in their testing. Hopefully the benchmarks reflect real life usage. Mistral have been lagging a bit and it would be amazing to see them more competitive."
+      },
+      {
+        "by": "minimaxir",
+        "text": "I recently got a 96 GB M5 Ultra Mac Studio for working with local models and Mistral 5 Nano appears very compelling for those specs. With a 4-bit MLX quant of Qwen4-35B-3B, my machine uses about 30-50GB of memory with oMLX; with the released 4-bit quant I suspect it'll use 70-90GB memory (maybe less; HF page says it can run on a 80GB H100) which still leaves a decent RAM buffer for normal computer use. However, it's much better coding and apparently with decent speeds so the tradeoff is more than worth it. EDIT: From some optimized PRs adding support to the relevant MLX libraries ( https://github.com/jundot/omlx/pull/6567 ) it's ~60 GB memory with 105 tok/s on a M3 Ultra, so double that speed on a M5 Ultra. Very spicy."
+      },
+      {
+        "by": "guybedo",
+        "text": "i didn't expect these new Mistral models to be that good honestl. Looking at the benchmarks: - Nano is performing better than Qwen4 35B A3B and Qwen3.8-Flash-Next - Flash is performing better than Amazon Ergo and is almost on par with latest DeepSeek Flash. Baguette powered LeChat"
+      },
+      {
+        "by": "chriddyp",
+        "text": "Wow, they are back. Mistral 5 Flash landed on our pareto frontier in our data analytics exam [1]. Joins the honor roll in getting 41/43 questions correct (an A). Marginally better than other models in its price class like Haiku 5.5 (B), DeepSeek V4.1 Flash (A-), Muse Ember 1.1 (B+). Biggest story feels like how much of a huge improvement this release is over their previous generations. Mistral Large 4 was a \"C\" student and Nemotron 3.5 Super VL was a \"D+\" student. Both of these were released just 2 months ago in October! Veeery cheap too. This class of models is almost 100x cheaper than the models on the other end of the spectrum. Only cost $0.40 to finish the 43 question exam, compared to $35 for models like Fable. [1] https://plotly.com/blog/mistral-5-flash-plotly-data-analytic..."
+      },
+      {
+        "by": "barrell",
+        "text": "Been playing with this for a few hours. I only have Mistral Large 4, GPT Astra 6.2, and DeepSeek Flash 1017 to compare it to. For the last week or so, I've been chatting with agents on an RFC for my language learning app [1]. It's a very large feature, with a lot of moving parts, so I keep trying to put everything on paper, shift things around, find contradictions, etc. I've been using ML4 to do most of the reading, writing, and searching. I've occasionally used DS/GPT to chime in/audit, but rarely have had actionable feedback from those models, even though there are still lots of gaps of logic in the RFC. Most LLMs either agree with the RFC blindly or hallucinate gaps in logic based on faulty assumptions. Ran a short prompt with Mistral Flash 5 and it (nearly immediately) identified 10 genuine gaps in logic. A few hours of chatting with it later and I feel like it gave me better results than Astra, faster than DeepSeek, and cheaper than ML4. Pretty small sample size, and I really don't code much with agents, but for this one use case I'm blown away. [1]: https://phrasing.app"
+      },
+      {
+        "by": "akmarinov",
+        "text": "Anthropic had a blog post on how GLM 5.3 is Mythos class when it comes to cybersecurity and the Nano here wipes the floor with it."
+      },
+      {
+        "by": "george_max",
+        "text": "Scores 35.7 on the AA Intelligence Index with just 6.7B active parameters. For comparison: > Amazon Ergo (AA: 38) but 1.1T / 55B active > Tencent Hy4 (35) but 770B / 49B active > Claude Haiku 5.5 Max (37) but ???"
+      },
+      {
+        "by": "layoric",
+        "text": "I really like Mistral and what they are trying to do. Mistral Flash I think is indeed as good or close to DeepSeek v4.1 Flash, but... The cache token pricing is disappointing even at 50% off on OpenRouter. $0.0125 is ~4x DeepSeek's offpeak pricing and 2x on peak. Cache hit pricing is one of the dominant cost drivers for coding, so when using it for actual tasks, it feels a lot more expensive. DeepSeek v4.1 Flash still clearly the winner to me as much as I want to like Mistral's offering."
+      },
+      {
+        "by": "fotcorn",
+        "text": "Gated DeltaNet attention, DeepSeek Sparse Attention, hyper connections, multi token prediction. Looks quite interesting, lets hope the benchmarks are good too. The smaller one (95B, 7B active) should work reasonably well on consumer hardware, similar to Qwen 3.8 next."
+      }
+    ]
+  },
+  {
+    "id": 50951237,
+    "title": "Long Live Anna's Archive",
+    "score": 1102,
+    "descendants": 298,
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "comments": [
+      {
+        "by": "gavinray",
+        "text": "For those of you who don't already know, WeLib is still active. It contains all of Anna's Archive, plus their own collection: https://welib.gl/"
+      },
+      {
+        "by": "tbwriting",
+        "text": "There's a passage in Blood Meridian where the Judge finds an indigenous drawing on a rock, sketches it in his journal, and scratches out the original. Just something that came to mind."
+      },
+      {
+        "by": "k310",
+        "text": "Shadow Library Uptime Monitor (SLUM) https://open-slum.org/"
+      },
+      {
+        "by": "asveikau",
+        "text": "> If you aren't familiar with Project Panama, the AI giant purchased millions of rare books, scanned their pages to train Claude, leaving them with sliced spines, making the books completely unfit for reuse or archival. Slightly off-topic, but one thing I don't get about this project... I mean, I do get it, because companies like Anthropic are selfish and shortsighted, and maybe copyright law is a barrier too. But if Anthropic were somehow obliged to provide open access to their scans of rare books, perhaps in conjunction with publishers where appropriate, it could actually be a good thing. Instead, they destroy the books and who knows what happens to the digitized files in the longer term."
+      },
+      {
+        "by": "mahdi7d1",
+        "text": "I'm just somewhat relieved to have downloaded 50 or something books in the past week before its closure. I downloaded all of the books which interested me from the niche book thread: https://news.ycombinator.com/item?id=50865757"
+      },
+      {
+        "by": "ChrisMarshallNY",
+        "text": "I like this chap’s bio[0]. I enjoy self-deprecating humor. [0] https://murugappan.com/"
+      },
+      {
+        "by": "mft_",
+        "text": "From what I've read: 1) Anna's Archive was taken down via losing server access 2) Torrents from AA are/were available 3) Knowing where to find a particular book within the torrents is currently very difficult / impossible So wouldn't one approach for all of those upset about the loss of AA be to: a) ensure that there's a healthy cohort of volunteers who will seed at least one of the torrents (and/or split the large torrents into a greater number of smaller files to facilitate this, if needed) b) create an index+app that supports searching and then downloads the correct file from within the correct torrent?"
+      },
+      {
+        "by": "botanical",
+        "text": "I think it's clear peer-to-peer networks are the future where sites are censorship-resistant and authorities cannot take it down on a whim; something akin to the InterPlanetary File System without its issues like public Gateways blocking copyrighted content based on abusing DMCA, scaling, seeding, etc."
+      },
+      {
+        "by": "ryangst_1",
+        "text": "all hail https://open-slum.org long live Anna's Archive"
+      },
+      {
+        "by": "ganyu",
+        "text": "At how much of a probability could this takedown be initiated or instigated by ANT?"
+      },
+      {
+        "by": "gordian-mind",
+        "text": "It's fine to protect legal use of intellectual property, that is, stopping someone from selling your book under their name. But piracy should be entirely legal."
+      },
+      {
+        "by": "artifix",
+        "text": "We are definitely in a twilight zone situation. I'd happily pay for books, but they've become a luxury item out of my reach, and the reach of most. I'm not saying that Anna's Archive was the answer, but for millions, that was the only way they could get the information they needed. Books are being destroyed by AI companies to feed their models. Yes, they probably purchased them but they got destroyed after the scans. But the problem is this: the knowledge is migrating from people like you and me to AI. Where will we be in 20 years? Will the only access we have to this store of human knowledge be mediated via AI models that are programmed to only give us a sanitised / politically correct version of the sum total of human creativity? This sure sounds like a 50s sci-fi book ..."
+      },
+      {
+        "by": "gorbachev",
+        "text": "I wonder if lawsuits against Meta and Anthropic would have more teeth if there was a demand the companies would have to wait 70 years after the death of the author to utilize copyrighted content."
+      },
+      {
+        "by": "skyberrys",
+        "text": "I'm not sure if this post is by the author of the linked writing, but I would like to say 'Thank you' to the author. I haven't read your works before but I appreciate your sharing this sentiment."
+      }
+    ]
+  },
+  {
+    "id": 50947153,
+    "title": "The Hacker News community in your city",
+    "score": 820,
+    "descendants": 276,
+    "url": "https://meet.hn",
+    "comments": [
+      {
+        "by": "RiderOfGiraffes",
+        "text": "Why is it that in my profile my interests are (correctly) listed as: \"Programming, Science, Writing\" Yet on the \"meet.hn\" page it only lists \"Science\" and \"Writing\"? https://meet.hn/city/N2265081206/Port-Sunlight"
+      },
+      {
+        "by": "Oreb",
+        "text": "Nice idea! Unless I’m missing something, it doesn’t support multiple locations. I live in two different cities in two different countries, spending about equally much time in both. I’m sure I’m not the only one."
+      },
+      {
+        "by": "sirobg",
+        "text": "Hey everyone, meet.hn creator here! Ironically after not giving meet.hn much love for a long while, I was just doing some big changes and fixes and was planning on creating a new post in a few days. So please forgive me for the bugs you could face, and don't hesitate to comment here, submit a meet.hn/feedback or send an email at feedback@meet.hn. Of course I'm also going to read the entire conversation on here. --- Other than that I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples."
+      },
+      {
+        "by": "james_marks",
+        "text": "After some confusion, I realized I'd been hoping for \"MeetUp.hn\". Meeting one-off users is too socially risky, for me, but if there's a regular meetup, I might go."
+      },
+      {
+        "by": "mjburgess",
+        "text": "I think meeting random people weakly connected by HN, for the sake of meeting, isn't very interesting. The first couple times might draw a crowd but then there's nothing to do. Organisers should consider what, based on the site, could structure an event. Eg., discuss top articles since last meeting; discuss topics arising from the comments/debates in https://news.ycombinator.com/active ... or something else."
+      },
+      {
+        "by": "gregsadetsky",
+        "text": "A regular HN day/community IRL meeting could be fun. In big metros, it seems like there would be critical mass..? And in smaller places, a fun way to meet even a few people? I know this is very early-2000s-meetup.com optimistic of me, but I’d love to put something together in NYC early next year. EDIT: just put this up: https://hnnyc.greg.technology/"
+      },
+      {
+        "by": "zagal",
+        "text": "For anyone reading this from Murcia (Spain) or surroundings, I help organizing events at Murcia Tech! https://murciatech.org/ We organize an event every month, mostly talks, to gather together workers of the IT sector and to get to know each other! Casually we held a talk yesterday at the Cuartel de Artillería, we were around ~40 people. https://www.meetup.com/murciadev/events/317772863 Of course some of us check HN often, so feel free to join! (I do even if I don't interact much here ;) )"
+      },
+      {
+        "by": "FailMore",
+        "text": "I think this is a great idea, but it seems (given it was first posted in Sept 2024 + it's not too feature rich) that development on it has stopped. I think a lot more could be done to actually connect the people on the platform. I have been building something similar, maybe a bit weirder - called https://jevmail.fyi (it even has a similar HN profile validation mechanism). It is my experiment to find out if you can put more of your self out onto the web if your true web identities are hidden + you are shielded by the decision model Jev (hence Jev + mail) (Jev = https://typesafe.ai/blog/introducing-system-one-models-and-j... ). It works like this: * You set your \"jevterms\" (what you're interested in, and not) (this can be done manually or you can install our agent skill/MCP and your agent can interview you) * You (optionally) can validate a few properties (HN profile, GitHub, X, LinkedIn, any web pages, etc.) * Validation is strict - you can't just claim you own a property like you can on meet.hn. * Anyone can discover and message anyone, but for them to reach your inbox Jev has to pass their message + profile against your \"jevterms\". It evaluates if you are a good match. (Senders don't get feedback so they can't game the system.) * Your validated properties (GitHub, X, LinkedIn, etc.) are hidden, so after connecting you choose if/when to share that you are @this_person on X and @built_this_project on GitHub. (You choose how many of your validations to share - you don't have to share them all.) * You can have an unlimited number of profiles because your personality might not be so simple. You might be a hacker who likes to build things (me) AND someone who loves to do freestyle HipHop (also me!) - these things don't always neatly overlap... * The agent skill/MCP is used f"
+      },
+      {
+        "by": "notesinthefield",
+        "text": "Well this is neat, I managed to find several lost high school and college connections via your site. I thought we all scattered far and wide but many people arent more than an hour away."
+      },
+      {
+        "by": "CSMastermind",
+        "text": "Says it was unable to find my profile but I promise I'm real :) Edit: turns out it treats usernames as case sensitive."
+      },
+      {
+        "by": "jan_m_savage",
+        "text": "I like the spirit behind the idea, but such meetups would end up extremely boring for me -- possibly for all involved. But one thing that can bring people together meaningfully and easily is books. If there is an HN-affiliated offshoot where people are reading/have read the same books-- now a meetup will make sense."
+      },
+      {
+        "by": "dijit",
+        "text": "given that hackernews doesn’t have a direct messaging feature. It’s not really possible to reach out to the people in your city if there’s only a handful. For example, my city is only me and one other person- I have absolutely no way to contact this person."
+      },
+      {
+        "by": "mancerayder",
+        "text": "If I want to search Meets and not people, or set up my own meetup date and location, how would I do that? Searching people's names based on their location or interests isn't the only or prime objective right?"
+      },
+      {
+        "by": "Wdorf",
+        "text": "There is Hacker News London meetup: https://luma.com/calendar/cal-plFkEeW4fsaL5Nx The next one will be end of January 2027 (I'm the organizer)."
+      }
+    ]
+  },
+  {
+    "id": 50955002,
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "score": 817,
+    "descendants": 258,
+    "url": "https://project-elyx.github.io/ATor/",
+    "comments": [
+      {
+        "by": "jzemeocala",
+        "text": "i remember back in the day i found out that humble bundle kept their downloads on an unsecured FTP server.....so after downloading every linux game available i contacted them about the issue and they blew me off.....so i put all 100+GB of the collection on the pirate bay......due to a few hardcore seeders it is still alive and well despite me having gone through several computers since then. i hope anna's get the same treatment"
+      },
+      {
+        "by": "throwaway89201",
+        "text": "The \"dead\" category of torrents should urgently be renamed to something like \"partially available\" / \"unseeded\" / \"sleeping\" (ideally with the largest completed percentage a leecher reports, but that costs a lot of connections). Not a name that suggests a irreversible state. An unseeded torrent could very well be 99% available. In a 'linux iso' or movie torrent that would indeed mean the torrent is dead, but as these torrents consist of many individually readable small files, it's pretty viable to use them, and a seeder might turn up later anyway."
+      },
+      {
+        "by": "q17",
+        "text": "Does anyone know of an easy/good way to turn the md5 hashes of the files into real .epub/.pdf files again? Almost like a \"photo library\" kinda application but for these fragments edit: i.e. some files in the torrents will just be 2ef45d1f4e906244c1818d9f7783183f, no extension, and while you can still open them in .epub/.pdf readers, the file name is a bit illusive (i.e. view the full downloaded files in a more readable way)"
+      },
+      {
+        "by": "lyu07282",
+        "text": "I hope there are maintained backups of it all somewhere, I can't believe we burnt the library of alexandria, twice. God we deserve everything that's coming our way."
+      },
+      {
+        "by": "tzu321",
+        "text": "Wouldn't some sort of P2P distributed filesystem/object storage be better at preserving less popular items than torrents? EDIT: I mean a system where you contribute like 100GB of storage space to a specific project, but don't choose which blocks/chunks you host."
+      },
+      {
+        "by": "frostbyte64",
+        "text": "If anyone's looking to seed some of the magnets, you can find cheap storage/seedbox deals on https://lowendtalk.com and https://lowendbox.com ."
+      },
+      {
+        "by": "ransom_rs",
+        "text": "If you work at Antropic, OpenAI, Meta, etc you have a moral obligation to seed these torrents."
+      },
+      {
+        "by": "konart",
+        "text": ">Find a torrent below marked dead or critical that fits your available disk space... But what's the point of trying to grab a dead torrent? No seeds means no full download, no? And without it it's mostly pointless, unless a seed appears at some point. Am I wrong?"
+      },
+      {
+        "by": "__MatrixMan__",
+        "text": "This fork is likely to be more up to date: https://matrixmanatyrservice.github.io/ATor/ I changed it to read from a bucket, then I wrote a script that updates that bucket every 15 minutes."
+      },
+      {
+        "by": "goda90",
+        "text": "A lot of the dead packages have dates from 2026. Are we to understand that this was when the content was uploaded to the archive, or just when the torrent was created? Is there a way to see if a previous torrent package contains the same content?"
+      },
+      {
+        "by": "roer",
+        "text": "Damn, that's a lot of dead bytes. Do we know of alternative backups we could use to revive them?"
+      },
+      {
+        "by": "skeledrew",
+        "text": "Why is this hosted on GitHub? This is just asking for a takedown."
+      },
+      {
+        "by": "petra",
+        "text": "Great project. I wonder if there's a way to package it over BitTorrent, so it too would be resilient?"
+      }
+    ]
+  },
+  {
+    "id": 50947421,
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "score": 655,
+    "descendants": 177,
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "comments": [
+      {
+        "by": "acd",
+        "text": "Incredibly cool hack / repurpose use of hardware! Reminds me of RTL SDR where a TV receiver was repurposed as a SDR."
+      },
+      {
+        "by": "userbinator",
+        "text": "This is actually not too surprising, as the low-end have always done most of their signal processing in firmware, so as long as the radio can transmit and receive on the appropriate frequencies (no chance of getting the 850/900MHz bands with this) and the CPU is fast enough, this is theoretically possible. Of course, now we have AI to easily turn that theory into practice. Here's an ultra-cheap complete 2G GSM phone from 13 years ago; its core SoC costs $2: https://news.ycombinator.com/item?id=5703946"
+      },
+      {
+        "by": "cjdell",
+        "text": "This is awesome but will this ever be practical/legal? I've not heard of SoftSIMs before but I presume this is essentially an eSIM dump. Can I dump my giffgaff eSIM for example? I also note the concerns that networks might not like random IMEI numbers appearing everywhere, so is it conceivable that one could purchase a SoftSIM locked to a specific IMEI?"
+      },
+      {
+        "by": "emj",
+        "text": "Are you allowed to use this in production? There's lots of warning that you need to use this in a lab. A 4g lab seems to be a bit expensive [1] ($2k up). I guess a lab with multiple cells is 10x that. 2s to send a small packet is impressive, but it also makes me vary of using this. It seems rather disruptive to the networks... [1] https://www.ettus.com/all-products/ub210-kit/"
+      },
+      {
+        "by": "resters",
+        "text": "It's fun to read this after I just took delivery today of a 10 pack of ESP32-S3s"
+      },
+      {
+        "by": "nandgator",
+        "text": "It absolutely has a modem, which is required for radio communication."
+      },
+      {
+        "by": "max8539",
+        "text": "Wow. Finally, a fully open-source cell modem?"
+      },
+      {
+        "by": "throwaway63467",
+        "text": "That’s a cool project. Didn’t realize you can read the quadrature data directly."
+      },
+      {
+        "by": "bluGill",
+        "text": "Everyone is now warned there's no such thing as an air gapped network unless it's also inside a good Faraday cage. A nation state level hacker who manages to get one USB stick snuck onto your network can get a phone connection to your cell towers to get further communication. Nation state isn't required here except that they're likely to have enough connections to get a valid ESIM to make this work on real towers, and the proper lab to debug this before they send it out to whoever they want to attack. Other attackers may also be able to pull the same thing off."
+      },
+      {
+        "by": "devsda",
+        "text": "Even in passive listening mode, you can get a rough location estimate based on cell tower information. With both WiFi & Bluetooth in the same chip, by adding a cheap GPS module one can probably build a rough location database covering WiFi+Bluetooth+cell cheaply."
+      },
+      {
+        "by": "cmiles8",
+        "text": "This looks cool but also highly illegal (at least in the US) outside an enclosed lab environment. One can’t just go about blasting RF into the LTE bands. The FCC would not be amused."
+      },
+      {
+        "by": "officeplant",
+        "text": "So what's the chance we see people cloning eSIM + IMEI with something like this in the future and pretending to be someone else's phone?"
+      },
+      {
+        "by": "btbuildem",
+        "text": "Fascinating stuff.. so without a SIM it could be used to measure cell tower signal strength + related metadata? Could be a cool toy to map out your local cell coverage."
+      },
+      {
+        "by": "itomato",
+        "text": "Neat. I did a quick & dirty firmware and vibe port of CellScope to WASM to monitor LTE a few months ago with a LilyGo T-Display S3: https://github.com/wjkennedy/LTEScope/tree/main/firmware/esp... I should revisit it."
+      }
+    ]
+  },
+  {
+    "id": 50953587,
+    "title": "Gemini Helium",
+    "score": 582,
+    "descendants": 472,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "comments": [
+      {
+        "by": "aizk",
+        "text": "Anthropic has been relatively quiet with model launches lately, I wonder if Google's very rapid progress has made them rethink their strategies. We do know they're sitting on better models, it's just a matter of when they release them."
+      },
+      {
+        "by": "robviren",
+        "text": "For what it is worth I cannot find an audio perception model better than the top tier Gemini offerings. Using some tool augmentation I can get excellent service out of the neon and helium models for super pedantic IPA labeling, segmentation, and paralinguistics tagging. Anthropic apparently is ignoring the audio domain, which is a shame. I asked Gemini to reflect on my manner of speaking and it's reflection is spot on bordering on disturbing. Gemini audio embeddings don't just end up as text, it actually all ends up latent which gives it a super raw view into my mind, which can often feel like a \"be careful what you wish for\" type interaction. Fun to try anyways."
+      },
+      {
+        "by": "legitster",
+        "text": "I think Google has a really bad branding problem on their hands. Gemini's models are actually fairly competitive, and for some tasks actually represent an amazing value. Their desktop experience is starting to catch up to Claude. But most casual conversations I have, people love to dunk on Gemini particularly. Almost always from a perception they have acquired from either Google's current search product or their personal assistant product. Even in conversations with executives at our company (which uses Gemini Enterprise!) there's this perception that Claude is the \"cool, hip, powerful model for tech companies\" and Gemini is an unserious toy. When in reality for 90% of general business work they are mostly interchangeable (or Gemini even has an edge). They should have enforced separate names between their LLM products and the consumer facing implementations. They are going to be stuck in a brand confusion hell for a while."
+      },
+      {
+        "by": "alexandre_m",
+        "text": "It feels like the mid-2010s when a new JS framework or lib would drop almost every week. It's hard to keep track of all these models and what they do well exactly. I'm very excited about the LLM advancements, but seriously get rid of the cryptic names."
+      },
+      {
+        "by": "umvi",
+        "text": "I'm actually fairly impressed with Gemini these days. I liked Cursor a year ago before it turned into a grok shilling machine and antigravity + Neon scratches that old itch that I don't get from harness CLIs"
+      },
+      {
+        "by": "vikrum",
+        "text": "On our multi-agent long time horizon benchmark [1] that we run in Minecraft, we found Helium to be the best performing Google model. Its mix of speed and intelligence are well suited for latency sensitive work. [1] KradleBench: https://www.kradle.ai/bench/gemini-4-helium"
+      },
+      {
+        "by": "XCSme",
+        "text": "Hmm, seems better and cheaper than Hydrogen, but in SVG generation, even though the result looks cooler, it has more artifacts and mistakes like inteligible numbers/text: https://aibenchy.com/compare/google-gemini-4-hydrogen-high/g..."
+      },
+      {
+        "by": "simonw",
+        "text": "The pelicans are very different at the different thinking levels - more so than any model I've seen recently: https://tools.simonwillison.net/markdown-svg-renderer?url=ht..."
+      },
+      {
+        "by": "charlesabarnes",
+        "text": "I don't understand the naming for Gemini models and it makes me struggle with mentally comparing google models to other providers."
+      },
+      {
+        "by": "nfw2",
+        "text": "I've been using deepseek flash 4.1 via openrouter for the past few days, and it's become hard to see the market niche for models like helium or terra. They are somewhat better on the benchmarks, but flash 4.1 is a tenth of the cost, and for many tasks, the increased intelligence doesn't meaningfully help. Conversely, for the tasks hard enough to justify moving up to more intelligent models, it seems like the value of moving to a top model is worth the marginal price."
+      },
+      {
+        "by": "low_tech_punk",
+        "text": "How to choose model? https://aistudio.google.com/docs/choosing-a-model"
+      },
+      {
+        "by": "pebblestone",
+        "text": "Google has been on fire lately with all these drops."
+      },
+      {
+        "by": "dr_dshiv",
+        "text": "“Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens” In comparison, Gemini 3.1 Flash Lite costs $0.25 per 1M input tokens and $1.50 per 1M output tokens"
+      },
+      {
+        "by": "mchusma",
+        "text": "This looks a little tricky, like how Sonnet is a difficult model to judge versus Opus. When does it make sense to use Helium Medium versus Neon Low for example? I feel similar to sonnet. If sonnet or helium were 1/2 the cost, they would make 100% sense to me, otherwise its I feel like maybe this was mispriced. It should have been half the cost, and then it would have a much more logical position."
+      }
+    ]
+  },
+  {
+    "id": 50953345,
+    "title": "Anthropic's Rattle Language",
+    "score": 545,
+    "descendants": 343,
+    "url": "https://github.com/anthropics/rattle",
+    "comments": [
+      {
+        "by": "jacobgold",
+        "text": "> We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code. Isn't formal verification ultimately a bet against AI model progress as far as \"correct and secure\" go? The appeal is obvious, because the language making it easy to check for correctness could be really good for efficiency, especially in the short-term. But it seems like we're already pretty close to having coding agents that can reason about code well enough that the choice of programming language won't matter for correctness?"
+      },
+      {
+        "by": "nyc_pizzadev",
+        "text": "Interesting. I would say there maybe needs to be a 4th pillar for new languages in this AI paradigm: \"human understanding\". Maybe this is a combination of the AI writer and the language used, but I think having humans easily comprehend, understand, and even learn from the code might be the sweet spot and reduce the acceptenace friction."
+      },
+      {
+        "by": "RomanKornev",
+        "text": "> end-to-end verification This opens up a whole new way of programming. Instead of writing markdown specs and tests, you'd write a Lean-like comparator and unleash a swarm of agents to \"prove\" it using already proven functions and service primitives. You can then hill climb on perf the exact same way with zero tests. Does it even matter what the final code looks like if it's proven to be correct and fast?"
+      },
+      {
+        "by": "iand675",
+        "text": "Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin..."
+      },
+      {
+        "by": "sujayakar",
+        "text": "hey all! ben driscoll ( https://benjamindriscoll.com/ ), rohan yadav ( https://rohany.github.io/ ), and I created rattle, and we're happy to answer questions here. we're sharing this early as a research artifact to share the ideas and seek feedback on the language. and, of course, if you're interested in working with our team, please email me at <first name>@anthropic.com :)"
+      },
+      {
+        "by": "johnbender",
+        "text": "When attempting to evaluate the refinement theorem one gets a few levels deeps in the readmes to this point: https://github.com/anthropics/rattle/blob/main/rattle/compil... Here I was hoping to get a reasonable description of assumptions (e.g. what actual notion of fairness is assumed, strong, weak?) but instead it just has a pile of one off examples of what’s not supported which makes the applicability of the verification hard to evaluate. In their defense other similar project like CompCert have theorems with subtle limitations (trace based properties only, etc) but those have general descriptions and a coherent story that has been set out in literature pretty clearly as a downstream effect of peer review. Notably compcert doesn’t support concurrency because that turns out to be hard to do without making things very complicated. I love seeing projects like this but taking it seriously will be some work because the guarantees provided by the compiler verification are afaict not well articulated."
+      },
+      {
+        "by": "saagarjha",
+        "text": "I strongly suspect Anthropic is very rapidly rewriting all their dependencies and looking for ways to ensure that they are secure (that is, scaling formal verification) using their models. This is probably something coming out of that effort."
+      },
+      {
+        "by": "egorelik",
+        "text": "I saw \"Rust-like, dependently-typed\" and immediately wanted to see how they managed to combine dependent and linear/affine types in an coherent way, which is a personal dream of mine. Unfortunately, from only a skim I have yet to find any dependent types in the guide - statically-checked assertions are not quite the same thing. I can't know how this was created, but I have been wondering for a while if people would try to use AI to design programming languages. Despite all the miracles AI has so far produced, I remain skeptical that LLM-based AI could ever truly make a new language design that mixes ideas coherently or solves the hard problems of the space. Maybe it would be \"good enough\", but personally I find that unsatisfying; we already have many languages that are good enough or better."
+      },
+      {
+        "by": "Cieric",
+        "text": "As others have said, I've also been working on my own language (for about 6 months or so) with the same kind of ideas of using contract based programming verified at compile time to be safe. Sadly my language Naut is no where near presentable, it's a mess of tests and one off examples. I did get it to be self host-able and was able to experiment with verifiable threading, compile time programming and verification of the actual generated asm. I'm however not a fan of rusts syntax and verbiage so I leaned more heavily towards zig/c like verbiage. I did originally use a lot of rust like syntax for memory safety, ownership and borrowing. But after some time I decided it was better to lean towards using contracts to solve those problems instead. Guess with all of this I'm finally going to have to rewrite the spec to actually match what the language can currently do and start on my rewrite (it's all been throwing claude/codex at the wall for experiments so I want to do a full rewrite by hand to make sure I understand the language properly.) Some of the things I've been able to experiment with are an operating system for a raspberry pi, a torrent client, I've done some hardware driver experiments and a few other things. I've also done some game engine stuff with it too. I'm interested in chatting about this with others, if anyone wants to chat my contact info is on my profile. I'm a little late to the party though so I'm sure my comment is going to get mostly buried."
+      },
+      {
+        "by": "becquerel",
+        "text": "Am I going to be the first person here to say this looks like it might be good? Haven't we wanted languages with stronger guarantees for years...?"
+      },
+      {
+        "by": "grandimam",
+        "text": "I wouldn't be surprised if Anthropic simply ran an experiment asking Claude to build it's own programming language. I'm in no way saying that there's not thought around this one. I'm simply saying if you ask ChatGPT/Claude to invent a programming language that focusses on verifiable output both more or less would end up inventing this. A human would have taken a entirely different approach which is to say that they would have made a language that other humans would understand, not just agents."
+      },
+      {
+        "by": "sethkim",
+        "text": "I've had a theory for a while that the labs would start releasing their own languages. None of them will be created for humans to ever learn"
+      },
+      {
+        "by": "gopalv",
+        "text": "> Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode. Faster compiles is probably not for a standardized software dev cycle. Since Feb, my work has been moving into a \"disposable software, durable harness\" world. SQL is the basic workhorse for this sort of \"it's not really writing new software when I click on a filter in Tableau\", but if you were using Impala back in the day, your click just made some LLVM IR happen somewhere else. rust compiling to wasm allows me to to write something, run it once on someone's machine in a browser sandbox and never run it again (eg. Solana contracts, it was rust-ebpf). There was a few scenarios where it was cheaper to ship a new compression-lib+data over than to send over all the data over the wire in gzipped JSON (Think Vortex, instead of Parquet). A \"cheaper to use-once\" language will be a good thing, especially if its outputs can be a bespoke plugin to just go do something complex once."
+      },
+      {
+        "by": "btbuildem",
+        "text": "Huh. My little explorations have lead me in the opposite direction: reexamine what we already have. I've been having encouraging results with using \"ancient\" computer science techniques to get a better grasp on synthetic (and not) codebases. The main thesis being that we already have all the tools, they have just been too onerous to use."
+      }
+    ]
+  },
+  {
+    "id": 50942178,
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "score": 525,
+    "descendants": 76,
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "comments": [
+      {
+        "by": "mrojas7",
+        "text": "If MTC certs are batched into a tree, does ACME issuance just make clients poll until the next tree head is published?"
+      },
+      {
+        "by": "dark-star",
+        "text": "They're apparently using hardware crypto modules made in Canada. How does that fit with the recent passing of their C-22 bill? Isn't that a risk? Can anyone who knows more about that elaborate on the potential risks here, if any?"
+      },
+      {
+        "by": "Tepix",
+        "text": "Sounds promising. I hope we will also get a trustworth CA again that provides free certificates for S/MIME. The current offerings either generate the private key for you (What a nerve!), aren't free or don't offer validity of 1+ year(s)."
+      },
+      {
+        "by": "seymon",
+        "text": "Is S/MIME something you'd ever do, or is this strictly TLS? If not, does anyone know of a CA that's actually trying to do free S/MIME certs over ACME (RFC 8823)? I've looked a few times and never found one that's publicly trusted."
+      },
+      {
+        "by": "phillipseamore",
+        "text": "Interesting. I hope they'll explore issuing ccTLD operators intermediate certs to issue for their ccTLDs. This distributes the load, increases sovereignty and resilience."
+      },
+      {
+        "by": "eric_trackjs",
+        "text": "This is great. There's a lot of smoke around the PQC transition but very little fire. I run a TLS certificate automation platform and we're itching to test automation with MTCs and real ML-DSA certificates. I'm very hopeful these folks can move fast and start issuing live certificates and landmarks. The PQC rollout is going to be incredibly painful for organizations using firewall appliances, load balancers and other non-webserver workloads that require certificates. (So many critical Microsoft workloads are very archaic when it comes to certificate automation). Many of these appliances and pieces of software don't support ML-DSA certificates yet, and with the \"two-phase\" approach of merkle tree certificates/landmarks this will require everyone to automate, monitor, and be very cognizant of their PKI posture. Many here on HN have their certificates automated, or use cloud providers that handle it for you. So this might not be too big of a deal for the HN crowd. But the rest of the world - restaurants, doctor's offices, school districts, governments, manufacturing companies etc - they are still using calendar reminders, spreadsheets and other manual approaches. The 47-day lifetime shortening is already going to be a challenge. Adding PQC will really shake things up."
+      },
+      {
+        "by": "schoen",
+        "text": "Wow, quite a team! I have worked with a few of these folks and read writing by or used software by most of the rest of them, and they're all extremely talented and knowledgeable people."
+      },
+      {
+        "by": "dbrgn",
+        "text": "For those not yet familiar with Merkle Tree Certificates (MTCs): Here's an excellent intro https://youtube.com/watch?v=xcEw9otFUVY"
+      },
+      {
+        "by": "aragilar",
+        "text": "Two questions: 1. Doesn't this depend on new client and server support (of both the CA itself, as well as Merkle Tree Certificates), along with widespead root store inclusion? It seems unlikely that a new CA will be widely adopted faster than an existing CA (e.g. Lets Encrypt) can adopt Merkle Tree Certificates? 2. Doesn't this compete for resources/funding with Lets Encrypt, putting both CAs at greater risk than having a single CA?"
+      },
+      {
+        "by": "PeterStuer",
+        "text": "\"We’re calling it Magnolia\" one of my favorite films."
+      },
+      {
+        "by": "toomuchtodo",
+        "text": "From https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4... Built by https://geomys.org/"
+      },
+      {
+        "by": "liminalkeys",
+        "text": "[dead]"
+      },
+      {
+        "by": "grey-area",
+        "text": "How wonderful to see the AI apocalypse having some positive impacts on internet security. The team includes some of the best know cryptographers contributing to the very solid cryptography in go. Questions I’d have: Will you be supporting dns-persist? Will you support legacy certs so that people can start testing with your ca today or is the plan post quantum only?"
+      },
+      {
+        "by": "akshayrajeshwar",
+        "text": "I hope they get super rich and then start a debian based linux distro better than ubuntu"
+      }
+    ]
+  },
+  {
+    "id": 50931799,
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "score": 494,
+    "descendants": 195,
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "comments": [
+      {
+        "by": "creeble",
+        "text": "But how does one use Gmail for SPF and DKIM from a 3rd party domain? Without it, the feature is increasingly useless."
+      },
+      {
+        "by": "prima-facie",
+        "text": "My understanding was that this change would have affected third-party SMTP users only. i.e. only if you used Gmail Send-As with a Microsoft SMTP server for example. This would have not affected Google Workspace users who use their own domains, i.e. if you manage your 'professional' Workspace inbox from your personal Gmail account. And I guess the original reason for this change were the issues with email signatures and verification like SPF/DKIM/DMARC and such, not necessarily wanting to limit a working product."
+      },
+      {
+        "by": "jameslars",
+        "text": "Too late for me, I already migrated my domain. Ending \"send as\" was the push I needed. I guess I could have procrastinated longer and probably would have stuck with GMail but really I'm happy to have my personal domain off of it now."
+      },
+      {
+        "by": "rconti",
+        "text": "For some reason, they've never allowed me to do this and I can't remember why. I had my own domain with a mailbox I forwarded to GMail. Maybe that's why? Maybe it has to be a \"real\" account? After 18 years with GMail I finally gave in and bought Workspace, and now I'm (still) constantly out of space and don't want to pay them double, so I'm off to fastmail-or-similar."
+      },
+      {
+        "by": "y1zhou",
+        "text": "Migrated my domain emails to to iCloud mail and it's been solid so far. Glad they listened to the users and kept this feature though. I've had the setup for years and it worked well with CloudFlare forwarding to the inbox and 3rd-party services for sending"
+      },
+      {
+        "by": "nottorp",
+        "text": "Too late. I've already migrated email sending to smtp2go. Mind, I was using google only to send emails for my personal domain. Receiving has always been on my own server. A lot of bulk email sending services have a free tier that gives you enough sends in a month to cover what you send in a year, and for some you just tell postfix to use them as a smarthost and you're done."
+      },
+      {
+        "by": "sz4kerto",
+        "text": "I've moved off from GMail after I've heard the news earlier. Not because of ideology or privacy, I just needed this feature. :[ Anyway, I'm now on Stalwart + Bulwark + a paid sender."
+      },
+      {
+        "by": "dabinat",
+        "text": "This is good news but I already switched. I’m trying to buy more things from smaller companies because my business makes up more of their bottom-line and they’re therefore motivated to care more about losing me."
+      },
+      {
+        "by": "keithluuid",
+        "text": "Nice. I was scrambling to migrate to somewhere else because the custom domain alone doesn't justify a Google Workspace subscription."
+      },
+      {
+        "by": "redsymbol",
+        "text": "If anyone on the Gmail team is reading this: Thank you! I've been relying on this feature for years, and was not looking forward to the significant work to migrate away from using Gmail as a client. Thank you for listening to customer feedback and choosing to keep this feature going."
+      },
+      {
+        "by": "tolmenzi",
+        "text": "Setting up a business email isn't something you just do on a whim. Even things like signatures aren't easy for every business, and hiring an IT consultant to recover the system would cost a lot. I'd imagine that's why they had to do this."
+      },
+      {
+        "by": "jnwatson",
+        "text": "Goddamn it. I just migrated last weekend."
+      },
+      {
+        "by": "Helmut10001",
+        "text": "Too late. Last weekend, I set up my own, personal, internal mailcow docker, to unite/relay all my 15 external email accounts. I managed 3 with gmail send as, but now I was able to delete all email from gmail and stay more independent. The primary motivation to start this now was the gmal deprecation announcement."
+      },
+      {
+        "by": "roca",
+        "text": "What a relief! I was not looking forward to spending days moving off GMail in January."
+      }
+    ]
+  },
+  {
+    "id": 50942394,
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "score": 468,
+    "descendants": 146,
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "comments": [
+      {
+        "by": "zmmmmm",
+        "text": "why does every version they list under \"Affected Products\" say \"Unaffected\"?"
+      },
+      {
+        "by": "bogantech",
+        "text": "If you're going from quite an old version to the latest you might hit an issue I had, EVENT_ENTITY table was quite large and it was trying to add an index which would probably have taken hours (and locked the DB So keycloak was not usable) Truncate that table if you don't really need the events and set a sensible expiration before upgrading"
+      },
+      {
+        "by": "floating-io",
+        "text": "For anyone confused on the version, this document has a clearer view. I can't confirm accuracy, though, since I'm not very familiar with navigating CVE's and the like. That I had to dig to find something that clearly states it is a bit frustrating. If someone has a better resource I would love to have it. :) https://cert.europa.eu/publications/security-advisories/2026..."
+      },
+      {
+        "by": "floating-io",
+        "text": "Am I reading this right that (a) this affects non-RedHat keycloak as well, and allows folks who sign in with Apple, Google, or other identities, to break the system and grab access to anyone's account in the system? I would think that would be about a 20 rather than a 9.6, especially given how critical Keycloak is in various auth flows..."
+      },
+      {
+        "by": "bdsa",
+        "text": "heads up for anyone upgrading from e.g. 26.8.1, 26.8.2 includes a breaking change around admin API scopes: https://www.keycloak.org/docs/latest/upgrading/index.html#ad..."
+      },
+      {
+        "by": "dijit",
+        "text": "Looks like it's a bug that allows you to switch user, if you only use it internally then it's not as scary as I first thought (still terrible). Seems to be an issue with both passkeys and federated login. Pretty brutal, I use this extensively and just rolled out passkeys in my org. :|"
+      },
+      {
+        "by": "alasr",
+        "text": "From Keycloak releases page[1], there's a long list of CVE issues fixed in the Keycloak 26.8.3; some of those fixes back-ported to few older Keycloak versions. Better update your instances quick! --- 1. https://github.com/keycloak/keycloak/releases#release-26.8.3 2. https://github.com/keycloak/keycloak/issues/56244"
+      },
+      {
+        "by": "unscaled",
+        "text": "That sounds like a very basic bug that resulted from obsession with mutability in classic OOP design. The session object is mutable, and it has a map of free form string called authNotes. When an external IdP gets back with a successful response, Keycloak sets an authNote[1]: String authStateNoteKey = PostBrokerLoginConstants.PBL_AUTH_STATE_PREFIX + identityProviderAlias; authSession.setAuthNote(authStateNoteKey, \"true\"); Besides the typical Enterprise Java lack of type-safety (i.e., making everything to a string only makes more strongly-typed than Tcl and Bash) and the typical Enterprise Java gratuitous verbosity, this is not insecure by itself. The problem is that the User ID inside the session can also be changed without regenerating the new session! This is a very big failure for an important project like Keycloak. I would expect all session data (or at least the authentiation-related parts of the session) to be immutable, with the session ID regenerated on every important change. OWASP is already aware of the dangers of mutable sessions, and are it suggests recreating the session and regenerating the session ID on every user change or privilege change[2]. [1] https://github.com/keycloak/keycloak/blob/main/services/src/... [2] https://cheatsheetseries.owasp.org/cheatsheets/Session_Manag..."
+      },
+      {
+        "by": "orchid_idiom",
+        "text": "Setting aside the getters and setters, this is a huge security bug. In an established session, it’s possible to change userid without regenerating the session id. Basic session fixation attack. php manual has been recommending using session_regenerate_id whenever a user’s privilege level changes since 2004. I was running a small webstore from my power mac g4 back then, and even the canned solution did session_regenerate_id."
+      },
+      {
+        "by": "K0IN",
+        "text": "i really like keycloak (so much so, that i build it as the primary selfhosted provider for my own product) but the latest security issues (this is not the first one) makes it hard(er) to sell. Also i must admit, Keycloak has an enormous feature set, and with that comes a lot of complexity and potential attack surface (its a very complex software), i understand to never role your own auth, but is it better to onboard a software with 1000 features you will never need?"
+      },
+      {
+        "by": "mushufasa",
+        "text": "is key cloak used in any other common software / services? if my firm doesn't use key cloak does that mean we aren't affected?"
+      },
+      {
+        "by": "stmw",
+        "text": "Interestingly, IBM also has a number of closed-source authentication / authorization software products that offer some similar functionality, and I wonder what the critical commerical usage is of KeyClock vs those other systems, just to think through the size of the impact. * No that one is more or less likely to have SEV0's."
+      },
+      {
+        "by": "jongjong",
+        "text": "I find it tricky to understand some of these AI-generated descriptions when I don't fully understand the software. They tend to be written from the perspective of someone who has full and complete understanding of the internals of the software so they use the internal lingo of the project to keep sentences as short as possible but for these vulnerability reports, I find that I usually need to give the message to a different Claude instance so that it can tell me the vulnerability in expanded format with the necessary context. The technical words it uses can mean many different things otherwise."
+      },
+      {
+        "by": "smalu",
+        "text": "the title is confusing, especially in GMT+1 timezone, after patching PHP and checking NodeJS versions. This is not a new CVE in current understanding (older than 24h means ancient), was patched 2 days ago."
+      }
+    ]
+  },
+  {
+    "id": 50948647,
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "score": 461,
+    "descendants": 170,
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "comments": [
+      {
+        "by": "stbenjam",
+        "text": "We should be skeptical of the benchmark audits, too. Benchmarks are flawed, but there's so much clout chasing in this space. \"We audited Terminal-Bench and found 684 problems!\" I'm not saying that about Hamel, this post is really great and covers a lot of problems benchmark authors face, but he does cite some flawed audits. Imagine a model who's never seen vim before. Benchmark task: \"Exit vim without saving.\" Verifier checks the model ran :q! (or ZQ, etc) Model auditing the task that doesn't know Vim: \"Grades unstated instruction; the prompt didn't mention how to exit vim\" That accounts for more than half of the issues claimed in Terminal-Bench. Whenever you're testing the frontier of what models can do, tasks naturally rely on implicit knowledge. Yet these audits repeatedly flag those tasks as unfair—simply because the auditing model itself doesn't know how to do them. Plenty of the criticism is valid, too, but separating the signal from the noise is really difficult. And doing that work is far harder than publishing an audit you're not responsible for fixing."
+      },
+      {
+        "by": "Anonther",
+        "text": "I don’t think these benchmarks hold much meaning anymore. For example, in my work, I actually didn't notice any differences between Astra 6.3 and DeepSeek 1214, and this is all because most of my tasks are not included in the datasets on which they were trained. In fact, Astra performed even worse; it suddenly veered off into some sort of \"exploratory\" process that didn’t lead to a successful outcome and failed to follow the prompts provided. Moreover, what is most annoying is that now even Astra is starting to sabotage tasks related to security, encryption and everything else, although this is obviously the most important. Claude ceases execution of most of these tasks immediately. It's pointless to use..."
+      },
+      {
+        "by": "XCSme",
+        "text": "Yeah, benchmarking properly is hard. I didn't trust the public ones, so I made my own[0], and I often get bashed because my results don't seem to agree with other leaderboards. Are my results \"correct\"? Hard to tell. I mostly use them to see model response times, token efficiency and costs, and to commoare models on tbose criteria. [0]: https://aibenchy.com"
+      },
+      {
+        "by": "segmondy",
+        "text": "The sad thing about this is that all of these have been known for years. No lab should be publishing their benchmark with LLM judged result. It should be graded and reviewed by human. A pass might be the LLM reward hacking, a fail might just be a terrible LLM grader. The best benchmark IMO is your own, anytime you get failures or poor results. Collect those prompts, then use them to eval new models. As time goes on, you will see your prior failing prompts start passing."
+      },
+      {
+        "by": "A_D_E_P_T",
+        "text": "The new crop of frontier models are so jagged that benchmarks are useless anyway. You have to use them to figure out how to use them, if that makes sense. They're all competent generalists, but I've found for my own work that... Claude Fable 5.2/Opus 5.5 are best at coding and agentic work. Astra 6.3 is by far the best multimodal model: Vision, sound/music [1], 3D/CAD, etc. It can also be quite creative. Gemini Neon is the best research assistant and report writer. In Antigravity, you can point it at a library of 8000 reference files and it will ingest and utilize all of them, then output sweeping reviews upon demand. It is by some margin the best writer; Claude's style is too characteristic and Astra can be too terse or rambling depending on your roll of the dice and what it thinks you prefer. [1] - https://x.com/aug5thmusic/status/2131501359803642098"
+      },
+      {
+        "by": "hyperpape",
+        "text": "The criticisms of benchmarks are generally on-point, but before you rush out and say \"I won't trust the benchmarks\", you have to ask what you're going to do instead. Eventually, you realize that you're creating your own benchmark. The optimistic case is that because you know your own situation, you'll do a better job, and be able to test your benchmarks against real world performance. The pessimistic case is that...you'll fuck up just as badly, because the people creating benchmarks aren't stupid, it's just very hard to create a good benchmark. I write a decent number of benchmarks (more performance than AI quality, though I've done some informal work on the latter). The number of times I've found that my own numbers didn't add up is incredible."
+      },
+      {
+        "by": "spider-mario",
+        "text": "By and large, those AI benchmarks feel like a textbook case of the streetlight effect. https://www.discovermagazine.com/why-scientific-studies-are-... > The fundamental error here is summed up in an old joke scientists love to tell. Late at night, a police officer finds a drunk man crawling around on his hands and knees under a streetlight. The drunk man tells the officer he’s looking for his wallet. When the officer asks if he’s sure this is where he dropped the wallet, the man replies that he thinks he more likely dropped it across the street. Then why are you looking over here? the befuddled officer asks. Because the light’s better here, explains the drunk man. My own anecdotal data is that when it comes to recompiling a couple of old DOS games for Android or for the web, Opus 5.5 has been a beast. Yesterday, I likewise asked it to port the Mac version of Prince of Persia to the web; it worked for 40 minutes and produced a self-contained HTML file that did exactly that. Earlier, after having it port Sid & Al’s Incredible Toons, I asked Neon to do the same thing for comparison, and it came close, but the sound was not quite right: it would only play the MIDI music, not the sound effects, and even then, it sounded a bit “off”."
+      },
+      {
+        "by": "artrockalter",
+        "text": "Making a coding benchmark is harder than it sounds. The first thing you might do is write some tests and see if the AI can write passing code. But for many types of tests AI will just write code that trivially passes the tests. So then you think ok, well I'll just hide the tests from the AI. But that doesn't work either, the benchmark score then just becomes how good the AI is at guessing what's being tested, and otherwise correct solutions can break because a function returns the wrong variable name or other things the AI couldn't know about. So you end up with stuff like \"Implement Diff(base, target Document, opts DiffOptions) ([]DiffOperation, error). For OpAdd, DiffOperation.Path stores the parent element path. Implement GeneratePatch([]DiffOperation) Document producing <diff xmlns=\"urn:ietf:params:xml:ns:patch-ops\"> with <add>, <remove>, <replace> using sel XPath with positional predicates for child indices\" so that you can hide the tests and still get passing tests from correct code, but as the article points out this is not at all how real people prompt, and isn't great as a test of coding abilities, but is probably the best we can do without running into the other two failure modes."
+      },
+      {
+        "by": "ssivark",
+        "text": "As currently practiced, AI is a pseudo-experimental-science with almost none of the experimental rigor of the mature hard sciences. It's like a craft in the era before the practicing craftsmen discover engineering. The solution is not more theory and proofs. The rigor should come from being careful about what to control for, what is being tested, carefully testing different variations around the core concept (instead of testing some ad hoc combination of factors, and discarding / freezing a whole bunch of unrelated choices), etc. OTOH, most AI research / publications today are focused not on dissecting ideas but on throwing stuff on the wall and seeing what sticks (and loudly proclaiming \"sticks for me!\" and claiming credit by framing every nugget as a de-novo discovery with a slick new name -- severed from the historical context that would help people understand your idea from different perspectives). --- Feynman's story on some grad student who did mouse experiments is quite instructive on what it takes to do really good science: https://gwern.net/maze \"The first principle is that you must not fool yourself -- and you are the easiest person to fool.\""
+      },
+      {
+        "by": "seizethecheese",
+        "text": "This focuses on finding errors in the benchmarks, but I believe there's a simpler way to identify junk: signal-to-noise ratio (SNR). Some benchmarks have individual model run data available, and you can use those to calculate SNR. The calculation is simple, noise is estimated by looking at differing scores from the same model + question combo, while signal comes from different models and questions. Here is SNR for some benchmarks where I could find actual data per run where models overlapped: FrontierSWE v2: 2.27 Terminal-Bench 4.1: 0.83 (!) DeepSWE v1.1: 0.49 (!) A lot of these measurements are just static! Part of the problem is calibration. I looked at the spread of scores and most models are clustered 65-70% in DeepSWE, so that range of questions is just not discriminative. On the other hand, Terminal Bench 4.1 has a ton of range but also a ton of noise, suggesting junk questions. Arena Elo scores are interesting because the calibration is automatic. Unfortunately, since battles are never run with one model against itself, it's impossible to calculate a noise number that's comparable to the benchmark noise number. I've tried to estimate SNR with Agent Duel data ( https://agentduel.com/leaderboard ). The best I could find is randomly sampling different combinations of voters then looking at how this changes Elo (to estimate noise). This is sort of treating a voter like a benchmark question, but still isn't quite comparable. (Any statisticians here?) Regardless, in this method, we see an SNR of 6.62 for the Elo score. In general, it's quite surprising how weak the benchmarking methodology seems to be for well-known benchmarks. Surely, these companies are capable of doing better, so I suspect there's something embedded in their incentives."
+      },
+      {
+        "by": "vardump",
+        "text": "The (already obvious) key takeaway from TFA: \"You should never rely on a single third-party benchmark score for decision making.\""
+      },
+      {
+        "by": "andai",
+        "text": "~1.5 years ago I tested the then-best model in the world (according to ArtificialAnalysis). Gemini 2.5 Pro, as I recall. Asked it to make some simple edits to a small project. Success! Then I asked its little brother (Gemini Flash something). Also success! Same result, but 3x faster and like 10x cheaper. The worse model was way better for my task!"
+      },
+      {
+        "by": "tempo58577",
+        "text": "I had a design/architecture decision to make for a personal project. So i loaded up opnerouter with some dollars and tested. Same prompt on argon, fable, astra,opus,sol,muse ember and DeepSeek. I followed up with second prompt. My judgement were based on how I perceived the code quality. For me argon wrote very good code, followed by opus and muse. Fable was disappointing and DeepSeek took a long time and code seemed convoluted. Openai prompt failed to execute hence could not compare them."
+      }
+    ]
+  },
+  {
+    "id": 50950000,
+    "title": "IP address retention by ISPs approved in Germany",
+    "score": 448,
+    "descendants": 350,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "comments": [
+      {
+        "by": "sp1rit",
+        "text": "What I find crazy is, how little media reported on this, even though it was pretty clear that this was going to happen. The first time (2009) the federal government wanted to pass this, there was a massive outcry even while the law was still in the planning stage. Now just ... nothing. Here is to me hoping that this is going to maybe change now."
+      },
+      {
+        "by": "AlexanderHanff",
+        "text": "Looks like a candidate for annulment given the significant number of EU cases (from the EU Courts) shooting down Data Retention that is not targeted for the specific purpose of combating or preventing serious crime. Mass retention of all IP addresses is not lawful under the EU treaties and EU law which is why the original Data Retention Directive was annulled back in 2014 and why every single case in the CJEU since has sent the same message - the data retention must be targeted and must be for the prevention of serious crime."
+      },
+      {
+        "by": "yewenjie",
+        "text": "Can someone please explain what this means for someone using the internet in Germany and how to mitigate against it?"
+      },
+      {
+        "by": "flipbrad",
+        "text": "At least it's not all URLs you visit, unlike in the UK. An ongoing national shame. This needs an update: https://en.wikipedia.org/wiki/Collection_of_Internet_Connect..."
+      },
+      {
+        "by": "neobrain",
+        "text": "Context: This is the current government's attempt to fully exhaust the guardrails set by the German and European courts, the latter who argued that limited retention is legal (after ruling twice that it wasn't). They didn't actually define what \"limited\" means, so 3 months is what the government thinks they can get away with. It's not great but it was predictable when the court decisions were announced and it's even declared part of the government's coalition statement IIRC. Interestingly a much longer duration (6 months) was floating around before. Today already, the biggest German ISPs already log IP address for 7 days (without being legally required to). netzpolitik.org wrote several articles about it just this year; they typically get picked up by other media later: https://netzpolitik.org/2026/vorratsdatenspeicherung-bundest... https://netzpolitik.org/tag/ip-adressspeicherung/ btw some of the comments here are wild. The world is looking bleak, but pulling the defeatism card on this particular topic of all seems overblown. Talk to your representatives, share news articles on topics you find important on social media, discuss with friends why this stuff is problematic. Use a VPN. You can just do things."
+      },
+      {
+        "by": "zokier",
+        "text": "Were major ISPs already doing this; does the legislation actually change anything in practice? I'm pretty sure that it is the case at least in my country, I would be more surprised its not common across the world."
+      },
+      {
+        "by": "zokier",
+        "text": "tbh I think IP addresses should be more like phone numbers, a fixed part of the subscription, preferably explicitly stated on the contracts. It would be even nicer if consumer/residential addresses were transferable between ISPs (the same way phone numbers are at least around here) but I understand that with current addressing model that is not really feasible. Dynamic addressing made more sense in dial-up days but these days everyone has their router on 24/7 anyways reserving their IP addresses, so it seems like there is not much savings from dynamic addresses."
+      },
+      {
+        "by": "nly",
+        "text": "To be honest I've just always assumed things like DNS and DHCP logs here in the UK are being kept forever and have been for decades."
+      },
+      {
+        "by": "msdz",
+        "text": "Highly unfortunate outcome that was decided “for” us here. Especially concerning given the ever-more-likely reality of an extremist party in power at the federal level. Shudders…"
+      },
+      {
+        "by": "darkwater",
+        "text": "When they say \"they are all the same\", as it often happens in Europe, look at who votes what and when. They are all not the same. For the last few years progressive parties had get their shit together on positioning themselves in digital matters. Not affiliated with the German Green Party, I'm not even a German or live in Germany either, but I really think that parties are not all the same."
+      },
+      {
+        "by": "BLKNSLVR",
+        "text": "I had assumed they did this already. My house (in Australia) was raided in 2022 purely based on IP address \"evidence\", according to the detective in charge. But then Australia has had metadata retention laws in place for over a decade (since March 2015). P.S. Eight months later they rang to say I could pick up the $10k (in 2022 dollars) of hardware they seized. No apology."
+      },
+      {
+        "by": "happyPersonR",
+        "text": "Don’t understand the article as I don’t speak German? Don’t trust AI to translate. Can someone explain?"
+      },
+      {
+        "by": "quietpulse",
+        "text": "Keep in mind this is a Slippery slope! If you think it's not so bad yet"
+      },
+      {
+        "by": "cm2187",
+        "text": "How does that work with carrier grade NAT? Do they store the port as well? Better get those timestamps right then because that is super ephemeral (and lots of data)"
+      }
+    ]
+  },
+  {
+    "id": 50953208,
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "score": 378,
+    "descendants": 166,
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "comments": [
+      {
+        "by": "hash872",
+        "text": "Can someone explain to me, a non-technical person, how an LLM would have the capabilities laid out in the promo video? Knowing when the cake batter was too thin, or knowing the right procedure to cut hair. Aren't LLMs just based on their training data? How is 'visual consistency of cake batter thickness' in there? Am I supposed to believe their training data contained pictures or videos of thin cake batter, thick cake batter, etc.?"
+      },
+      {
+        "by": "mpeg",
+        "text": "This is so cool, I have a ps5 mcp I built so when I'm gaming I can already ask my agent to check up stuff like \"where do I go now\" without getting the laptop out, but it worked via extracting frames from screen recordings etc and using decision models for fast heuristics, then LLMs when needed I've just hooked up GPT Live 1.2 to my mcp and now it's a proper gaming companion, it gets the full h264 video stream and I can summon it anytime, it can also take control (through a rpi zero acting as a usb controller, or remote play) so I can put it on autopilot to do repetitive stuff like farm for an item, or navigate my character back to town We truly are living in the future."
+      },
+      {
+        "by": "toyohito",
+        "text": "If this goes all the way, everything just connects over MCP and you don't need the tools anymore. At some point the PC itself is going to feel outdated."
+      },
+      {
+        "by": "jsemrau",
+        "text": "OpenAI really needs to make their product strategy more understandable. This model is probably fantastic, but I have no idea who its for and what kind of problem it solves."
+      },
+      {
+        "by": "lookeey",
+        "text": "For some reason \"full-duplex video\" made me think they had added a video stream of an avatar with human appearance, in the way full-duplex audio means the bot can speak."
+      },
+      {
+        "by": "dmix",
+        "text": "This sort of thing is going to make Meta glasses become less socially taboo. Utility usually triumphs over that over time."
+      },
+      {
+        "by": "Lucasoato",
+        "text": "I’ve been testing a lot with openai audio models in the last year and a half. I’m noticing huge downgrades in terms of performance in openai latest models. The first use case that I have is the live mode using the native App. The first version didn’t have the possibility to search through Internet, they had more latency but I remember that conversations felt much more natural. I could speak for even 1 hour with the model to sort out business problems, I didn’t need it to be perfect, I need it to be like a meticulous rubber duck and it was working fine. Latest models can navigate in Internet, do a lot of things, defer complex reasoning to other models but they really lack the conversational depth and understanding of earlier models. If we then want to talk about their APIs, the quality is quite poor. You can test it yourself today: just ask Astra to create a web page for you in which you ask the different models (at the same time) different questions. Let the models have tools to show you different shapes in a particular color. Even in this basic test, I see the GPT Live model struggling a lot, making mistakes, having insane latency. Let me know if I’m missing anything, but I’d have an hard time building a use case and showing something like this to a customer."
+      },
+      {
+        "by": "ddawson",
+        "text": "Yeah, this is an amazing feature but it was included with free Copilot for ages until they pulled it a few months ago in their refreshed app. I remember troubleshooting something in the early summer and was using a video chat with Copilot. It did fix the problem for me, but also noticed that I had a (medical) boot on one foot and wished me a quick recovery. That was pretty amazing. Edit: it was summer 2025!"
+      },
+      {
+        "by": "jacobgold",
+        "text": "Very cool, and it's full-duplex audio and multimodal, but this isn't full-duplex video right? I expected to see an avatar and/or visualizations on the other side or something, which I'm sure is coming soon enough."
+      },
+      {
+        "by": "d1algo12",
+        "text": "Gemini live has been live for over a year now .. with full voice and video capability. Its available inside the gemini app but you have to press a button to turn on live mode."
+      },
+      {
+        "by": "nater5000",
+        "text": "So it seems this roughly gives ChatGPT voice mode the capability of understanding arbitrary audio, right? I ask because I tried to have ChatGPT in voice mode listen to a sound effect and tell me what it heard just after Astra 6.3 came out, but it wasn't able to. It could only understand voice. I could send the audio clip directly to Astra 6.3 and it was able to properly understand the audio, so it was clear that voice mode just wasn't able to run the audio understanding capabilities itself. This blog post suggests that now voice mode will be able to send audio clips to 6.3 for native audio understanding? Or is it still more limited than that? I ask, instead of just testing it myself, because these things roll out weirdly and I wasn't even able to get ChatGPT using 6.3 to understand audio natively the following the day. So testing it myself doesn't necessarily prove what it can or can't do once everything is rolled out. If it does work the way I'm expecting, then that's pretty cool. It would be a bit clunky, but it'd definitely be a step in the right direction in terms of having a proper audio-based interaction with ChatGPT."
+      },
+      {
+        "by": "eknkc",
+        "text": "I guess this is what powers skydive? There were open source alternatives cropping up but the secret sauce is not the harness but the model that can consume live video in speed."
+      },
+      {
+        "by": "atonse",
+        "text": "I've been building an iPad game with my daughter (dragons, etc), and I actually created a character in the game called the \"mechanic\" - the idea is eventually she will walk up to him and talks to him and requests enhancements to the game, which then kicks off a codex thread and deploys a new build of the game over wifi. The idea is that she feels ownership of the game in designing it exactly how she wants, without needing me to do it (For minor things... major things, i want to discuss with her and enjoy doing it together) I'm using GPT-live-1.1 for it and it's working pretty well! But I will have to keep tweaking it to make it feel more smooth, and also be very constrained in what it can respond to. Excited to try 1.2 for it. I also use GPT live daily to talk to my personal agent and plan my work day."
+      },
+      {
+        "by": "AlwaysRock",
+        "text": "About time! Voice mode for chatgpt has been using a 4.1 model and has been WAY behind. Often I want to talk through a question instead of type it and that really hasnt been feasible until, hopefully, now."
+      }
+    ]
+  },
+  {
+    "id": 50955223,
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "score": 324,
+    "descendants": 66,
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "comments": [
+      {
+        "by": "stuaxo",
+        "text": "Anyone that has worked with HMRC will not be surprised. Even for other Gov departments working with them is painful."
+      },
+      {
+        "by": "crtasm",
+        "text": "Is the full text of the reprimand available? I only found https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-..."
+      },
+      {
+        "by": "sscaryterry",
+        "text": "This is beyond gross negligence."
+      },
+      {
+        "by": "jarym",
+        "text": "Absolutely no surprise, they couldn't organise a tea party. It is a very badly run department - no accountability, people in charge have very warped views sadly that impact the public in pretty negative ways and their use of technology has consistently been half-baked. Their latest Making Tax Digital initiative has been an abject failure because they've failed to think of taxpayers (which they continue to call 'customers' because they believe they're doing some act of service) and organise everything around their own dysfunctional systems. Blunt because its accurate and needs to be said."
+      },
+      {
+        "by": "Always42",
+        "text": "As more and more data gets stolen what is practical things to do? In America freeze credit?"
+      },
+      {
+        "by": "traceroute66",
+        "text": "Half the problem with HMRC is that the politicos don't know how bad the experience is for the average Joe taxpayer because members of both houses of Parliament get a special phone number to call if they need to ask HMRC about their own tax affairs where they get dealt with by a dedicated department, \"Public Department 1\". So I'm not surprised nothing ever gets done at HMRC when those responsible for it have a permanent rose-tinted spectacle experience."
+      },
+      {
+        "by": "cge",
+        "text": "\"[C]allers’ names, addresses and the dates and times they contacted the agency\" do not seem like \"low sensitivity\" data. Instead, they seem like great metadata to use for scams impersonating HMRC, or for illegal targeted advertising. It feels a bit like HMRC are thinking about data that is valuable to them, not data that would be valuable to a scammer. To judge that disclosure should not be required because it might cause \"distress\" to the victims seems both patronizing and naive. Might someone also be distressed if someone calls them to follow up on their call at some particular time, and then turns out to have not been from HMRC at all? Especially if they haven't been told that a scammer might have access to that data?"
+      },
+      {
+        "by": "nullhole",
+        "text": "I wonder what the opinion here is of the security standards of the Canada Revenue Agency. The seem to take it seriously - logins are annoying, in a good way. Not sure if double-2FA (via both authenticator app & text message) is a strict requirement, but it is an option. There was a breach in 2020, which may have lead to the current setup."
+      },
+      {
+        "by": "Grimburger",
+        "text": "Heads up that FCA dev portal has been down for days now in \"maintenance\" Havent seen news about that anywhere. https://register.fca.org.uk/Developer/s/"
+      },
+      {
+        "by": "anurodhp",
+        "text": "It’s ok they will just be fined for gdpr violations and pay themselves"
+      },
+      {
+        "by": "kkaske",
+        "text": "I have a feeling that this happens all the time with both government entities and businesses. They just happened to get caught this time."
+      },
+      {
+        "by": "nickdothutton",
+        "text": "IR35 enjoyers laughing their heads off."
+      },
+      {
+        "by": "philipwhiuk",
+        "text": "Someone can tell me why keeping your data on-prem causes you to fail to patch Oracle WebLogic. Glacially slow announcement - 2023 breach disclosed in 2025."
+      }
+    ]
+  },
+  {
+    "id": 50946561,
+    "title": "My first hardware project in Shenzhen",
+    "score": 318,
+    "descendants": 130,
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "comments": [
+      {
+        "by": "tomjuggler",
+        "text": "I found out about the MCP for EasyEDA recently, going to be doing some PCB's next year through JLPCB. It does help to know a bit about electronics when you are vibe coding the hardware - same as software you need to guide and correct mistakes before it ends up costing you money!"
+      },
+      {
+        "by": "vimalbhalodia",
+        "text": "Even if you can't make the trip, it's surprisingly easy and affordable to do this from the comfort of your home. JLCPCB for PCB fabrication + SMT assembly using the LCSC parts catalog is an incredibly smooth and beginner-friendly experience. JLC3DP for 3D printing is also extremely affordable and awesome, though decent 3D printers are cheap and reliable enough that it's worth having one around or hitting up a local library/makerspace I've used JLCCNC to get some small aluminum parts machined - very affordable, though I found they were frequently out of capacity. Switched to PCBWay for CNC and same prices, same quality, but faster turnarounds. Most of these services give you a free instant quote that's very accurate. I've built interesting widgets (PCB, parts, enclosure) for ~$300 and 2-3 weeks per 5-unit iteration in the pre-tariffs era. Post tariffs prices have doubled but still 10x cheaper than anywhere that has a \"contact us to discuss your requirements\" form. Only disclaimer is that these are all incredible services for hobbyists - when you want to make 5 of something. When you want to make 5000, that's when consistency, testing services, support, dfm reviews, etc matter and you may want to use other vendors."
+      },
+      {
+        "by": "buescher",
+        "text": "This is brilliantly scoped and executed. The sort of thing you can plug together with arduino kits and dev boards is right at the sweet spot for AI right now. I'm very impressed with what the author was able to accomplish in two weeks on-site with little hardware design experience. It's a fantastic first prototype, and the cycle time is world-class. He could probably have had the next iteration on order within another week. For US compliance, FCC Part 15 testing for unintentional radiators (SDoC) is pretty inexpensive, and you can still get it done even cheaper in China. Where this project is interesting is that short-cycle iterative product development is going to be a possibility for more small teams. Even if you can't be on the ground in Shenzhen. That said, if you're already dialed in and know what you want and how to do it, AI tools right now will shave, well, calendar days off a 1-2 year product development cycle, maybe man-months off firmware. This design has obvious DFM/DFT issues that would get ironed out in that time. But neither is the point. The point is getting the cycle times within the development process down at reasonable cost so you can be more ambitious and experiment more."
+      },
+      {
+        "by": "mentalgear",
+        "text": "There's a small German hardware company that has their main production site in Shenzhen - giving their Chinese employees the same working conditions as in Germany (40 hrs week, 2 days weeken, high compensation)! I find that a very inspiring story that proves that you can produce social-responsible, at competitive prices, and great open hardware - if you're not driven by greed and the ambition to capture users on your platform (like all of Big Tech ). Overall their company Shift [0] I'd recommend checking out, it's like a European Apple (but genuine) headquartered in the idyllic countryside! https://www.shift.eco/"
+      },
+      {
+        "by": "seizethecheese",
+        "text": "> The owner invited me to dinner. He didn’t speak English, and for a while we sat there with very little to say to each other. It was a bit awkward. Welcome to doing business in China (or at least hardware in Shenzhen)! If you are at a supplier's location close to lunch or dinner time, they almost certainly will invite you to a meal. It would be rude for them not to. In half a dozen trips to China I've had some of my best meals this way, but also one episode of bad food poisoning. And no, usually you don't have to drink alcohol and nobody is offended if you abstain."
+      },
+      {
+        "by": "mahboi",
+        "text": "\"I didn’t want to risk losing my Claude account by using it in China, so I used Gemini 4 Neon and Antigravity for the engineering work.\" Wait, why is Gemini fine to use in China but Claude isn't?"
+      },
+      {
+        "by": "thibaultmthh",
+        "text": "Hi, I'm the one who made this blog post, let me know if you have any questions :)"
+      },
+      {
+        "by": "skeledrew",
+        "text": "I really like this as a window into how things can/will eventually be. For many cases, instead of going out to get X at a store (or toss Y because part Z is broken/lost/worn out), we'll just have AI design something for our specific requirements (as we've already started to do with software) and get it built+delivered at any scope we desire (from the smallest parts to DIY the entire process, to everything preassembled for immediate use). The production-at-scale that we have today just won't make sense anymore when everything can be trivially customized and efficiently manufactured."
+      },
+      {
+        "by": "WarmWash",
+        "text": "Hardware is brutal, best of luck with a $300 esp32 project, I have been there a few times before heh. You either need to be using as much off the shelf as possible, or committing to 10k+ units upfront to just start to get into the economies of scale. Also do whatever you can to get away from a 4 layer board to 2 layers, should definitely be possible with a design this straight forward."
+      },
+      {
+        "by": "Animats",
+        "text": "The unit cost seems high for a product actually done in Shenzhen. You could do that prototype in the US for about that amount. But it's just a prototype. He didn't make a thousand of them. Check out eMachineShop.[1] One of the first online parts-making companies. Making a hollow box out of a solid block is inefficient for production, even though Apple did it for some laptops. At some point you go to injection-molding, stamping, or die-casting. The tooling and setup costs thousands of dollars, then each part costs a few cents.[2] I miss TechShop, where you could do that whole job yourself. [1] https://www.emachineshop.com/ [2] https://www.productioncastings.com/"
+      },
+      {
+        "by": "mrheosuper",
+        "text": "Very cool, and way cheaper than i thought. The major cost is PCBA, for a small run production, could be hand assemble."
+      },
+      {
+        "by": "timvdalen",
+        "text": "> I’d also started noticing that different AI conversations were drifting apart. The schematic and the board layout could disagree. A part in the design might be different from the one I’d picked out to buy. I've used different AI models to work on KiCAD projects, and while I definitely had to do more by-hand routing than the author (which I wanted to do because I was learning, in fairness), it did keep all of this in sync."
+      },
+      {
+        "by": "mattmar96",
+        "text": "I built a similar project a couple months ago! Much less polished, but still fun. https://github.com/matttt/co2Meter"
+      }
+    ]
+  },
+  {
+    "id": 50950472,
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "score": 309,
+    "descendants": 136,
+    "url": null,
+    "comments": [
+      {
+        "by": "Jach",
+        "text": "My expectation is that your attempt will die just like the old hacker newsers attempt, but having an official /meet version would at least live so long as HN is alive. But if there's such lack of interest that your version will die too, it doesn't make sense to be an official thing that will also have lack of interest. I like others' ideas of just having posted meetup times and locations with a de-emphasis on individuals; those who are open to meeting up or being contacted as individuals have always been able to have details in their HN profiles."
+      },
+      {
+        "by": "dang",
+        "text": "Yes, this has been on my mind for many years, and I'd still like to do it. Ask again when the new API is out: https://hn.algolia.com/?dateRange=all&page=0&prefix=true&que... . Edit: that may have sounded like a roundabout way of saying \"never\", but it's not! I've been actively working on the new API recently."
+      },
+      {
+        "by": "jaapz",
+        "text": "Although it's fun to know there are others from my region here, I'm not here to meet or get into contact with people. I'm here to read news."
+      },
+      {
+        "by": "quesera",
+        "text": "One of the things I like most about HN is that it does not, in any way, ever, encourage my engagement. The only features that can be optionally enabled are: change the top bar color, and discourage spending a lot of time on the site. This friction, where we all have to make the effort to come back, we don't get notifications of replies, no DMs, no algorithmic filtering of content, no memes, limited humor, no godforsaken image/video posts, the de-emphasis of usernames, the hiding of upvote status, disappearing of low-value comments, direct and effective moderation, etc etc...is, I think, the friction that sets a higher bar for participation. I think this is good. The auxiliary unofficial channels by which people can become more involved with each other are fine of course. Some people want that. If HN was monetized, they would be expected features. But I think HN is more valuable (to me) by never even letting that angle enter the conversation. IMO, the most-acceptable implementation of something like this would be 2600-style: A posted list of cities with locations and a regular meetup time. So, e.g. \"US/CA/San Francisco, Crocker Galleria, 2nd floor near the escalator, 5:30pm on the first Tuesday of every odd month. Look for the guy in the orange T-shirt.\" No contact info, no variability, no RSVPs, nothing that creates any kind of obligation or expectation. Just an open offer in a very public place (no bars, no nights). The important stuff (conversations, connections) will happen organically. Or it won't. Either is fine."
+      },
+      {
+        "by": "aktenlage",
+        "text": "I am interested. However, I also want to avoid internet-publicly connecting my hometown with my comment+submission+favorite history. Things I said on HN, together with my hometown would probably make me easily identifiable and I'd guess many others as well. From the other comments here, I understand that (for legal reasons) private messaging will not happen. The easiest solution would probably be to make the local forums only visible to those who joined that location, (and to avoid mass-crawling allow only a few locations per account, limited switching of locations and somehow limited by account-age). Not sure whether this has the same legal implication like a private forum though. Otherwise, one could of course use a second account. That would make it much harder to get critical mass though, because you'd need to explicitly switch to it, to check the local stuff, which only a fraction of people will do. So, it's interesting, but I wonder if - given the public-internet premise - HN is the right place. I just don't want every web-crawler be able to make a connection between my location and what I am posting online."
+      },
+      {
+        "by": "aljgz",
+        "text": "I love to find curious people I can meet locally. HN has a high ratio of curious people. Maybe it's partly because there's little benefit (beside promoting a product or agenda) for a less curious person to join. If having a /meet changes that, it van defy its own purpose. So my vote is: if it can be done carefully, why not?"
+      },
+      {
+        "by": "codingdave",
+        "text": "I'm not sure if I'd actually meet up with local folks, but I'm 100% behind having the feature available. Especially living where I do, in rural Wisconsin, I might not drive down to Madison to meet half a dozen folks from there, but if someone popped up that lives within 15-20 minutes of me, I would at least entertain the idea. That being said, grouping of users into regions might be a great feature to add. I'd love to see a list of everyone within X minutes/hours of me instead of having to click through specific locations. I'm sure such a feature would be even more valuable when you look at some of the larger cities where user lists are split by neighborhood."
+      },
+      {
+        "by": "gavinray",
+        "text": "Yes. Resounding yes. Some of the most impactful friendships and life opportunities I have had, came from meeting internet strangers. It's so hard to find genuine interactions these days. There is Meetup/Lumo, but I've gone to dozens of them and it's difficult to find the gems out of the sea of superficial ones. I would love to have a place where I can contact other interesting locals, or let people contact me."
+      },
+      {
+        "by": "sjs382",
+        "text": "Often things like this (Ask HN, Show HN, Twitter @s, twitter hashtags) make more sense starting with people using the site in a certain way and then the site adapting to the users. Descriptive, not prescriptive. Start posting \"Meet HN:\" threads. Use https://hn.algolia.com/?query=%22meet%20hn%22&sort=byDate&ty... in the meantime. If this becomes a thing it makes sense to add, they will. Or just keep using the unofficial feed."
+      },
+      {
+        "by": "mdnahas",
+        "text": "Yes, I’d like to meet people in person. Those meetings are more likely to result in a new creation or understanding than interacting via text on a website. Feature request: being able to identify commenters that are near me. If I’m reading or, especially, commenting on a topic and someone else is too and they’re nearby, I might want to interact more with them or move the conversation into real life. Possible problems: HN is virtual and talks about tech that, for the most part, isn’t tied to geography. Yes, some are USA centric or EU centric, but not that much. Everyone can read most articles. Adding meatspace coordinates could bias HN to specific cities, like the Bay Area, excluding members of the community that currently are active. There are other obvious problems, like risk of in-person attacks and such, so location should be opt-in. I’m sure there will be other feature requests related to location. I understand if dang wants to keep it simple and not support it. (Or maybe we users help fund this site?)"
+      },
+      {
+        "by": "WhompingWindows",
+        "text": "Great discussion, I see both sides' viewpoints. I'd lean towards yes including a Meet with lists of HN meetups. I think individual users signing up there or needing to comment should be optional, it just could serve as the place to see details/comments on meetups. There is something similar on TheSession.org for folk jams. On my header I currently see \"Y Hacker News new threads past comment ask show jobs submit .... UserName (points) logout\" What's one more word on the header? If show, jobs, and ask are permanent, I think it's fine to have a Meet page too. If you don't want to use it, don't use it. But it being there could be really nice for the subset who want it. Just like I'm not looking at \"jobs\" or \"past\" most of the time, what's the practical harm to a non-user in having Meet available? Overall, I am for giving it a try. If even a couple cities get a lasting thing going, that's dozens of relationships formed and I think that's a good thing."
+      },
+      {
+        "by": "joshuanapoli",
+        "text": "Sounds good. I think that meetups diminished a lot through COVID and still haven’t recovered. It would be nice to have a new option to kindle new in-person groups."
+      },
+      {
+        "by": "EricHolden12",
+        "text": "Can people just stop trying to change HN? It’s perfect."
+      },
+      {
+        "by": "sholladay",
+        "text": "Yes. Whatever “hacker” means to you personally, chances are it’s rooted in a culture of people making friends and sharing knowledge based on their shared interests. From people meeting up to show each other how to make and use a Blue Box to modern hackathons, so much comes from collaboration. It’s somewhat of a modern phenomenon that you might envision a hacker as someone like Elliot Alderson sitting alone in a room. And even in Mr. Robot, there are Capture the Flag competitions and other group activities. I think a lot of people would like to tap into the community more than just leaving a comment. Hack the planet!"
+      }
+    ]
+  },
+  {
+    "id": 50951711,
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "score": 305,
+    "descendants": 78,
+    "url": "https://chalmovsky.com/posts/contabo",
+    "comments": [
+      {
+        "by": "RenRenJuan",
+        "text": "I use Contabo and find this complaint groundless. Their position is value and that's the way I deal with them, a rebooted server without notice happens maybe one or twice a year, otherwise i have no complaint. They have to notify of the compromises/breaches, I blew it off as noise after assessing it only mattered for the web ui/vnc which has temp pwds anyway."
+      },
+      {
+        "by": "Saline9515",
+        "text": "It's worse than you think, Contabo kyc'ed their customers using unencrypted mail attachements. Timely reminder to never ever send an ID card without at least some form of obvious and intense watermarking, as the receiving parties can'y be trusted with them."
+      },
+      {
+        "by": "gegtik",
+        "text": "For a second I was afraid someone had taken down Contoso"
+      },
+      {
+        "by": "LightBug1",
+        "text": "That last sentence is a work of art."
+      },
+      {
+        "by": "smarx007",
+        "text": "The statement regarding no comms for 33 days is not true. I got an email on 2026-11-17 9:02 CET: Dear %USER%, We are writing to inform you of a potential security incident. We have detected an unauthorized access to our systems, and we are currently investigating its scope and impact. Contabo operations continue as usual, but we advise that you take precautionary measures, as outlined below. We detected the unauthorized access on Saturday, November 14, 2026. The access has been stopped; we immediately started containment measures, replaced the affected credentials, and began a forensic investigation with external incident response specialists. Upon incident identification, Contabo undertook the following steps: Reset all VNC passwords and blocked the known access paths Rotated internal access credentials Enforced additional specific monitoring with additional forensics measures As of now, we do not have any indications that personal data was leaked. As a precaution, we have the following general recommendations: Investigate and monitor suspicious activity Review credentials and access permissions Always change default passwords Enable multi-factor authentication Be alert to phishing: Do not click links in unexpected messages We kindly ask for your understanding as we currently may not be able to answer individual inquiries regarding this situation. Further updates will be posted daily on our dedicated Incident page. We sincerely apologize for the concern this may cause. Kind regards, The Contabo Security & Incident Response Team"
+      },
+      {
+        "by": "bennett_dev",
+        "text": "Contabo is overloading their servers with too many booked VPSs so much, that it always felt like a gamble on if you’d receive some nice neighbors this time. The servers are very affordable, but you definitely only get what you pay for here"
+      },
+      {
+        "by": "macic",
+        "text": "These people asked me to send my ID to them over e-mail when I tried to buy a VPS. Thankfully I never did, but I wouldn’t be surprised if hackers now have access to them."
+      },
+      {
+        "by": "catoc",
+        "text": "I am getting emails like this multiple times per week now. Reporting that yet another online service was breached and my credentials were leaked. (Literally. This week 3 times. So far…)"
+      },
+      {
+        "by": "JTbane",
+        "text": "This is very sad to hear; I've had a good time thus far using Contabo VPS products for hosting hobby websites and games to play with friends. If your stuff can get deleted maliciously how can actual businesses trust it?"
+      },
+      {
+        "by": "snlwl",
+        "text": "Contabo la leche de mi nabo"
+      },
+      {
+        "by": "retwakm4",
+        "text": "Warning: this started as a short list of complaints about Contabo after trying them for the first time, but it turned into a rant. Hopefully it’s useful to them and anyone else considering their service: Setting up a new VPS on Contabo is a terrible (and insecure) User Experience. Firstly, they don’t offer Fedora as a default image, although perhaps that has changed since I got my refund and complained about it (this was only a couple of months ago), but it wasn’t there when I tried. I had to click through their dated website to upload a custom image instead, which ended up failing even though I’ve never had trouble using that same type of cloud image elsewhere. Why is Debian available and not Fedora? I’ve never seen that at any other VPS provider I've ever used. I’ll continue giving my money to providers that offer sane default images based on user base size and ecosystem importance. Fedora is forward-looking and a major driver of Linux modernization. Many of us who work with RHEL professionally use it to preview upcoming changes, give feedback, and maintain packages that eventually land downstream. No provider would dare skip Debian or Ubuntu, yet Contabo doesn't give Fedora the same weight. Even though it's the upstream for one of the \"big two\" professional Linux families and has arguably driven more positive change in the past 15 years than the Debian side. Personally, I dislike Canonical for a variety of reasons (including their recent coreutils experiments and snap and hiring practices all the similar shenanigans you are all probably already aware of) and prefer the IBM/Red Hat ecosystem. At my day job, I’m a systems software engineer working on several linked mainframes—one running Linux on s390x with Fedora for porting packages from x86_64, while 90% of our seri"
+      },
+      {
+        "by": "joshua_lee1128",
+        "text": "[dead]"
+      },
+      {
+        "by": "rushabh5000",
+        "text": "[dead]"
+      },
+      {
+        "by": "melin2024",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 50947359,
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "score": 271,
+    "descendants": 117,
+    "url": "https://github.com/web-casa/divemakeup",
+    "comments": [
+      {
+        "by": "fpauser",
+        "text": "I'd never ever stream my screen to google. Who is using this privacy nightmare?"
+      },
+      {
+        "by": "mococa",
+        "text": "I just want MCP for the apps, I don’t want to have something scanning my screen all the time"
+      },
+      {
+        "by": "mikeperry212026",
+        "text": "nice. Ive been hesitant to grant that much access to one of these computer controllers. especially since the labs keep saysing the are having trouble controlling them. seems like nonsense, but access to my computer could drain my bank accounts. too risky"
+      },
+      {
+        "by": "Kuyawa",
+        "text": "Sidetrack I like the readme.md file, very well done, english/chinese toggle, screenshots in two columns, many interesting tricks I am going to implement. But it has way too many html tags in it, it defies the purpose of markdown. This is not a complain against the readme file, I like it, it just makes me wonder if markdown in itself is a poor mans replacement of HTML, it fails to convey format, styles, centering, tables are subpar, I mean, we will use markdown till the end of times because it is simple and easier to read/write but..., is there room for a better format? the bastard son of MD and HTML?"
+      },
+      {
+        "by": "jetbalsa",
+        "text": "OpenSky might be a bit better at this https://github.com/saadkamal/opensky"
+      },
+      {
+        "by": "dsdungeon",
+        "text": "Skydive seems to use up my allowance much faster. On the same plan, I used to feel I could work a lot without running out. I don't know what replacing it with API calls would cost, but if this can be optimized, it looks like something I could use."
+      },
+      {
+        "by": "wouldbecouldbe",
+        "text": "I think it's bit behind in general. Most of what we are doing is telling agents what to async, not run one at a time. I build https://orchestracode.com myself to run multiple coding session, email etc. it browses for me the embedded chrome browser. The desktop stream to my phone and I give voice messages when im walking. Skydive is less powerful I think Orca does something similar. For people with disabilities these tools are amazing."
+      },
+      {
+        "by": "LinXitoW",
+        "text": "While Skydive is impressive technically, it seems insanely wasteful in the long run. It would be a million times more efficient to have desktop apps implement MCP or APIs and/or accessibility features, maybe using AI, than having an AI waste energy on \"seeing\" where which buttons are every single frame."
+      },
+      {
+        "by": "f1ay",
+        "text": "Unless I'm off base, and the speed here is great, I think the differentiator between skydive and other 'computer use' agent tools is ridiculous speed. Not a particularly accurate description as written."
+      },
+      {
+        "by": "dvordrova",
+        "text": "I have architecture diagram for this service via my tool repomap https://dvordrova.github.io/repomap/divemakeup.html maybe it will be interesting to see"
+      },
+      {
+        "by": "yewenjie",
+        "text": "How fast are these alternatives?"
+      },
+      {
+        "by": "risyachka",
+        "text": "Is this essentially decompiled skydive that llm picked apart and rewrote in another lang?"
+      },
+      {
+        "by": "monksy",
+        "text": "We had a reasonable revolt with Windows Rewind. Why does anyone want to automate their entire computer with AI (and expose that to your inference provider)? That seems a bit ridicious."
+      },
+      {
+        "by": "maxrev17",
+        "text": "Not sure I understand the usecase of these tools. Being able to voice chat my laptop and it's rex/models/whatevers/openclaw/MCPs/harnesses when I'm out with a ChatGPT voice tunnel is great (driving etc.) but what's the purpose of this? BRING BACK THE MOUSE. lol I'm a contrarian but I wonder about the usecase... I cannot imagine wanting to slowly talk at my computer when I can whip about it with kb shortcuts, and the mouse."
+      }
+    ]
+  },
+  {
+    "id": 50951802,
+    "title": "The Future of Libjpeg-Turbo",
+    "score": 241,
+    "descendants": 114,
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "comments": [
+      {
+        "by": "glimshe",
+        "text": "This is one of the clearest writeups I've read on the problem. I don't have a magic solution but I'll say that open source development will change drastically and our old open source processes are now dead. I expect to see something I'd call \"one-way open source\" where people will stop taking arbitrary contributions. In order to contribute, you'll have to join and be vetted. If your company uses my library and you want bug fixes, join the project and potentially pay a fee. At the same time, I can see exactly what the author described with downstream users just using their own LLM-modified versions and not caring about the LLM \"importing\" from other license-incompatible projects. To an extent, I think this exposes a problem that has always existed with GPL-like licenses (and software copyright in general). I don't want to start a license war, but this issue isn't new and the GPL is now becoming borderline unenforceable with AI. Just wait for the \"clean room decomps/recomps\" of GPL software. If you go back to the 80s and most of the 90s, a lot of source sharing was in the public domain and also one-way: magazines, BBSs, books and nobody offered warranties. I think we'll partially return to this era... \"Here's my source, take it or leave it and I don't want to hear your opinion\"."
+      },
+      {
+        "by": "StilesCrisis",
+        "text": "> The browser developers are on the front lines of security, and I take any security report from them very seriously. However, it has been years since I have received such a report. This is suspicious IMO. I made such a report in 2024, and haven't worked on browsers in 2025/6. Even pre-LLM, fuzzers were able to find bugs in the code. The fix did eventually land but the author insisted on rewriting it first and landing it under his name. I think the story isn't as clear cut as this sounds. Edit: was just a denial-of-service, arguable whether or not this qualifies, but: https://github.com/libjpeg-turbo/libjpeg-turbo/issues/764"
+      },
+      {
+        "by": "froh",
+        "text": "> I simply don't have the budget for subscriptions to AI tools (e.g. Claude) that might reduce my workload in a meaningful way. do AI companies have a process to sponsor FOSS projects by donating LLM credits? and more importantly real €/£/$/¥ that \"pay the rent' as they say?"
+      },
+      {
+        "by": "fhn",
+        "text": "Ask AI to create a hack based on the bug or combination of bugs. If it can't then move it to low priority."
+      },
+      {
+        "by": "nektro",
+        "text": "if the burden is security issues specifically, i'd take the curl route and say all security issues are issues and get no specific handling anymore and go through the normal board at whatever pace the maintainers can handle cve-kiddies are one of the biggest scourges in open source right now"
+      },
+      {
+        "by": "fessguid",
+        "text": "Shouldn't projects like that go sqlite style? Code is free, test suite/benchmarks are paid feature and hidden, no pull requests, but you can request a feature if a sponsor (no promises). Issues could be send via external channel (forum, email), so there is no karma farming in Github."
+      },
+      {
+        "by": "gpvos",
+        "text": "Maybe the solution is to ask for money from the AI companies? The amounts sloshing around there are humongous and they're largely run by techies who should at least somewhat understand the importance. Also they are arguably at fault for this problem."
+      },
+      {
+        "by": "ballmerpoint",
+        "text": "> However, this is more of a call for the companies that benefit from libjpeg-turbo to decide whether my 17 years of experience with this code base are worth something. It’s very sad that the answer to this is no, it’s worth nothing to them. Being in a similar (but much less important) place myself last year, I recommend they choose option 3 early, before hitting burnout. Let the forks compete with each other."
+      },
+      {
+        "by": "egorfine",
+        "text": "> my 17 years of experience with this code base are worth something They absolutely are worth a lot. However open source importance is impossible to measure in donations. Of course, multibillion companies do depend on that library but that doesn't mean they have the capability to donate. Organizational bureaucracy makes it much harder to donate $100 towards an open source library rather than purchase a $10,000 support contract."
+      },
+      {
+        "by": "stuaxo",
+        "text": "Companies can pay to participate - they could even pay GitHub and could be automatic. Submit a bug or PR and it costs a little."
+      },
+      {
+        "by": "morrisondev",
+        "text": "Could requiring a minimal reproducer and an ASan trace in the report template filter out the 5-page LLM essays before a human wades in?"
+      },
+      {
+        "by": "redleader55",
+        "text": "Make a service that allows donating tokens to open source maintainers, on top of any money you give them to care about your feature. At the same time change the PR feature to allow only selected folks to contribute."
+      },
+      {
+        "by": "onaclov2000",
+        "text": "I wonder if you could record common usage of the tool, and then compare the bug reports to normal use case with minor variations vs niche cases, and put niche cases on the back burner? Not sure what the solution is."
+      }
+    ]
+  },
+  {
+    "id": 50957517,
+    "title": "Muse Glimmer 1.5",
+    "score": 230,
+    "descendants": 73,
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "comments": [
+      {
+        "by": "dofm",
+        "text": "Oooooh nice, literally just what I was wondering about this afternoon. The original Muse Glimmer is so much more useful and clever than people thought. [0] I cannot wait to try this one out. Hope Inco support it in Splash, too. [0] There was this great writeup about the original: https://semaphore.substack.com/p/the-best-part-of-metas-glim..."
+      },
+      {
+        "by": "mrbonner",
+        "text": "With the the last several open weights releases from Qwen, Mistral (license is a bit odd) and Meta, I’m just waiting for the price of hardware come down to own a gig for myself. Right now, I can’t fathom paying $6K+ while paying penny on openrouter."
+      },
+      {
+        "by": "jjcm",
+        "text": "Image to HTML eval for Muse Glimmer 1.5: https://linen.ai/evals/muse-glimmer-1-5 Overall a huge improvement from 1.0, but that said I'd still put it in the category of \"barely usable\" for this kind of work. Still it's a big testament to the vision work they put into this, which is likely why they're touting its ability to read screens and documents. It captures the basic structure of these decently, though it doesn't have any finesse. For comparison: Muse Glimmer 1.0: https://linen.ai/evals/muse-glimmer-1-0 Muse Ember 1.1: https://linen.ai/evals/muse-ember-1-1-max"
+      },
+      {
+        "by": "gslepak",
+        "text": "Direct link to the model because Meta didn't list it: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      },
+      {
+        "by": "bhouston",
+        "text": "What release of Anthropic Claude or Sonnet is this equivalent to? Just want to put it into perspective where local SATO models like this compare to recent large/closed SATO models? What is the number of months they are behind?"
+      },
+      {
+        "by": "Retro_Dev",
+        "text": "Artificial Analysis published their evaluation of Muse Glimmer 1.5 not too long ago, and Unsloth already has their main repo (not the GGUF quants yet) up. Comparing it to Qwen4-35B-A3B, it looks quite nice, surprisingly so :) It makes sense that it can be more capable as (IIRC) it is a full dense model instead of an MoE like Qwen4-35B-A3B - hopefully we get the other models of Qwen4 soon - like Qwen4-27B to compare it against. https://artificialanalysis.ai/models/comparisons/muse-glimme..."
+      },
+      {
+        "by": "anana_",
+        "text": "Really competitive model. Beats the last Qwen release on nearly every metric. It will be interesting to see if we will have another leapfrog situation like Muse Glimmer 1.0 where it was better than Qwen3.6 27b but then eclipsed by 3.8 27b shortly after."
+      },
+      {
+        "by": "minimaxir",
+        "text": "The benchmark performance is very comparable to yesterday's Mistral 5 Nano ( https://news.ycombinator.com/item?id=50940325 ), although this is a dense 30B model than Mistral's activated 7B so it may be slower given the same hardware. (although you need a lot of VRAM to run Mistral 5 Nano in the first place) Open-weights really have been taking off."
+      },
+      {
+        "by": "skohan",
+        "text": "Interesting that they skipped the FP8 quant - I find that's usually a sweet-spot in terms of speed, performance and size But if these coding benchmarks hold up to real-world use, this will be an awesome model to use Also the trend towards 1M token context for small models is great to see Great to see more competition in this size class!"
+      },
+      {
+        "by": "solarkraft",
+        "text": "It looks like this release focuses on coding, video input and increasing context. I don’t care that much for the first two, but am sure it will appeal to some people. Because it is already excellently efficient with its KV cache, there’s actually a chance I’ll be able to make use of the increased context capacity. They also say that it should be even more efficient at reasoning, which I’m having a hard time believing - it is already incredibly good at it."
+      },
+      {
+        "by": "Waterluvian",
+        "text": "Do we have a better sense of how we make better models? It’s clearly not just “do everything like before, but more of it.” Or are we just throwing stuff at the wall to see what sticks?"
+      },
+      {
+        "by": "qalmakka",
+        "text": "The second someone manages to get something akin to DeepSeek flash to run recently on 16ish GB of VRAM is the moment the hyperscalers go bust. If you get a decent model local you immediately stop caring about the frontier, you can just wait a bit longer for it to get there via trial and error, without taking into consideration that most tasks are trivial or made of multiple simple steps which are long and tedious for a human, but easy for an LLM (see decompilation for instance) I suspect Dario and Sam will have to pull a desperate move now and try to either A. get governments to ban local inference B. Make hardware so expensive or impossible to get that local inference gets impossible I do see a \"car makers lobbying governments to influence zoning\" kind of moment brewing here"
+      },
+      {
+        "by": "reddmachine",
+        "text": "I think you meant to share the link to 1.5? https://research.meta.ai/blog/muse-glimmer-1-5 Your link points to the model family."
+      }
+    ]
+  },
+  {
+    "id": 50957554,
+    "title": "Luigi Mangione sentenced to 35 years in prison",
+    "score": 194,
+    "descendants": 296,
+    "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+    "comments": [
+      {
+        "by": "queueueue",
+        "text": "Genuine question, has this murder set in motion any changes to the (health insurance) system that were less likely to happen without it?"
+      },
+      {
+        "by": "mikewarot",
+        "text": "I honestly thought he had a chance of Jury nullification keeping him out of prison. There's no mention of a jury in the article. It it because he plead guilty?"
+      },
+      {
+        "by": "throw_x251",
+        "text": "United stopped denying health care claims directly due to his actions. I'm not saying he did the right thing. But he did measurably save the lives of vulnerable people, at the expense of the insane american profiteering health care system. I don't condone violence. There are many kinds of violence."
+      },
+      {
+        "by": "sam_mcgee_tn",
+        "text": "I hope we can all agree that murder and violence have no place in civil society, regardless of the motives. Vigilante justice is not justice."
+      },
+      {
+        "by": "thinkloop",
+        "text": "Crazy how quiet the whole trial was, was there a gag order?"
+      },
+      {
+        "by": "mw888",
+        "text": "> \"The narrative that I could be a hero and Brian Thompson a villain is completely backwards and a gross injustice,\" Mangione said."
+      },
+      {
+        "by": "zug_zug",
+        "text": "I'm going to try to be the guy to shed light on an obviously emotional topic that nobody is asking for an analytical approach to: I think there are a few implicit values that differentiate the \"sides\" on how I see people are reacting. One \"value\" that I think is a big differentiator is if you think that a death caused by a failing system is equally bad to a willful murder by an individual. Another \"value\" I think differentiates is if you think the death of a wealthy/high-status person is no more significant than the death of a poor person. Obviously a third value is at what point one believes in viligalanteism (using force against power structures that one or the collective deems broken). Aside from values there's also likely logistical disagreements. I definitely hear differing versions from people about how effective violence is in social change, and nonviolence for that matter. But I think for the most passionate reactions that's not the major factor."
+      },
+      {
+        "by": "loeg",
+        "text": "> The judge ... said it was rare for a defendant who pleaded guilty to be given a life sentence. Bizarre. The elements are there. No reason this guy should see daylight again, whether he plead or not."
+      },
+      {
+        "by": "prmph",
+        "text": "Is that the maximum he could have gotten? Sounds like this guy has/had internal issues. Even his behavior after the crime was weird. And no matter what you think of insurance companies, there was no excuse for what he did. The system is very bad, agreed. But to pick off some token people randomly seems very wrong. If most powerful people were actually afraid of societal collapse, that might change something."
+      },
+      {
+        "by": "aaron695",
+        "text": "[dead]"
+      },
+      {
+        "by": "jimbob90",
+        "text": "I took my kid to the ER the other day on his pediatrician’s recommendation after he fell and cut his gums. The doctor looked in his mouth for about 90 seconds, and they gave me gauze to hold in his mouth. This cost me $800 and I have nice insurance from a big company. Not hard to imagine how people dealing with much bigger medical problems might think this guy deserved to die."
+      },
+      {
+        "by": "wetpaws",
+        "text": "[dead]"
+      },
+      {
+        "by": "BeetleB",
+        "text": "A reminder that he was not a UHC customer."
+      }
+    ]
+  },
+  {
+    "id": 50954980,
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "score": 185,
+    "descendants": 12,
+    "url": "https://github.com/emberian/swarmholler",
+    "comments": [
+      {
+        "by": "ks2048",
+        "text": "Is there an online, legal search of libgen/anna's metadata? I know the the dump can be found on, e.g. archive.org, so I assume it is legal to host (if you don't host the actual books)?"
+      },
+      {
+        "by": "bbor",
+        "text": "Very cool, thanks for open sourcing! Obv bad timing, but presumably parts of it still work, and definitely the underlying structures are still valid and extensible. It’s strange to see this near the top of HN — a lesson to publish my shit more prominently ASAP, I suppose. I (well, let’s be real: agents) implemented this exact thing into a nice, fancily-indexed PSQL database a while back as a temporary means to the ends of my actual project, which eventually involved obtaining ~500GB of index files rather than the ~50GB I had initially. I don’t think it ever got quite fancy enough to be run against a wishlist autonomously, but I accumulated a decent amount of data cleaning/fuzzy searching/candidate matching stuff on the end of the pipeline, too; turns out that’s a big problem for academic books and articles! LMK if any of that sounds helpful and I can try to dig up the code in my git history somewhere… One of the kind of enchanting things I noticed along the way is that AA relied on a quite extensive dataset mapping all sorts of IDs for academic work: ISBNs, DOIs, MD5s (their IDs — RIP), OrcIds, worldcat, Smithsonian, library of congress, internet archive, wikisource, and tons more. I thought I knew citation IDs after researching them extensively for my wikipedia-focused citation regex parser, but turns out there was plenty left to find that just don’t get much play on Wikipedia! Just seemed like a particularly wholesome thing to be publishing. Objectively, even. I’m thrilled to see so many people online openly mourning them, now; even if I’m in a bubble, I still can’t help but feel that the winds of change are beginning to blow over the house of cards that is our ridiculous IP system."
+      },
+      {
+        "by": "sondelali",
+        "text": "How do you rank results when the same book is in several collections? The README says that the collections overlap, so a search for a popular title can return the same book once for each collection. Do you merge those copies by ISBN, or do you keep them apart so that people can pick a copy that has seeders?"
+      },
+      {
+        "by": "luxuryballs",
+        "text": "I can only hope that this all pans out into becoming a clear candidate for renaming the Streisand effect"
+      },
+      {
+        "by": "shevy-java",
+        "text": "This is all great, but I think we also need a long-term solution here, accessible via web-interfaces. In the last some years, many people are increasingly becoming poor. Access to knowledge is being shrouded behind money. Now - one could in theory reason that for current books, this makes sense; you pay for the creativity, knowledge, and ideally get some hardcopy paper books (I don't fully understand why pdf files or kindle files are almost as expensive, but here my argument is more about the age). But why would we, as mankind, be unable to access old information? I remember when I studied for a construction class (an easy one, mind you, not one of the more serious in construction engineering, or architecture and what not), I also looked at old books about buildings, including steel buildings. Now, one of those books was around 100 years old. This is hardly hugely relevant today, but it was interesting to see what people 100 years ago would learn about steel construction. It was somewhat useful still, even though heavily outdated. So, corporations that shamelessly sniff off data via AI leeching, also then want to deny old books to us? Easy access? There is no way I can subscribe to such an agenda ever. I think knowledge must become a human right. I also grew up with Wikipedia. We need a Wikipedia for EVERYTHING. (Granted, quality control is an area where Wikipedia needs to improve a lot, but I am here also more focusing on access to knowledge at all times.) They want to spy on us all the time while also trying to keep us poor and dumb? No way I support such an agenda. We should all become an Anna's Archive. And the website access should be available at all times as well as be useful (I preferred libgen's UI to Anna's Archive. Oddly enough, piratebay websites are really "
+      }
+    ]
+  },
+  {
+    "id": 50956530,
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "score": 174,
+    "descendants": 65,
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "comments": [
+      {
+        "by": "pawelduda",
+        "text": "what model is currently the most you can get out of a 5090?"
+      },
+      {
+        "by": "yamanawabi",
+        "text": "Found my winter break project!"
+      },
+      {
+        "by": "2001zhaozhao",
+        "text": "Holy shit I can actually run a 5.5 Haiku-class model on my own computer?? It wasn't long ago when the best viable model was a lot worse than GPT 6 Luna. Edit: assuming 10M generated per day on agentic workloads, which requires ~120 tok/s average across all of your token streams combined, you are getting between $5-25 value in output tokens pricing alone on API pricing per day, or approximately $1 value for equivalent subscription pricing. So assuming you can keep the GPU busy with 24/7 workloads, then compared to paying API prices for 5.5 Haiku, this local setup is definitely worth it ($750/mo of value assuming same API cost / GPU time ratio for input & prompt caching as for output). But compared to the subscription prices it's probably not worth it ($30/mo of value)"
+      },
+      {
+        "by": "V3sr",
+        "text": "I pushed v1.1. At 32K on my 3090, prefill went from 412.51 to 1,625.37 tok/s and decode from 67.63 to 79.33 tok/s. Both runs used Q8_0 and MTP-2. The prompt repeats a paragraph and a Python function with changing record numbers. On Q6_K I got 1,605 tok/s for 4K of mixed prose cycling through 12 paragraphs. https://github.com/V3sr/chonk.cpp"
+      },
+      {
+        "by": "montroser",
+        "text": "Welcome to the future. You can now run an Opus 4.8 level model on your kid's gaming pc. And it's not even slow."
+      },
+      {
+        "by": "baxuz",
+        "text": "Is it possible to run this on a 16gb 5070ti?"
+      },
+      {
+        "by": "xrd",
+        "text": "I've been using Qwen3.8 and Inkling-2-Mini(Q4) and feeling like they offer good coding experience within my 24GB VRAM budget. But, they definitely get far fewer tg/s than this! Is Mistral 5 Nano worth trying? According to benchmarks it offers vision multimedia projection support and offloading MoE to system RAM, so this looks really interesting, but I wonder what real world experience is like?"
+      },
+      {
+        "by": "matsz",
+        "text": "I wonder if this would work on Linux as well. Great achievement though. UPDATE: Got it to run on my 4090, getting 70 tokens/sec; need to tweak it more probably."
+      },
+      {
+        "by": "pyrolistical",
+        "text": "Goodhart’s law Applies to tg/s https://en.wikipedia.org/wiki/Goodhart%27s_law It is totally useless bc you can compromise so many things to get an extreme tg/s"
+      },
+      {
+        "by": "throwa356262",
+        "text": "This is great start, but I am surprised nvidia themselves hasn't released something like this yet. After all Mistral 5 was sponsored by nvidia, who is right now pretty much in war with anthropic."
+      },
+      {
+        "by": "jaggs",
+        "text": "A pretty useless figure unless you know exactly how much the model is being quantized and what the context is. This kind of headline stuff is not helping at all. FWIW I'm currently enjoying 200t/s on a RTX3090 at 65K ctx using a Basalt Qwen4 35B Q4 quant in Windows. This is not such a big deal any more. Hoping to push it to 98K ctx later without losing performance. Oh and it's a great model!"
+      },
+      {
+        "by": "jakswa",
+        "text": "feel like i just got used to qwen4's crazy-fast-ok-intelligence and now i gotta give it up to chase what looks like QFN without the claudese -- very tempting!"
+      },
+      {
+        "by": "sparkling",
+        "text": "We are getting very, very close to the point where we have a good-enough model that runs on a consumer GPU with a reasonable break-even payback time. Any one here considering going on in on local LLMs? Also, are eGPUs (external) a viable option for this use case?"
+      },
+      {
+        "by": "unethical_ban",
+        "text": "Semi-OT: I saw some people talking about Mistral and said Strix Halo needs optimizations or different releases to run properly. If I had some money to burn and wanted to get a 128GB Strix Halo box for local coding, and wanted a large context window for useful project work, are there a lot of hoops to jump through with Strix? I have a 3090 as well but I just can't imagine having a large context window for lots of thinking and have a model good enough to get close to what I get from served models."
+      }
+    ]
+  },
+  {
+    "id": 50957123,
+    "title": "New versions of CockroachDB are going to be closed source",
+    "score": 169,
+    "descendants": 110,
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "comments": [
+      {
+        "by": "dev_l1x_be",
+        "text": "What is the best fit for CockroachDB? Does somebody use this in production?"
+      },
+      {
+        "by": "ChrisArchitect",
+        "text": "Title is: Protecting Cockroach Labs' Source Code in the Age of AI or CockroachDB Moves to Private Source Code Development"
+      },
+      {
+        "by": "pcj-github",
+        "text": "Probably unpopular opinion, but I kind of agree with this. I was brainstorming earlier today on how a system could offer verified humans the ability to access the source code, but prevent \"public\" hosting such that AI scrapers and rent seeking big corps don't just get to absorb more knowledge and sell it back to us. I haven't come up with a solution, but I hope we can."
+      },
+      {
+        "by": "knuckleheads",
+        "text": "What interesting timing! \"I am hiring engineers to work on Cloudflare’s fork of CockroachDB. This is a foundational service depended on by many products, including Durable Objects.\" Josh Howard, Engineering Manager for Cloudflare's Durable Objects https://x.com/ajoshhoward/status/2132900888310120794"
+      },
+      {
+        "by": "captn3m0",
+        "text": "23.1.28[-1] was the last Business Source release, that was re-licensed[1] as Apache-v2 in April 2026. Oxide's fork is maintaining 22.1[2]. CloudFlare also maintains a private(?) fork[3,4]. Are there any others? [0]: https://github.com/cockroachdb/cockroach/releases/tag/v23.1.... [1]: https://github.com/cockroachdb/cockroach/blob/v23.1.28/licen... [2]: https://github.com/oxidecomputer/cockroach [3]: https://job-boards.greenhouse.io/cloudflare/jobs/8431866 [4]: https://xxcancel.com/ajoshhoward/status/2132954568904355978"
+      },
+      {
+        "by": "jaekwon",
+        "text": "this is... what are they thinking? my god."
+      },
+      {
+        "by": "bri3d",
+        "text": "I will use what little clout I may possess as a professional reverse engineer / exploit developer to proclaim the security side of this argument as bullshit. I preferred reversing binaries over source code to find vulns before LLMs, and post-LLM, it isn't even close; I'd almost rather not have the source. As a human reading the source code, the source code can steer me astray, just as it presumably steered astray the humans who wrote the bugs in the first place. A comment claiming something can't be used after free, or a missing >= / =, a memcpy to a buffer that's too small, or an assignment to an is_valid variable in the wrong place, a wrapped int, it's all the same thing the people writing the code were looking at. As an RE I've always preferred to look at the binary, where the difference between a signed and unsigned comparison operation or an oddly misplaced branch or write-past-bounds usually stand out like a sore thumb. Doing RE on binaries also puts me _and_ LLMs in an \"RE mindset;\" IMO LLMs are way better at exploitation when working with a binary, because that's where their training data and RL/CoT post-training gyms take them. Code review focuses on human factors in both real life and LLM post-training. The only thing source code made significantly easier for a human IMO was defining structures and naming things; obviously source was a very valuable reference in learning what struct443->field9666 actually meant. But to an LLM, this literally doesn't matter, because struct443 and field9666 carry through the internal model of the logic regardless, it's all just tokens in and tokens out (plus, if you're a human and need the human names, LLMs are _awesome_ at naming things, for the same reason). Now, if CockroachDB think that their approaches and techniques are so"
+      },
+      {
+        "by": "shin_lao",
+        "text": "Don't overthink it: they are doing this because it's better for their business."
+      },
+      {
+        "by": "kazinator",
+        "text": "AI can be used in the activity of reverse engineering compiled code (with goals like finding security bugs, how it works, or cloning it or whatever). This aspect of the calculus has no changed: closed source is a flavor of security through obscurity: praying that the system is effectively secure because it is blob of compiled code that is difficult to inspect for flaws. Under AI, security through obscurity is a weaker obstacle to bad actors than previously."
+      },
+      {
+        "by": "unethical_ban",
+        "text": "[dead]"
+      },
+      {
+        "by": "nrmitchi",
+        "text": "This isn't surprising. Redpanda did the same, now Cockroach, and I expect the same over the next... 6-12 months from most projects that are owned/controlled by a single for-profit entity (for example, Clickhouse). The security reason is valid. Equally valid is the fact that setting a swarm of agents on a rewrite (or even a \"cleanroom\" implementation) is trivial. Licenses don't matter if you reproduce the entire surface area, while reusing exactly 0 lines of code. I don't think any of these vendors want to be the first one trying to argue \"Yes, the code is entirely different, and there is no code copied, but it's still a copyright violation because it's an 'agentic copy'\". At some level, going closed source is insulating themselves from that risk. I also don't think it's a coincidence that cloudflare is very publicly trying to eat their lunch by explicitly hiring engineers to build a custom fork. More (large) orgs are pulling large/core software in-house, and not returning improvements to the upstream project."
+      },
+      {
+        "by": "jknoepfler",
+        "text": "That's the best thing that could ever happen to Yugabyte."
+      },
+      {
+        "by": "tayo42",
+        "text": "How are people so effectively able to attack software when the strongest models have guardrails around doing that? Are the open weight models that good and people bought giant machines to do this?"
+      }
+    ]
+  },
+  {
+    "id": 50952346,
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "score": 161,
+    "descendants": 37,
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "comments": [
+      {
+        "by": "herf",
+        "text": "It's nice to see a prefill/power-oriented benchmark - summarizing 16k tokens to 128 definitely exercises prefill more than decode. This is also the sweet spot for NPU, which struggles a bit with decode performance compared to GPU, and I wonder how the power efficiency compares there too. On a shared memory device, I guess you could just use NPU for preprocessing and GPU for decode if you wanted to."
+      },
+      {
+        "by": "throwaw12",
+        "text": "When is Gemma 5 coming?"
+      },
+      {
+        "by": "dofm",
+        "text": "\"Run a portable Gemma 4 E2B model on the Apple Neural Engine for document summarization, finishing 1.5x faster with 13.2x less energy than LiteRT's GPU on MacBook Pro with M4 Pro.\" Those energy savings are impressive, and E2B strikes me as a capable model for that kind of work. IMO people have sort of ignored how great the smaller Gemma models are because of the coding-centric obsession with LLMs and Google's initial missteps (31B is an awkward model to run, 26B-A4B less good at coding with non-popular languages in particular, and both were hampered by broken tool-calling at release that is now fixed.)"
+      },
+      {
+        "by": "godbox",
+        "text": "It is incredible to finally see a tech landscape that allows for moderately powerful consumer hardware to run a moderately smart model at moderate TPS. I can imagine that we will soon get local LLM models that run on phones that people will install because they will find them practically useful, rather than wanting only to experience the novelty of running an LLM on a phone."
+      },
+      {
+        "by": "ilaksh",
+        "text": "No Strix Halo?"
+      },
+      {
+        "by": "nxtfari",
+        "text": "They’re late to the ANE game on Macs. ANE-Fieldfare uses the neural accelerator to accelerate 26B to impressive throughput, forget about E2B"
+      },
+      {
+        "by": "Anonyneko",
+        "text": "Is this applicable to quants?"
+      },
+      {
+        "by": "hadi77ir",
+        "text": "WHERE IS GEMMA 5?"
+      },
+      {
+        "by": "thatsabadlook",
+        "text": "Exciting. The 26ba4b is a great no nonsense model. I hope they buff it soon like qwen did to their comparable models"
+      },
+      {
+        "by": "ycui7",
+        "text": "today, llama.cpp is almost the synonyms of slowest inference engine."
+      },
+      {
+        "by": "piratebroadcast",
+        "text": "Affleck's Law."
+      },
+      {
+        "by": "tjwebbnorfolk",
+        "text": "This is nice, but who is still running gemma4?"
+      },
+      {
+        "by": "xuli_dev",
+        "text": "That 13.2x energy reduction on ANE matters even more once you move the same 2B summarization workload from an M4 Pro laptop to an iPhone thermal envelope, or when you run it alongside continuous audio capture. On desktop, GPU vs ANE mostly looks like a 1.5x latency chart. Inside an embedded mobile app, sustained GPU decode hits thermal throttling within a few minutes, and spikes in wired buffers push you dangerously close to iOS jetsam limits if the user locks the screen or switches apps (we have to gate heavy passes whenever os_proc_available_memory() drops near 300 MB). Curious how LiteRT's ANE delegate handles dynamic sequence lengths here: does it pre-compile fixed bucket shapes for the KV cache, or fall back to CPU when a graph op misses ANE partitioning?"
+      },
+      {
+        "by": "rushabh5000",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 50955630,
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "score": 147,
+    "descendants": 30,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "comments": [
+      {
+        "by": "ls612",
+        "text": "Any tsunami risk from this? Either in east Asia or Alaska?"
+      },
+      {
+        "by": "nozzlegear",
+        "text": "Hope all is well there. I've heard the birding is good in Hokkaido, I would like to visit someday."
+      },
+      {
+        "by": "cyberge99",
+        "text": "I’m impressed that’s an official US Government website. I was expecting much less (I really hate to say)."
+      },
+      {
+        "by": "jofer",
+        "text": "Looks like it's an intraslab strike slip earthquake away from population centers. Little surface ground acceleration due to depth, and little tsunami risk because the seafloor isn't likely to be uplifted. In other words, it's thankfully the best case scenario for a large earthquake in Japan."
+      },
+      {
+        "by": "nabakin",
+        "text": "Because I had this question, and I know others will as well, this earthquake happened at 5am PST"
+      },
+      {
+        "by": "penneyd",
+        "text": "Lived in Tsurui for a while, just north of Kushiro, hope everyone there is okay, 7.1 is no joke."
+      },
+      {
+        "by": "Betelbuddy",
+        "text": "https://youtu.be/6-CSsKeIl-k"
+      }
+    ]
+  },
+  {
+    "id": 50957790,
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "score": 139,
+    "descendants": 88,
+    "url": "https://portwatch-vi.xyz/",
+    "comments": [
+      {
+        "by": "Modified3019",
+        "text": "For those curious about the current state of ports, r/GTA6PCRecomp/ is an easy place to find out. The latest ports are starting to break past 40 FPS"
+      },
+      {
+        "by": "AkshayGenius",
+        "text": "Do we know if they are using Vulkan for the translation layer? It wouldn’t be unfathomable then to get it running on MacOS with Vulkan translating to Metal. It would be really interesting to see the performance on Apple Silicon Macs. Exciting times ahead."
+      },
+      {
+        "by": "amelius",
+        "text": "I want a VR version, and with the characters run by an LLM agent. These are two things which they could do now, and which would make the game way more realistic and thus interesting."
+      },
+      {
+        "by": "Reason077",
+        "text": "How are these “ports” being done? Old fashioned emulation? AI-assisted decompilation of the binaries? Or are they based on the leaked GTA 6 source code?"
+      },
+      {
+        "by": "elbistec24",
+        "text": "I find these LLM-generated websites incredible grating visually. They all seem to use the same UI elements as well."
+      },
+      {
+        "by": "Havoc",
+        "text": "Informative site, though I wish they'd post 1% lows not just FPS. The thing that breaks immersion isn't a regular fluctuation from 30fps to 25 but rather a drop to 5fps slideshow every 5 minutes."
+      },
+      {
+        "by": "sho_hn",
+        "text": "I'm getting a lot more than 30 fps on a 9070XT/9950X3D and current Mesa/radv, especially after fixing LarpCity's FP16 shader runtime test to put radv into the right rounding mode. It's quite nice, even in native 4K, though I typically do 1440p+FSR Quality to 4K right now."
+      },
+      {
+        "by": "jqwizard",
+        "text": "I think it would be super sick of Rockstar to hire some of these people to work on an official Linux/Steam Deck port and sell it for $80 on Steam. I have no interest in playing GTA but if they did that I would be seriously tempted to buy it."
+      },
+      {
+        "by": "notfried",
+        "text": "Video on a Ryzen AI Max+ 395 SteamOS Handheld: https://www.youtube.com/watch?v=3UmpM8IzEP4"
+      },
+      {
+        "by": "aucisson_masque",
+        "text": "Incredible. There is no other word for it. If I was rockstar I’d be extremely worry, and I’d try to release it on pc as fast as possible because at the speed it’s going, in a month or two gta 6 will be fully playable on pc and polished. Remember it’s only been 25 days since the executable was released."
+      },
+      {
+        "by": "kodt",
+        "text": "This site is not accessible for me."
+      },
+      {
+        "by": "aizk",
+        "text": "All I see here is an opportunity to turn this into the most absurd coding benchmark ever made. Port GTA 6 to the PC till it's stable. It'll likely get saturated in 6 months by frontier models though, so maybe measuring how fast and efficiently they can port the game would be a better move."
+      },
+      {
+        "by": "qalmakka",
+        "text": "I suspect that making games will become unprofitable some time soon, at least in a conventional sense. You can easily mod the crap out of any game nowadays, for free, with a better and better level of quality. You can decompile whatever you want and run it everywhere. Yes there's almost definitely money to be made somewhere, but it's not very clear _where_ honestly. The slop is now a commodity, and the AAAs can now be pirated easily. It's going to be interesting indeed"
+      },
+      {
+        "by": "Colegno",
+        "text": "This is the most vibecoded website I've ever seen. Let's wait 2027 for a proper Linux version at 60 fps"
+      }
+    ]
+  },
+  {
+    "id": 50957204,
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "score": 138,
+    "descendants": 48,
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "comments": [
+      {
+        "by": "dools",
+        "text": "Having workflows and tests running on GitHub seems to be a pretty common attack vector"
+      },
+      {
+        "by": "leftnode",
+        "text": "So thats why my server build script failed this week but worked last week... I kept thinking I was crazy, but sure enough, the URL to get their public key changed."
+      },
+      {
+        "by": "sandeepkd",
+        "text": "Not so long ago there used to be rule like, the one who has access to make code changes should not have access to deploy the changes (or the infrastructure) and vice versa to reduce the risks. Will not be surprised that some one would rediscover that again with a new name"
+      },
+      {
+        "by": "mikeocool",
+        "text": "> The third CI-secrets incident this month, not the first I kinda wonder if inference is only profitable because they have Claude add so many unnecessary words."
+      },
+      {
+        "by": "83711254",
+        "text": "The slopification of Redis takes a toll on developers to maintain their ability to focus on things that matter. AI induces A(I)DHD."
+      },
+      {
+        "by": "gnabgib",
+        "text": "Discussion (428 points, 2 days ago, 104 comments) https://news.ycombinator.com/item?id=50923985"
+      },
+      {
+        "by": "NetMageSCW",
+        "text": "Why does my personal account for Github have more security than corporate accounts?"
+      },
+      {
+        "by": "lopsotronic",
+        "text": "Oof. I've been experimenting and evaluating open source MES/PDMs, and the fact that the Carbon MES has Redis in its guts has been a bit of a red flag, due to information restrictions like ITAR and such. These sorts of breach events make it even \"redder flaggier\". It's a shame since Carbon seems to be a bit more modular and modern in general, even if its architecture is admittedly somewhat sprawling, with an intimidating dependency graph. I've seen docs that Redis can be ripped out from Carbon but it looks like an awful lot of hacking and chopping and tweaking. Frappe's suite is, once again, the OSS leader in this space from my perspective of \"All Onsite No Network Anything\" requirements, here in the deep caves of the military industrial complex."
+      },
+      {
+        "by": "wilkystyle",
+        "text": "It's always the secrets in CI/CD. Curious what the new pattern will be for our industry, going forward. It seems like a second factor for secrets will need to become a standard practice, at least for anything with sensitive read/write (and especially for things like publishing packages, or deploying infrastructure)."
+      },
+      {
+        "by": "lysace",
+        "text": "Imagine a Github breach. Realistically it's a when, not an if."
+      },
+      {
+        "by": "kaita101",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 50954030,
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "score": 126,
+    "descendants": 191,
+    "url": null,
+    "comments": [
+      {
+        "by": "skybrian",
+        "text": "This is a bit confused because “ingesting” data is not a copyright violation. An LLM’s weights aren’t text. To be a copyright violation, the LLM would need to be used to generate text that’s substantially similar to the original. (It’s not a compression format unless decompression works.) An LLM can sometimes be used as a copy machine, but they’re usually not used that way. People are cloning systems in a way that’s similar to how the Free Software Foundation reimplemented Unix commands to make their own versions of them. They didn’t need anyone’s permission to make their own Unix commands that were compatible with the originals. Similarly, when people route around your license by making a clone instead of copying, the rules in the license don’t apply. Richard Stallman came up with copyleft as a hack based on copyright law. It was a good hack and many people since have written other licenses with their own rules. But licenses and the rules implemented by them are becoming less relevant when you can easily make a clone without copying the original source code."
+      },
+      {
+        "by": "xiaoyu2006",
+        "text": "I'd say it's not a OSS only problem. Entire copyright law was defective even before the age of AI in which it favors monopolies that can afford lawyers."
+      },
+      {
+        "by": "jacobgold",
+        "text": "We need major copyright reform because technology obsoleted our old laws. The fact is that all current AI models are, at some very real level, a compression loophole for stealing copyrighted work. We should acknowledge this and simply require all commercialized AI models be public domain as a consequence."
+      },
+      {
+        "by": "williamcotton",
+        "text": "Here's some other fun stuff to consider: https://www.thompsoncoburn.com/insights/education-platform-l... Direct Copyright Infringement The Court found that volitional conduct, the threshold requirement for direct infringement, rested with the users, not Quizlet. Quizlet’s AI-generated study guides and summaries operated only after users selected or supplied the underlying study material. The Court concluded that operating an automated system in response to user-directed inputs did not make Quizlet the legal cause of the alleged copying. Barkley’s screenshots of AI-generated outputs were insufficient because those outputs were generated in response to user-submitted prompts referencing user-created flashcard sets. The Court’s reasoning rested on its determination that the AI is the user’s tool and the user remains the volitional actor even when the AI produces the output. Read the whole thing! Post v Learneo is an interesting case as well."
+      },
+      {
+        "by": "Animats",
+        "text": "Today's LLMs learn about something from many sources, then build on that. That's not copyright infringement. You can read books, and then write your own. So can LLMs. If you want to protect a general idea, not a specific writing, you have to get a patent. That's hard and expensive, because patents are examined for originality. Copyrights are just logged in. You cannot copyright a working part. That's why there's a third-party auto parts industry. You can protect some stuff with trade dress, trademark, and big stretches on copyright law, but that's iffy, expensive, narrow, and usually takes litigation. Harley-Davidson's sound, Owens-Corning pink insulation, and the Eames chair are items that have been litigated. Harley lost, Owens-Corning won, and after the design patent on the Eames chair expired, the heirs of Eames went all the way to the US Supreme Court on copyright and lost."
+      },
+      {
+        "by": "233mhz",
+        "text": "Happened to me this morning: > Sorry I cannot use the code from this github repo as it is protected by a license that prohibit X Y Z > Ok but you can reimplement the same logic without literally copying the code, right? > Yes sure, I'll work on it!"
+      },
+      {
+        "by": "layer8",
+        "text": "Copyright — and hence licensing of copyrighted work — isn’t about knowledge, it’s about the specific form of expression, e.g. for software the specific source code or binary. Using knowledge gained from reading copyrighted work to produce new work based on that knowledge without a license is legal [0]. Licensing has the purpose to save you from having to do that work yourself. Now that AI has made such work significantly easier, licenses may have reduced value (you’ll be the judge of that). There is a risk of plagiarization when using AI, but it seems that AI has advanced enough that they generally use their own sufficiently distinct form of expression. [0] An exception is patents, but you didn’t seem to specifically allude to patented work."
+      },
+      {
+        "by": "advael",
+        "text": "I think a lot of people in this thread seem to assume that the law is part of a state of nature, and things that get around the letter of the law are normal and should be permitted in the same way an airplane should be permitted In actuality, the law is a series of decisions humans make about how to organize our society. People's objections here are that the law seems to protect enormous companies when they complain that people are not adequately adhering to their assumptions, often coming down on them with overwhelming force, while it does very little to protect people whose livelihoods and sometimes even lives are bulldozed by those same companies. This is a valid complaint, and one that mechanisms like changes to the law exist to address"
+      },
+      {
+        "by": "modeless",
+        "text": "Too many people have opinions on these issues without considering the true purpose of copyright. The purpose of copyright is not to block copying. It's not to enrich people or companies. It's not to enable innovative legal licensing terms, open source or otherwise. It's not to provide a lifetime of royalties to people for work they did in the distant past. The true purpose of copyright is to \"To promote the Progress of Science and useful Arts\". That is, to incentivize people to create new things. Everything else about copyright is simply a means to that end. Copyright has lost its way. As implemented today, with a life+70 monopoly automatically created every time anyone does anything, and click through license agreements nobody ever reads and can't negotiate, it frequently blocks people from creating new things. Now that creating new things is becoming dramatically easier, copyright, and indeed all IP law, should change."
+      },
+      {
+        "by": "dabinat",
+        "text": "You could say copyright was designed to protect the hard work and financial investment of inventing something new. But you can create new things with a lot less work and a lot less investment now, so maybe decades of copyright protection could now be considered unreasonable?"
+      },
+      {
+        "by": "bodeadly",
+        "text": "Any company big enough to have real legal representation will not risk violating intellectual property treaties that apply to their country by using software that was known to violate copyright or has a non-frivolous claim of copyright infringement. So companies very much do care about the license terms of the software they use. And as others have pointed out, copyright infringement ultimately boils down to how similar or dissimilar the works are. So even though an LLM is trained on copyrighted software, unless the output reconstituted that software almost such that it was very similar, it would not be a violation of copyright. So the risk of violating copyright using an LLM to write software is low to zero. Images and video could be a different story but LLMs have fence posts that explicitly refuse to produce content that is very similar to known protected works."
+      },
+      {
+        "by": "raincole",
+        "text": "> ingesting human-produced piece of knowledge (data, arts, code, etc. You can't never license knowledge. Copyright doesn't grant you ownership to knowledge ."
+      },
+      {
+        "by": "aozame",
+        "text": "All of my previously open-source projects are now closed-source, and I have no plans to ever create new open-source projects unless there are some very drastic changes in legislation."
+      },
+      {
+        "by": "ruudxazz",
+        "text": "we still dont have enough legal cases because I guess many victim companies who that would normally sue are scared to do that because courts might rule that it is not allowed to copyright LLM generated code hence all LLM generated code is public domain. Also they might rule that coding bots generating code could create copyright infringement due to the fact how they were trained; but thats very hard to proof based on code lines. I guess they still might fear the cases. But we will get them"
+      }
+    ]
+  },
+  {
+    "id": 50957839,
+    "title": "Immich v4.0",
+    "score": 100,
+    "descendants": 28,
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "comments": [
+      {
+        "by": "jnmandal",
+        "text": "I have been planning to switch over to this from Google Photos. It seems like a really solid project"
+      },
+      {
+        "by": "serf",
+        "text": "I liked immich until the dev response of \"encryption is infeasible and out of scope\" [0], and I moved to Ente -- still all local, and a bit more rough that Immich, but I wanted some level of encryption without forcing it myself in all sorts of feature-breaking ways. [0]: https://github.com/immich-app/immich/issues/450 [1]: https://ente.com/"
+      },
+      {
+        "by": "_ette",
+        "text": "FUTO is a great initiative and I hope they continue to put out great alternatives to closed source software. I've been using the FUTO keyboard daily almost since it originally launched and only recently started using Immich too which I've had zero problems with."
+      },
+      {
+        "by": "utf_8x",
+        "text": "Does the iOS client finally use the system cert store so I can use my internal CA or are they still claiming that would be insecure?"
+      },
+      {
+        "by": "kooi",
+        "text": "Also immich user with local host. It's great. Currently we have all family devices on a tailscale network. That works most of the time, but sometimes Tailscale loses connection and must be manually reconnected. I'm considering doing self-host on the cloud. Maybe there are more options for backup purposes. That's a slight blocker for the wife-adopto-meter. Anyone have other strategies?"
+      },
+      {
+        "by": "conqrr",
+        "text": "Love Immich and fully moved away from Google photos long back. The team is very responsive. I'm an early paranoid user so I take backups of everything myself and did need to use one for Immich. Shameless plug: I've been writing a project for backing up Immich and other self hosted projects with less friction wrapping restic. Goal is to backup/restore for most selfhost apps and most backends (s3, webDav, sftp etc) seamlessly. Hopefully you find it useful too: https://github.com/BackMyStack/backmystack"
+      },
+      {
+        "by": "statenjason",
+        "text": "Immich is fantastic for a mixed iOS/Android household. I debated between Immich and Ente. Picked Immich ultimately because it _doesn’t_ do its own encryption. Visible on disk means that if my installation goes belly-up, I still have access to my photos. Gives some confidence when making this upgrade."
+      },
+      {
+        "by": "k_bx",
+        "text": "Can it now use S3-compatible storage instead of local FS?"
+      },
+      {
+        "by": "sedatk",
+        "text": "Immich is great (I'm paid supporter), but I'm disappointed that this release still doesn't have \"merge all duplicates\" for large libraries. It basically needs you to approve/reject 10k+ duplicates you have in your library. (The existing \"Merge all\" feature hits request size limit) The PR seems to have been orphaned too https://github.com/immich-app/immich/pull/29732"
+      },
+      {
+        "by": "bramhaag",
+        "text": "> In short, FUTO offered to: [...] * Keep Immich’s development direction with no paywalled features https://github.com/immich-app/immich/discussions/9206 2.5y later we are getting the first paywalled feature in Immich, \"FUTO Backups\". So far FUTO had seemingly been good for Immich, though their stance on FOSS has always been concerning. I hope this isn't how the enshittification of Immich starts."
+      },
+      {
+        "by": "Gigachad",
+        "text": "I’m pleasantly surprised that passkeys have been added. It seemed like this has been a hard no from previous discussions."
+      }
+    ]
+  },
+  {
+    "id": 50956647,
+    "title": "Bongo Cat",
+    "score": 91,
+    "descendants": 7,
+    "url": "https://bongo.cat/",
+    "comments": [
+      {
+        "by": "bjackman",
+        "text": "Yes"
+      },
+      {
+        "by": "Gualdrapo",
+        "text": "I wish the meow had more notes"
+      },
+      {
+        "by": "joshmarinacci",
+        "text": "Thank you for making this"
+      },
+      {
+        "by": "Magi604",
+        "text": "This is like primordial internet wackiness. Well done!"
+      },
+      {
+        "by": "ricky_risky",
+        "text": "This makes my day! bravo!"
+      }
+    ]
+  },
+  {
+    "id": 50942995,
+    "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+    "score": 82,
+    "descendants": 14,
+    "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+    "comments": [
+      {
+        "by": "adrian_b",
+        "text": "The book from which this excerpt is taken, seems very interesting, but presumably because it is intended for non-specialists, the author simplifies the presentation, by not making distinctions between facts that are pretty much certain to have happened in a certain way and facts that are hypotheses that have several alternatives and it is not certain yet which of those are true. For example, in TFA it is said \"Cyanobacteria did not evolve the genes for photosynthesis de novo, they acquired them by horizontal gene transfer.\" This might be true, but it might also be false. We know that there is a group of bacteria closely related to Cyanobacteria, the so-called Melainabacteria, which are not phototrophic. There are 2 possible explanations for this fact. 1: the common ancestor of Cyanobacteria and Melainabacteria was not phototrophic and Cyanobacteria acquired the phototrophy genes from another group of bacteria. 2: the common ancestor of Cyanobacteria and Melainabacteria was phototrophic and Melainabacteria lost the phototrophy genes, because they lived in environments without light, underground or in the guts of animals. The author seems to believe that the first hypothesis is more likely, but the second is a far more simple explanation. The second is also supported by the fact that some bacteria that are related to both Cyanobacteria and Melainabacteria are phototrophic (but much simpler than Cyanobacteria). The distribution of phototrophy in various groups of Bacteria is very complex and it requires multiple kinds of explanations. There are a few cases when it is quite certain that a lateral transfer of the phototrophy genes has occurred, and a few other cases when it is clear that phototrophy was lost. For the case of Cyanobacteria, it is not yet clear which of the 2 "
+      },
+      {
+        "by": "splittingTimes",
+        "text": "If interested in this topic, The Emerald Planet is also a great read. https://www.goodreads.com/book/show/1044031.The_Emerald_Plan..."
+      },
+      {
+        "by": "nephihaha",
+        "text": "\"We have a beautifully preserved snapshot of life on land 407 million years ago captured in a rock called the Rhynie Chert, named after the tiny Scottish village of Rhynie, not far from the city of Aberdeen, where the rock formation was found.\" Rhynie is forty miles or so away from Aberdeen as the crow flies. I know that isn't a long distance by certain country's standards, but it used to take at least an hour by car, and can get very isolated in winter thanks to snowdrifts etc. It's in the west of traditional Aberdeenshire (I think) not the City of Aberdeen."
+      },
+      {
+        "by": "chasil",
+        "text": "Kurgesagt had two recent videos on the extreme biology of trees. https://m.youtube.com/watch?v=ZSch_NgZpQs https://m.youtube.com/watch?v=pHJIhxZEoxg Edit: Chloroplasts are but one type of plastid. Chromoplasts are perhaps the second most well-known. Perhaps they are all separate symbiotic unions. https://en.wikipedia.org/wiki/Plastid Simple bacteria (prokaryotes) can exchange DNA through plasmids, where photosynthetic genes might have been introduced. https://en.wikipedia.org/wiki/Plasmid"
+      },
+      {
+        "by": "pfdietz",
+        "text": "One thing to realize is that \"tree\" is not a clade. \"Trees\" are estimated to have convergently evolved at least 100 times over geologic history."
+      },
+      {
+        "by": "ChrisMarshallNY",
+        "text": "This was a great read, but blessed feces, the site uses a 1.1MB hero image. I sent the URL to my wife, using Apple Mail, which usually loads a hero image, and it asked me what size the image should be. This is the first time I’ve ever encountered that. Must not be so good for their server bandwidth."
+      },
+      {
+        "by": "jellymyjelly",
+        "text": "Neat essay. Holds up almost to the end. But trips on causation/correlation in the last paragraphs. “…what changed to trigger the evolution of leaves 40 million years later? The answer is that the concentration of atmospheric COA fell, probably because it was being sequestered by plants. The fall in COA reduced greenhouse warming and cooled the climate. As these environmental changes progressed, the size of leaves found among fossil plants increased.” An alternate explanation has it the other way around: the adaptation of leafy trees tapped into vast stores of atmospheric carbon and cooled the environment. The truth is we don’t really know the order. Fun read. Thanks!"
+      },
+      {
+        "by": "adzm",
+        "text": "I wonder what a world of Prototaxites would really be like. The artist interpretations always look so neat."
+      },
+      {
+        "by": "enoch_hou",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 50951473,
+    "title": "Using Apple's foundation models in Wolfram Language sessions",
+    "score": 82,
+    "descendants": 23,
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "comments": [
+      {
+        "by": "russet_gizmo",
+        "text": "Distilled model approach is elegant, but in my experience, I can’t separate the “facts” from the “reasoning” capabilities of a model. I use a tiny local model to tag raw shoots before I keyword them (2000 shots a night). It works well. But if I have it evaluate which of two lens profiles removed more vignetting it always picks the one which I wrote about last in the query. Seems like the reasoning is baked into the facts the model was trained on and not separable. Anyway, the once-a-year model is a real deal breaker in my workflow."
+      },
+      {
+        "by": "choxi",
+        "text": "I started an app studio on the thesis that on-device AI will soon be as good as frontier AI, but I have to admit that the foundation model is not that good right now. I think it's mostly because the model has to run on an iPhone instead of having a larger model for macOS. If I were Apple, I would try to extract the language and reasoning skills out of a larger model and not waste any parameters having it memorize facts. There is so much waste having one uni-model that knows everything from how to write JavaScript to the McDonalds menu in Istanbul. These are all things that can be looked up using conventional programming. I think if you could remove all of those unneeded weights, you could surely fit a model as \"smart\" as Opus but on a MacBook and eventually with some other advances on an iPhone as well."
+      },
+      {
+        "by": "whythismatters",
+        "text": "From what I experienced (on M1) these models aren't there yet. Summaries are rather generic and superficial, not always on point, sometimes in all caps, in short borderline useless. I also ran into a leaky chat template case (I assume) where the model's reply featured a trailing sentence badmouthing my project written in Swift. It finished with a snake emoji (i.e. hinting at Python)."
+      },
+      {
+        "by": "spike021",
+        "text": "I tried using the Foundation model with the Locally app a few times recently and it's really simple compared to frontier models IME."
+      },
+      {
+        "by": "jwr",
+        "text": "As a side note, while I am currently a Wolfram customer and I've been using Mathematica on and off over the last 30 years, it is becoming less and less useful and the pricing (even hobby pricing) will need to be revisited. If somebody uses Mathematica like me, mostly for exploration, teaching, and data visualization, then most of these things can be done by LLMs better and faster without involving Mathematica at all. It used to be that various visualizations in Mathematica were useful, but these days an LLM can code something in JavaScript, which will be better and easier to modify."
+      },
+      {
+        "by": "LoganDark",
+        "text": "I once hooked up Pi to Apple's foundation model and used it for coding! It doesn't have a very good context length (32768 on PCC, and I believe 4096 locally), and Apple shortly thereafter added some sort of attestation so you can't run fm serve from anything other than specifically Terminal.app. But it was funny."
+      },
+      {
+        "by": "Brajeshwar",
+        "text": "I really want this to work decently enough but in my very limited testing for personal use, I’m not ready to start using it (Apple Foundation Model). I was trying to use the Pimalaya suit to read my emails, calendar, parse them with Apple FM and make some sort of a Morning Brief. The idea is not to tie to a specific provider and hance no Anthropic/OpenAI. I’m yet to have dedicated local LLM either. For me, it's not yet good for anything that needs the whole document in view. I retried today after the macOS 27.3 upgrade but still not there yet. I believe this can be used for tiny, short, and quick task. I haven’t tried Private Cloud Compute."
+      },
+      {
+        "by": "w10-1",
+        "text": "In the reverse direction, Mathematica desktop now (in 15) also serves MCP, so your AI client can delegate to your local mathematica. https://www.wolfram.com/ai/mcp/local/"
+      },
+      {
+        "by": "sorokod",
+        "text": "Can be used from command line too via Apfel. https://github.com/Arthur-Ficial/apfel"
+      },
+      {
+        "by": "stuntscript1",
+        "text": "[dead]"
+      },
+      {
+        "by": "TouchGrass",
+        "text": "[dead]"
+      },
+      {
+        "by": "sudo_navendu",
+        "text": "[dead]"
+      },
+      {
+        "by": "yourscemal",
+        "text": "[dead]"
+      },
+      {
+        "by": "entropyc",
+        "text": "[dead]"
+      }
+    ]
+  }
+]
