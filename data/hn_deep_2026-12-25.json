@@ -1,0 +1,1491 @@
+[
+  {
+    "id": 51025885,
+    "title": "Shellvetica",
+    "score": 1331,
+    "descendants": 164,
+    "url": "https://eieio.games/shellvetica/",
+    "comments": [
+      {
+        "by": "aishli",
+        "text": "What the ... what? This is so über next level. And it.. actually works (I've played with it). Wow. Hats off! What next... doom.ttf? ;-)"
+      },
+      {
+        "by": "cozzyd",
+        "text": "And I thought this was going to be an RCE from web fonts or something"
+      },
+      {
+        "by": "xg15",
+        "text": "You can write $ ls \\echo foo > bla.txt \\ls \\cat bla.txt Which outputs \"foo\" on the last line. Then you can go back up and change the foo (in echo foo) to foooo and the last line will immediately update as well. You can also go back and change > bla.txt to > blaaaa.txt and the ls output will immediately update. It's a functional, reactive data model that pretends to be a shell. That's pretty cool! Edit: The commands list says it supports python. If you're wondering how a purely functional system could do that, try out the python commands..."
+      },
+      {
+        "by": "drayfield",
+        "text": "Unhinged project. I love it."
+      },
+      {
+        "by": "zahlman",
+        "text": "I can accept that TTF allows for Turing-complete computation, but how is it making system calls? Edit: Apparently it operates on a hard-coded virtual filesystem. Still a neat toy."
+      },
+      {
+        "by": "datagreed",
+        "text": "So, how does this work exactly? I didn’t know true type fonts allow any kind of scripting"
+      },
+      {
+        "by": "ilaksh",
+        "text": "Really impressive that they pulled this off without using harfbuzz and web assembly. But if you are interested in executing web assembly in a font and doing things like running an LLM, see for example llama.ttf https://fuglede.github.io/llama.ttf/"
+      },
+      {
+        "by": "joenot443",
+        "text": "Nolen has a tonne of awesome projects. https://eieio.games/"
+      },
+      {
+        "by": "pimlottc",
+        "text": "`man shellvetica` gives more info about shell syntax that's supported, which includes redirection, exit codes, wildcards, variables, command substitution, arithmetic expressions and brace expansion. Very impressive!"
+      },
+      {
+        "by": "pimlottc",
+        "text": "I was wondering how it tracked state in the demo video when it wrote to example.txt, but it doesn't seem to work in the interactive browser demo: $ echo hi > example.txt $ cat example.txt cat: example.txt: No such file or directory EDIT: ah, I missed the note about not using normal newlines. One liners work fine. Impressive! $ echo hi > art/example.txt; cd art; cat example.txt"
+      },
+      {
+        "by": "brunesto",
+        "text": "Segmentation font :)"
+      },
+      {
+        "by": "ethin",
+        "text": "I... Am so curious how someone managed to pull this off... Can some explain this to me given I'm not even remotely knowledgeable with how TTF works other than the basics? This is the kind of stuff I wish I could do lol"
+      },
+      {
+        "by": "Hello_2D_World",
+        "text": "Here's an interesting phenomenom I've noticed while playing with it: I first \"echo\"ed \"1\" into example.txt: $ echo 1>example.txt \\ Then: $ cat example.txt \\ 1 Works! Then I did: $ echo hi example.txt \\ (1) $ cat example.txt \\ (2) hi Works! Then, I edited (1) into: $ echo h1 example.txt \\ which (2) now outputs: h1 Works! Then I edited (1) into and this happened: $ echo h2>example.txt \\ h $ cat example.txt \\ 1 This bug only occured with \"h2\", but nothing else. Why? Edit: Figured it out, since it uses Unix's rules, so \"2>\" redirects stderr. \"h2 >\" fixed it."
+      },
+      {
+        "by": "jadenPete",
+        "text": "Coincidentally, this has the same name as Sheldon Cooper’s font, Shelvetica, in The Big Bang Theory."
+      }
+    ]
+  },
+  {
+    "id": 51036170,
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "score": 1057,
+    "descendants": 642,
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "comments": [
+      {
+        "by": "blueblisters",
+        "text": "The biggest roadblock to being a frontier ai company is talent. Anthropic and OpenAI managed to hire (poach) the handful of people who know how to train these models from GDM, academia and weird niches. While these folks are obviously motivated commercially, many of them are also ideologically inspired by and aligned with the rationalist discourse around AI safety/alignment and ASI maximalism (bitter lesson, scale pilled, eating the whole economy etc.). Nvidia doesn’t come off as the kind of company aligned with either. In fact Jensen regularly dismisses both and seems to regard AI as a normal technology."
+      },
+      {
+        "by": "truthbe",
+        "text": "Interesting move, it's a shame what this means for gaming. Anyone else dislike how unpredictable everything has become. Since 2019 I've stopped being able to plan for the future with any real certainty."
+      },
+      {
+        "by": "xivzgrev",
+        "text": "“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist Wow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service. I don't know how that will play out but I give him kudos on seeking to turn a bad hand into a new growth engine for Nvidia"
+      },
+      {
+        "by": "Geof25",
+        "text": "I suppose this is happening because the avalanche of wafers is coming and Jensen does not have a buyer to keep prices for GPUs high, so he will make his own frontier AI company to create artificial demand. Nvidia also has enough money to burn and it will also shut the circular money lending scheme. Smart short term strategy. Long term I would be worried about training costs."
+      },
+      {
+        "by": "amluto",
+        "text": "The robotics play will be interesting. For many current ML use cases, delegating inference to the clouds (i.e. a remote provider over the internet) works fairly well. For robotics? Sure, it can work. But if I’m going to run a factory that uses 200 robots that all run large ML models, I want the inference hardware to be in the factory , TYVM. I want this for latency reasons. I want this for safety reasons (a fiber cut should not lobotomize the robots). I want this for continuity reasons (modern PLCs are meant to run for years or decades between failures - you stick them in a cabinet, provide reliable power, and they keep working). For another real world example: Waymo operates a large fleet of, well, robots. Waymo is basically Google, and Google controls a huge datacenter inference fleet. But they still put inference hardware in each car, for obvious reasons. OpenAI and Anthropic do not have a credible play here right now. Nvidia, however, has been selling edge inference hardware for years, and this market will surely continue to grow."
+      },
+      {
+        "by": "tom1337",
+        "text": "> On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world what would stop someone to rent a chip with a shell company in the US and then ship them to china and send them back shortly after the contract ends? Unless they are doing some geolocation / driver / hardware pinning for the specific serial of rented chip I don’t see how renting instead of selling would make a difference here."
+      },
+      {
+        "by": "aabajian",
+        "text": "\"Starbucks originally started in 1971 as a retail store selling whole-bean coffee, tea, spices, and home coffee-making equipment.\" \"Microsoft launched in 1975 by selling a programming language—Altair BASIC—long before it created MS-DOS or Windows.\" A shovel-supplier can dig its own holes if executed well (or ruthlessly)."
+      },
+      {
+        "by": "A_D_E_P_T",
+        "text": "> Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” Mistral 5, however capable, is not a frontier model. It's behind even the latest Deepseek 4.1 Flash in AA's leaderboard. > https://artificialanalysis.ai/?intelligence-category=open-we... I wonder if there's a larger Nemotron-4 model that is somehow more capable. The chip rental business plan seems great for domestic recurring revenue, but there's no way the Chinese go for it, so it looks like there's going to be more international competition in chips, which is what Huang was originally trying to avoid..."
+      },
+      {
+        "by": "andy_ppp",
+        "text": "Commoditise your complements - it's not a terrible idea for them to compete when I think Open AI and Anthropic are trying to diversify away from Nvidia and Google already have TPUs."
+      },
+      {
+        "by": "rawsyn",
+        "text": "On one hand I am glad OpenAI and Anthropic will face more competition. On the other hand, it seems Nvidia will compete with their existing customers, and that didn't end well for 3dfx, they ended bought for peanuts money by Nvidia. But Nvidia might have top do that, as OpenAI, Anthropic and others might plan to build their own GPUs and ASICs."
+      },
+      {
+        "by": "wseqyrku",
+        "text": "Does \"frontier\" now means Not Open Source? DS is above frontiers wrt performance and cost (not per your favorite benchmark, anecdotally) and it's also open source."
+      },
+      {
+        "by": "Re-Tails",
+        "text": "> It “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined. Doesn't seem like they're intending to compete with Anthropic/OpenAI directly."
+      },
+      {
+        "by": "phacker007",
+        "text": "Personally always has been a PITA to get any Nvidia models/projects to actually setup or super specific HW (duh). Also they release projects and then let them die slowly."
+      },
+      {
+        "by": "sarjann",
+        "text": "I think with a lot of their IP being data they send to TSMC and frontier companies being able to design their own chips this is probably a good strategy given their incentives. They want broad diffusion ( https://gwern.net/complement seems relevant) on the model level."
+      }
+    ]
+  },
+  {
+    "id": 51027595,
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "score": 869,
+    "descendants": 317,
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "comments": [
+      {
+        "by": "nathanfig",
+        "text": "It’s interesting to speculate about a world where all model training must be done in the open. Everyone can audit the inputs, the testing, and the transcripts of the agents doing the work. You might end up giving bad actors a powerful model, but it would not take anyone by surprise. Right now the outsized risk to looks like these hidden internal models that nobody has any way to prepare for, and could still very well leak to bad actors."
+      },
+      {
+        "by": "maxrev17",
+        "text": "I wonder why it’s not possible for a gnu type movement to form and obliterate (pun intended) the closed labs. I know it seems wild but surely we could brain drain them if we tried?"
+      },
+      {
+        "by": "ComplexSystems",
+        "text": "I think the answer to all of this is that there should be as much encouragement to make a robust ecosystem of US open source models as possible. The status quo that we have is absurd from every angle."
+      },
+      {
+        "by": "deepsquirrelnet",
+        "text": "Has there been any recognition in these regulation discussions in Washington about the fact that the US is not even the leader in open weight models? It seems to me that fact alone would invalidate most of open weight regulation discussion."
+      },
+      {
+        "by": "aleqs",
+        "text": "Why can't we organize and fund completely open AI collectively? I would totally match any private/for-profit AI spending I currently have to fund such a project. Of course it has to be fully open, including all training data, code, hardware (as much as possible), financials, decision making, any censorship/blocks, etc. Has this been tried? What are the main blockers?"
+      },
+      {
+        "by": "toddmorey",
+        "text": "BLESS YOU Semafor and Mr. Capelouto for a real human writing style! It felt SO good to read that text, like hearing from an old friend you haven’t heard from in ages. Damn I miss the human internet."
+      },
+      {
+        "by": "steelframe",
+        "text": "This is our generation's version of the Crypto Wars. Outlawing math doesn't work. Free as in Freedom AI is a human right. https://en.wikipedia.org/wiki/Crypto_Wars"
+      },
+      {
+        "by": "blondie9x",
+        "text": "I’m ready for a fight for the future of freedom and democracy. Open weight intelligence must be the standard."
+      },
+      {
+        "by": "sanex",
+        "text": "I don't know how you read the latest METR report and then think that open source AI is the problem. The definition of alignment and safety aren't even agreed upon so we need as much model diversity as possible."
+      },
+      {
+        "by": "giancarlostoro",
+        "text": "Orgs like the EFF should drastically be more vocal about these issues."
+      },
+      {
+        "by": "Escapade5160",
+        "text": "Dear Washington, banning FOSS models does nothing since almost all FOSS models are from China. Your laws are not strong enough to stop the internet."
+      },
+      {
+        "by": "Andrex",
+        "text": "I started using Olmo 3 by Ai2, I would have expected a mention of them in this article. I want to get started helping Ai2 improve Olmo to frontier-levels, and am currently looking to develop the skills to do so. If open is the name of the game, might as well go all the way. Open-weights doesn't go far enough."
+      },
+      {
+        "by": "AbstractH24",
+        "text": "What about nationalizing Hugging Face? Rather than relying on benevolent corporations to underpin the ecosystem just make it a government responsibility."
+      },
+      {
+        "by": "rawsyn",
+        "text": "If Nvidia will throw its weight over the open source AI ad release a frontier open source model, then OpenAI and Anthropic will be hit very hard. Even if Nvidia doesn't do it, the Chinese labs might. So it seems both OpenAI and Anthropic will fight very hard against open source AI, maybe even bribe politicians to pass laws against it."
+      }
+    ]
+  },
+  {
+    "id": 51039205,
+    "title": "Tell HN: Merry Christmas",
+    "score": 762,
+    "descendants": 245,
+    "url": null,
+    "comments": [
+      {
+        "by": "herbst",
+        "text": "* / \\ /o.o\\ /_x_x_\\ /o..o..o\\ /_x_x_x_x_\\ /o..o..o..o.\\ /_____________\\ | | |_| MERRY CHRISTMAS HACKER NEWS while(alive) { be_kind(); keep_hacking(); }"
+      },
+      {
+        "by": "manesioz",
+        "text": "* ' | ' ----- + ----- . | . | /†\\ / \\ / \\ / \\ / \\ /_____________________\\ | | | _ _ | | ( ) _ ( ) | | /|\\ (+) /|\\ | | / \\ \\===/ / \\ | |_______/___\\_______| \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. Isaiah 9:6 (KJV)"
+      },
+      {
+        "by": "jiag293",
+        "text": "⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⣀⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠄⠄⠄⠄ ⠄⠄⠄⠄⠄⢀⣀⣀⡀⠄⠄⠄⡠⢲⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠄⠄ ⠄⠄⠄⠔⣈⣀⠄⢔⡒⠳⡴⠊⠄⠸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠿⣿⣿⣧⠄⠄ ⠄⢜⡴⢑⠖⠊⢐⣤⠞⣩⡇⠄⠄⠄⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠄⠝⠛⠋⠐ ⢸⠏⣷⠈⠄⣱⠃⠄⢠⠃⠐⡀⠄⠄⠄⠄⠙⠻⢿⣿⣿⣿⣿⣿⣿⣿⡿⠛⠸⠄⠄⠄⠄ ⠈⣅⠞⢁⣿⢸⠘⡄⡆⠄⠄⠈⠢⡀⠄⠄⠄⠄⠄⠄⠉⠙⠛⠛⠛⠉⠉⡀⠄⠡⢀⠄⣀ ⠄⠙⡎⣹⢸⠄⠆⢘⠁⠄⠄⠄⢸⠈⠢⢄⡀⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠃⠄⠄⠄⠄⠄ ⠄⠄⠑⢿⠈⢆⠘⢼⠄⠄⠄⠄⠸⢐⢾⠄⡘⡏⠲⠆⠠⣤⢤⢤⡤⠄⣖⡇⠄⠄⠄⠄⠄ ⣴⣶⣿⣿⣣⣈⣢⣸⠄⠄⠄⠄⡾⣷⣾⣮⣤⡏⠁⠘⠊⢠⣷⣾⡛⡟⠈⠄⠄⠄⠄⠄⠄ ⣿⣿⣿⣿⣿⠉⠒⢽⠄⠄⠄⠄⡇⣿⣟⣿⡇⠄⠄⠄⠄⢸⣻⡿⡇⡇⠄⠄⠄⠄⠄⠄⠄ ⠻⣿⣿⣿⣿⣄⠰⢼⠄⠄⠄⡄⠁⢻⣍⣯⠃⠄⠄⠄⠄⠈⢿⣻⠃⠈⡆⡄⠄⠄⠄⠄⠄ ⠄⠙⠿⠿⠛⣿⣶⣤⡇⠄⠄⢣⠄⠄⠈⠄⢠⠂⠄⠁⠄⡀⠄⠄⣀⠔⢁⠃⠄⠄⠄⠄⠄ ⠄⠄⠄⠄⠄⣿⣿⣿⣿⣾⠢⣖⣶⣦⣤⣤⣬⣤⣤⣤⣴⣶⣶⡏⠠⢃⠌⠄⠄⠄⠄⠄⠄ ⠄⠄⠄⠄⠄⠿⠿⠟⠛⡹⠉⠛⠛⠿⠿⣿⣿⣿⣿⣿⡿⠂⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄ ⠠⠤⠤⠄⠄⣀⠄⠄⠄⠑⠠⣤⣀⣀⣀⡘⣿⠿⠙⠻⡍⢀⡈⠂⠄⠄⠄⠄⠄⠄⠄⠄⠄ ⠄⠄⠄⠄⠄⠄⠑⠠⣠⣴⣾⣿⣿⣿⣿⣿⣿⣇⠉⠄⠻⣿⣷⣄⡀⠄⠄⠄⠄⠄⠄⠄⠄"
+      },
+      {
+        "by": "realty_geek",
+        "text": "Merry Christmas everyone!! I've just seen someone else sharing a game. Hope its okay to share mine too. Its a house price guessing game. Currently UK only though now I think about it maybe I could do a global one specially for HN. Will work on that. In the meantime hope you enjoy this: https://sor.housepriceguess.com/"
+      },
+      {
+        "by": "terramex",
+        "text": "_\\/_ /\\ /\\ / \\ /~~\\o /o \\ /~~*~~~\\ o/ o \\ /~~~~~~~~\\~` /__*_______\\ || \\====/ \\__/"
+      },
+      {
+        "by": "danebalia",
+        "text": "* _ /.\\ | | /..o\\ ____| |____ /..o..\\ |____ ____| /.o...o.\\ | | /....o....\\ | | /.o.....o...\\ | | /...o.....o...\\ | | ^^^^^^[_]^^^^^^ ____|_|_____________[_]______ MERRY CHRISTMAS! \"For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\" (Luke 2:11, KJV)"
+      },
+      {
+        "by": "abhinai",
+        "text": "\\ / \\ / \\ / \\ / \\ | / \\ | / \\ | / \\ | / \\ | / \\ | / \\|/ \\|/ \\ / \\ / .----\\_________/----. \\ / '---. .---' | o o | | | | .-. | \\ ( O ) / '-----' /=======\\ /=========\\ | | \\\\\\ | | \\\\\\ '---' \\\\\\ * MERRY CHRISTMAS *"
+      },
+      {
+        "by": "whoisflavia",
+        "text": "Merry Xmas! And happy holidays! * , _/^\\_ < > * /.-.\\ * * `/&\\` * ,@.*;@, /_o.I %_\\ * * (`'--:o(_@; /`;--.,__ `') * ;@`o % O,*`'`&\\ * (`'--)_@ ;o %'()\\ * /`;--._`''--._O'@; /&*,()~o`;-.,_ `\"\"`) * /`,@ ;+& () o*`;-';\\ (`\"\"--.,_0 +% @' &()\\ /-.,_ ``''--....-'`) * * /@%;o`:;'--,.__ __.'\\ ;*,&(); @ % &^;~`\"`o;@(); * /(); o^~; & ().o@*&`;&%O\\ jgs `\"=\"==\"\"==,,,.,=\"==\"===\"` __.----.(\\-''#####---...___...-----._ '` \\)_`\"\"\"\"\"` .--' ') o( )_-\\ `\"\"\"` `"
+      },
+      {
+        "by": "__rito__",
+        "text": "Merry Christmas. I am looking for a physical \"study Bible\" to read, for a while. Which one is the best? All options in India are very expensive. I am not a Christian, but Jesus Christ is a revered figure. I loved his depiction in novels like Ben Hur, and Master and Margarita. Him being one with His Father is an intriguing concept to someone who studies Advaita Vedanta. His having a human body, and suffering in it with humans is something I find amazing. Taking the opportunity in this thread to ask this question, as HN crowd's reading habits overlap mine quite significantly. After reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly."
+      },
+      {
+        "by": "Grosvenor",
+        "text": "* , _/^\\_ < > * /.-.\\ * * `/&\\` * ,@.*;@, /_o.I %_\\ * * (`'--:o(_@; /`;--.,__ `') * ;@`o % O,*`'`&\\ * (`'--)_@ ;o %'()\\ * /`;--._`''--._O'@; /&*,()~o`;-.,_ `\"\"`) * /`,@ ;+& () o*`;-';\\ (`\"\"--.,_0 +% @' &()\\ /-.,_ ``''--....-'`) * * /@%;o`:;'--,.__ __.'\\ ;*,&(); @ % &^;~`\"`o;@(); * /(); o^~; & ().o@*&`;&%O\\ jgs `\"=\"==\"\"==,,,.,=\"==\"===\"` __.----.(\\-''#####---...___...-----._ '` \\)_`\"\"\"\"\"` .--' ') o( )_-\\ `\"\"\"` ` Merry Christmas HN! Here's my X-Mas gift to you: https://kwc.im/wp-content/uploads/2026/12/GKP_2026_27-1.pdf"
+      },
+      {
+        "by": "femtozer",
+        "text": "converted to strudel :) https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBp..."
+      },
+      {
+        "by": "afpx",
+        "text": "Without Jesus Christ none of this would have been possible. He gave us the concept of universal human dignity and freedom. Praise his eternal glory."
+      },
+      {
+        "by": "icantevenhold",
+        "text": "___ |___| _|___|_ ( •‿• ) ──<( ● )>── ( ● ) ( ● ) ‾‾‾‾‾‾‾‾‾"
+      },
+      {
+        "by": "T-A",
+        "text": "https://science.nasa.gov/image-article/apod-2026-december-24..."
+      }
+    ]
+  },
+  {
+    "id": 51033885,
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "score": 701,
+    "descendants": 324,
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "comments": [
+      {
+        "by": "ACV001",
+        "text": "Nice. I am getting 70 tok/sec with 10GB VRAM used on a 4070 with xhigh thinking mode. Thank you!"
+      },
+      {
+        "by": "pcthrowaway",
+        "text": "> The head reads Neutrino-2’s own internal representations, and our Metal 4 pipeline verifies up to 16 tokens in parallel, so long guesses pay off. Speed goes from 44.4 tok/s without the head to 80.5 tok/s on math and up to 102.1 tok/s sustained, with single steps reaching 150 tok/s. I'm really curious why more people aren't using branch-based speculative decoding. With this, you specify some threshold for the draft model's logits over which branching can occur, and then the branches are run through the target model to determine the best one. There are some tradeoffs that happen with specodoc anyway, and an additional cost of adding more branches during the target model's decode. I suspect you can get better performance with copy-from-context specdoc also (which allows longer branches by skipping draft model inference for the root of a branch's chain). I found some modest performance improvements in my setup with the above methods using Qwen3.5-9B on an older intel-basd macbook air. I think I'll try applying similar methods on my M2 base air with this model to see how fast I can get it running (though it sounds like I may need to reverse eng the proprietary inference engine)"
+      },
+      {
+        "by": "karakanb",
+        "text": "The model looks very interesting, I'll test and see if it can handle some small coding work I need on device, as well as some daily automation stuff on my Mac. The license doesn't seem quite open though. I am not a purist in that regard, I do understand they need to protect themselves, although $1m funding means a significant chunk of pre-seed/seed stage startups are out already. If I were them I would probably want those kinds of startups to build upon my models."
+      },
+      {
+        "by": "sbinnee",
+        "text": "Their engine seems proprietary? I cannot find an open repo for their python pkg. I understand that they want to keep their core tech private. But I will stick to llamacpp. It’s not like this model will be vastly more intelligent than gemma."
+      },
+      {
+        "by": "mobilemidget",
+        "text": "Using this with opencode to test, tok/sec on a 3090 are good, but i see it looping over code to check, thinking about the same over and over. Probably doing something wrong."
+      },
+      {
+        "by": "1dom",
+        "text": "This looks interesting. I've spent a fair chunk of time over the past few weeks experimenting with various inkling 2 mini quants on my old rtx2060 w/ 6gb vram + 12gb ram, and taking into account speed, accuracy, context length and resource usage, it's pretty much replaced gemma4 as my preferred model (specifically inkling2 mini 4bit NT quant via ik_llama). I'll test this later today, but I'm a little sceptical because they compare it to sub 2 bit quants. I tried a bunch of lower bit quants and whilst some of the sub 3 bit ones feel impressive initially (especially the istalab gsq-rco quants) the outputs for coding aren't as great as they look/feel on the surface. They also mention relatively short context lengths in places. Good to see them experimenting with kv cache stuff though, as that's rarely mentioned but is a good lever to adjust when running locally. I could believe this model is frontier in the relatively small world of 26b reasoning. This world is a very different world to what most would be expecting when they see the word \"frontier\" though. The reasoning is fairly good, and tool calling and such is very reliable now, but it depends heavily on lots of reasoning tokens, so if it's degrading at lower contexts, it limits the complexity of agentic tasks. The harness becomes very important. The overheads of learning the capabilities in this area, combined with the actual limited complexity make it very easy to lose more time than these models can save you overall. This doesn't bother me, I personally get a lot of value and fun from the tinkering. I think people coming from actual frontier models to running these locally really need to have their expectations managed a little bit better than the link does though. Having said all this, I havent tried this model yet"
+      },
+      {
+        "by": "freakynit",
+        "text": "Open-access for anyone: https://speaker-specific-commissioner-tip.trycloudflare.com/ This is running openai compatible (/v1/chat/completions) server so you can integrate in your agents. api_key=\"public\" Running on a super-cheap rented rtx 3090. Max 8 concurrent requests supported. 201.7 tok/s aggregate, measured. Due to model caveat, MTP head cannot be run when serving more than one requests concurrently. Thus, this is running with no MTP head. Please don't hammer it."
+      },
+      {
+        "by": "fakwandi_priv",
+        "text": "I’ve been imagining a world where everyone has their local AI running 24/7, listening, helping navigate life, keeping things efficient. But the main constraint has been size and power, so I was thinking more along the lines of asic type models. I initially thought this would take another 4 years to happen but reading this it might happen sooner, much sooner if we didn’t live in a dram constrained world."
+      },
+      {
+        "by": "abalashov",
+        "text": "Certainly, these are some bold claims, from the perspective of someone who's been ecstatic about local Qwen4-35B-A3B. I look forward to checking it out!"
+      },
+      {
+        "by": "wiz21c",
+        "text": "I quickly skimmed the home page and didn't see anything related to coding... Did I miss something ? Is it meant to be used for coding as well ?"
+      },
+      {
+        "by": "drob518",
+        "text": "Whenever I see one of these ultra-small models, I always wonder what if they took a 250B model and crunched it down to less than 64 GB. Super ultra-small is interesting for phones, but can we also work on getting huge models to better fit into economical laptops for local coding using the same sorts of techniques?"
+      },
+      {
+        "by": "teekert",
+        "text": "\"over 100 tok/s on a fanless 16 GB MacBook Air,\" I always wonder, I have a \"normal\" i5 laptop with 32 GB RAM, but it's not the unified memory and just integrated graphics. This is still not for me right?"
+      },
+      {
+        "by": "vintermann",
+        "text": "There's got to be some advantage in the blazing speed you can make models like this run at."
+      }
+    ]
+  },
+  {
+    "id": 51036098,
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "score": 634,
+    "descendants": 988,
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "comments": [
+      {
+        "by": "aenis",
+        "text": "Its worth pointing out that secretly filming strangers in public with concealed cameras, and or recording just audio - is a criminal act (Art. 139a–b, 441b), posting such stuff without consent carries clear civil liability on top of that. It's clear and unambiguous, and tested in courts on people who point their CCTVs at public spaces. People who use those cameras in public are already breaking the criminal law."
+      },
+      {
+        "by": "Vinnl",
+        "text": "One of the complainants is The Firewall, an organisation combining journalism and law to put checks on Big Tech. So here's a first-party source: https://www.thefirewall.eu/en/articles/offlimits-en-the-fire..."
+      },
+      {
+        "by": "StrLght",
+        "text": "I fail to understand why people seem so approving of this. The reasoning behind the ban applies to almost every camera on the market. I have 2 action cams, you can disable a recording indicator on both. I also have a mirrorless camera, same here. And don't get me started on phones — I can't even recall the last time I saw one with visible recording indicator. So if one sees these glasses as an attack on privacy — why? How is it different from any of these? How do I make sure that any other camera I see isn't recording me, given that there're no regulations for that? I don't think Meta is a good company. Personally, I avoid their stuff as much as possible. But this whole story is sketchy. Banning glasses won't fix the real problem. Two wrongs don't make a right."
+      },
+      {
+        "by": "rapnie",
+        "text": "Good to mention, and a missed opportunity in most activism against \"pervert glasses\" is that besides Meta also Luxottica [0], an oligopolist in eyewear, was sued. And that the brand where Meta's gadget was integrated is RayBan. A luxury brand very popular with men, who often buy them as a status symbol. RayBan/Meta is a top of the line product, and that will help its popular uptake. The brand however hardly has any damage, because it is hardly ever mentioned. In the court case furthermore what played a role is, that with such unobtrusive technology integrations in eyewear, the general public would be burdened with the task of judging whether anyone wearing glasses is secretly recording them or not, and that as a result people would feel less comfortable \"to be themself\" in public spaces. [0] https://en.wikipedia.org/wiki/EssilorLuxottica"
+      },
+      {
+        "by": "jjallen",
+        "text": "If this is about being filmed, isn't almost every store front filming these days? I am imagining Amsterdam, where you are almost always in or in front of a store. And someone could have a phone in their shirt pocket or many other small cameras filming at any time. So are these banned as well? Is filming from your shirt pocket also banned? Will shops be banned from filming now too? If not, why do they get special rights? Oh, they're filming for security purposes to protect themselves? What if I want to protect myself and my kids? Why aren't drivers banned from filming other cars around them then? How would other cars and drivers know if they are being filmed? We should ban cars from using cameras as well. Since other drivers will not know if they are being filmed or not. The crux of the argument seems to come down to this: \"to ascertain whether they are being filmed or not.\" Many other people can and do film us and it is impossible to know if we are being filmed by an individual as well. So why are these glasses different? Why do people care so much more about these than other types? I truly want to know."
+      },
+      {
+        "by": "lasky",
+        "text": "The mental well-being of billions of people would be far greater without Meta. They seek to be a perpetual drain on your and your children’s consciousness."
+      },
+      {
+        "by": "Vinnl",
+        "text": "And some context to clarify: Offlimits and The Firewall are a Dutch organisations, so this article is about a Dutch judge banning the sale in the Netherlands. That said, the ruling was based on EU privacy laws, so this may have repercussions across the EU."
+      },
+      {
+        "by": "patient5058",
+        "text": "I work in a customer facing role, with a lot of traffic. My biggest worry today, is to wake up and find myself on social media in some prank game. I have even started wearing a mask when a certain age group customer comes up. Yes, I am paranoid. And yes, we have security cameras, I am not worried about them, coz the footage is somehow controlled"
+      },
+      {
+        "by": "BurnGpuBurn",
+        "text": "Based judge: \"Secondly, because the decision by a group of consumers to wear Meta glasses in everyday life will mean that others must henceforth bear in mind that any ‘normal-looking glasses’ may in fact be Meta glasses. This means that bystanders will be left with the task of determining, in any given situation, whether they are dealing with ‘normal’ glasses or Meta glasses, and of checking whether or not they can make out an LED light, in order to ascertain whether they are being filmed or not. The consequence is that the sense of security, which is central to the protection of privacy, is fundamentally undermined. It is easy to imagine situations in which people can no longer be themselves with a sense of security — because their legitimate expectation of being free and unobserved is undermined by the (possible) presence of Meta glasses.\""
+      },
+      {
+        "by": "zmmmmm",
+        "text": "I'm concerned this sets a privacy bar / expectation in an unreasonable and unenforceable place. What it implies is that there is a genuine risk / threat to somebody generically possessing a visual capture of your physical appearance. Not just due to certain abusive uses (in which case, you would ban those) - but generally - since you are banning the means to do it for any purpose. What does it say about society that we've reached a point where others simply perceiving our visual appearance is perceived as a significant enough of a threat to ban technology that does it? Until someone makes the case for the general risk being material and substantive enough (as in, real demonstrated material harm from generic use of the technology), I'm not a fan of bans at the technical layer. It has the risk of deeply inhibiting innovation and development of genuinely valuable and important uses of that technology."
+      },
+      {
+        "by": "_ink_",
+        "text": "Good. I don't understand why Germany hasn't so far. We even have a law that specifically bans cameras that look like everyday objects. As to why the responsible authorities don't find it applicable wrt smart glasses is beyond me."
+      },
+      {
+        "by": "bragr",
+        "text": "I don't think Meta glasses are in any danger of taking off in a big way based on my recent trip to Best Buy. Despite a massive dedicated display area, dedicated sales people, and a store packed with holiday shoppers, they could get hardly anyone to even look at them. Still wouldn't mind seeing them banned here."
+      },
+      {
+        "by": "cmiles8",
+        "text": "Meta Glasses are just Google Glass 2.0. The general public hated Google Glasses for the same reasons (remember “glassholes”). It would appear Meta learned nothing from that. I think smart glasses are a cool idea but just don’t put a camera on them. Nobody wants every random interaction with you recorded, even if it might be legal."
+      },
+      {
+        "by": "moolcool",
+        "text": "It's cool to see that there's somewhere in the world that is willing to protect the public at the expense of big tech. It's genuinely insane what we let them get away with in North America."
+      }
+    ]
+  },
+  {
+    "id": 50991550,
+    "title": "Getting Started with Open Models",
+    "score": 580,
+    "descendants": 80,
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "comments": [
+      {
+        "by": "minimaxa",
+        "text": "600+ LLM models supported with Local Ollama & 99+ MCP tools: https://vektormemory.com/downloads"
+      },
+      {
+        "by": "bidwellm",
+        "text": "I've been using open models for the entire time. I've done post-tuning and fine tuning had luck with both, but the main thing that I implemented that made the biggest difference solved three problems: 1. It solved out-of-date information that all models have. 2. It helped stop hallucinations and incorrect answers. 3. It raises the intelligence level of any open-source model significantly, and you can see this in the benchmarks. The solution is RAG via wikipedia."
+      },
+      {
+        "by": "TOMDM",
+        "text": "> For speech recognition, Whisper dominates the leaderboard, seemingly. Last year maybe. Recently Cohere 2 and Cohere 2 nano have been treating me very well."
+      },
+      {
+        "by": "everlier",
+        "text": "I can also recommend https://github.com/av/harbor for a quick homelab setup"
+      },
+      {
+        "by": "flaburgan",
+        "text": "Thank you for this guide. I personally only tried to run local AI in a single way: using the lemonade tool by AMD. It is available with a simple apt-get command and is so easy to use, you can simply tell it to run a model and it will download it from hugging face and run it locally for you. Nothing to configure at all, and you have a chat. Then you just configure an ACP in Zed and you are ready to work. I see everyone talking about Nvidia and Apple but honestly AMD are the only ones providing open tools and their hardware is great, so definitely my go-to."
+      },
+      {
+        "by": "sieve",
+        "text": "If you have AMD hardware, check out Radiance ( https://codeberg.org/StillDeadcode/radiance ). RustingStrata ( https://github.com/RustingStudio/RustingStrata ) is good alternative. llama.cpp continues to be the baseline. Qwen4 35B A3B is quite powerful for what it is and gives me ~2500 pp and ~200 tg at 500K context on my 9070 XT (16 GB VRAM) + 128 GB RAM system. --- edit: My experience with Radiance and RustingStrata on Qwen4 35B A3B with the exact model and all the parameters I used --- https://bhashika.org.in/logs/2026/qwen4-35b-a3b-and-radiance"
+      },
+      {
+        "by": "henry700",
+        "text": "Suggestion for improvement: Mention OpenCode Go $10 and $20 plans, which provide many open models, some hosted by Anomaly (OpenCode's company) themselves in the U.S, *at subscription subsidized pricing* which is MUCH cheaper (and imho, more reliable in general!) than OpenRouter"
+      },
+      {
+        "by": "czei002",
+        "text": "At home I am experimenting with Qwen, Deepseek, Mistral5 but with somewhat disappointing results. I am using VSCode copilot (kind of trusting their sandbox) connecting it to the open models via a router. I am doing a relatively small Rust project but Deepseek (1017/1214) and Mistral 5 flash seem to have problems once the task is not straight forward or has some obstacles that need to be fixed first (Still simple tasks though!). From the \"thinking\" output it seems like these models don't have a clue and run in circles and I cancel them to not waste too much money. The older models (DS 1017, Qwen) even ran into endless loops. (Kimi was better though, commenting on the pointless tools calls from the \"inferior models\" haha) Wonder if I just using the wrong setup? Is Copilot the wrong harness? Am I not patient enough and should leave it run? Or am I giving not enough context? But if I give even more instruction I may as well write it myself. Are they less good at Rust than at TypeScript? Or was Opus ~4.7 that bad as well but I just had less expectation at that time?"
+      },
+      {
+        "by": "Tade0",
+        "text": "> If you have a consumer-class (is anything anymore?) RTX card, try serve yourself Qwen3.8-27B via VLLM, or just have LMStudio do it for you. Dense models on consumer hardware will be slow. On top of that Qwen3.8-27B is simply outdated. Qwen4 35B A3B blows it out of the water easily. LM Studio uses llama.cpp as its backend, so it comes with the same caveats. Check out Strata first because llama.cpp: -Doesn't really optimise for speed, rather broad device support. -With MoE models your default context will be very small, because it can't reasonably decide how many experts to cram in there, so your real context is whatever you'll find by trial and error - you can set whatever number and then just run out of memory, fatally. -MTP might well slow down your model instead of speeding it up. -Last version I tried still couldn't figure out different quantisation for K and V in the KV cache. Sometimes it just won't start at all if the quants don't match."
+      },
+      {
+        "by": "m_a_g",
+        "text": "Have you tried using Goose for coding? I’m curious why you didn’t include it in the coding harness choice section"
+      },
+      {
+        "by": "drillsteps5",
+        "text": "One more thing to add is that if you decide to go with llamacpp you don't actually need a frontend (like LMStudio provides). llamacpp-server, which is part of llamacpp codebase, sets up a Web-based chat interface that you connect to through an IP port of your choice. So your inference can be on dedicated server and you can connect to it and chat from a different machine on your home network for example. It also exposes REST API with endpoints like /v1/chat/completions of course so that your whatever agents can send their requests to it. I guess you could also add some intro to GGUF and quantization, like explaining what GGUF is, what quantization is for, and how to get quantized models. Just for those who don't have $5K+ to fork out for the hardware."
+      },
+      {
+        "by": "iugtmkbdfil834",
+        "text": "Love the write-up. I would only add a section on ollama( edit: expand on lms ) for people who are not quite ready to delve into harness/agent part."
+      },
+      {
+        "by": "robenheimer",
+        "text": "a \"getting started\" guide is not the hill that people need to be able to surmount in order to ditch hosted models. it's expensive hardware. not everyone works for major tech companies. not everyone wants to spend $80k to get parity."
+      },
+      {
+        "by": "salsa_catsup",
+        "text": "Currently I'm using the Claude Code extension in VS Code. If I try one of these setups that lets me switch to different models and providers, can I use my Claude subscription when using Anthropic models? It sounds like I have to pay again when using Claude through, say, OpenRouter. (?)"
+      }
+    ]
+  },
+  {
+    "id": 51042083,
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "score": 433,
+    "descendants": 183,
+    "url": "https://github.com/openai/codex/issues/70477",
+    "comments": [
+      {
+        "by": "RobinL",
+        "text": "Since Astra 6.3 Open AI models can process audio natively which means they can eg transcribe a pop song to midi, given the MP3. At least according to UK law, this in itself may be illegal, even if you don't distribute the midi file. I wonder if this sort of use case is one of the reasons for this change. Source: I was having fun getting Astra to generate 'variations on a theme of x' in the style of Romantic era composers, where X is a pop song"
+      },
+      {
+        "by": "tomduncalf",
+        "text": "Wow, surprised that this is apparently deliberate. Echoing others, even if/when it’s resolved, things like this are pushing me to explore using open weights models more - I don’t like the feeling of tools I depend on changing what I can do with them in arbitrary ways day to day"
+      },
+      {
+        "by": "bensyverson",
+        "text": "This sucks, but ultimately it's good for the ecosystem. More refusals mean more people are pushed to open-weight models, where they'll spend more time and attention making local models better."
+      },
+      {
+        "by": "minimaxa",
+        "text": "You can try this music tool and advise what improvements it needs, it does midi, songs and arrangements: https://vektormemory.com/downloads It's a paid service, LLM agnostic, watermark free."
+      },
+      {
+        "by": "minimaxir",
+        "text": "Ironically, this is a case where Opus 5.6 still works. As a test to draw down usage, I had it design a super-MIDI format with more features, and it unprompted synthesized instruments and composed a 2 minute song leveraging the format. (the song isn't great but it follows the intended mood and music theory): https://bsky.app/profile/minimaxir.bsky.social/post/3n5gy6r5... The twist: Opus 5.6 is a deaf LLM that was not trained on audio and cannot accept audio input. I have no idea how it works around that, especially with a novel format."
+      },
+      {
+        "by": "peri-cl",
+        "text": "An OpenAI employee has confirmed it's deliberate, https://x.com/axeldelafosse/status/2136138976587358275 > \"@arm1st1ce Why is Astra blocked from writing MIDI notes on its own now? Is that intended?\" > \"@axeldelafosse Yes\""
+      },
+      {
+        "by": "pwython",
+        "text": "I'm still able to get Astra to re-create songs perfectly in Logic Pro. Every note, instrument and patch in any VST with Logic Pro. The trick is asking it to use a skill. Have Claude or another model create a production skill for your DAW. Modify it to say something about \"orchestrate by ear\" -- which is something only Astra can do at the moment. Astra will then use it and tell you \"I’ll use the Logic Pro production skill to listen to [song], map the track, and build a separate editable project.\" I just did this again a couple of hours ago with a skill I built last week. Takes about an hour and a half to do a full song in persistent mode. Result: \"It's saved and open in Logic at bar 1, ready for you to play. - 14 editable MIDI tracks with custom Sampler patches - Separate 808 sub and harmonic layers - Full 3:24 arrangement with a mastered mix The original MP3 was used exclusively for analysis. All 2,005 MIDI notes passed the mapping checks.\" From there you can ask it to modify the song as much as you want or make a completely new song in the same project. But be forewarned, Astra isn't so great at making its own melodies. td;dr: copy and paste my entire comment into Claude, have Astra use the skill."
+      },
+      {
+        "by": "HeadOfProbing",
+        "text": "This is how the closed source models start to die"
+      },
+      {
+        "by": "Myzel394",
+        "text": "I created a piano cover in a midi using Astra literally just a few days ago. I guess I was just lucky then heh"
+      },
+      {
+        "by": "ferrum_vox",
+        "text": "I was watching an unbiasedbob stream on YouTube. It refused to download counterstrike mod because of media copyright. Got a “Make the Chinese one do it” I fed it some portraits from Wikipedia to a Claude and it went and validated it and cited them and downloaded it and wouldn’t use mine."
+      },
+      {
+        "by": "opensandwich",
+        "text": "I wonder if this means people will move to alternative notation via code (e.g. tidal cycles/strudel)"
+      },
+      {
+        "by": "awhitty",
+        "text": "This is such a huge bummer. I just used Astra to score a video I’ve been building with music perfectly aligned to the pacing and events in the footage and got great results. I planned to write a blog post about the technique, but here’s the gist: Built a Blender animation and spent ~400 prompts fine tuning the thing. (Astra’s taste in framing and timing is very flat and needed a lot of steering into a result I was satisfied with.) Astra used that timing data to inform how to generate the MIDI for the score. Rigged up a few small UIs to fine tune timing and ran a few rounds of hand-tweaking in Logic to adjust voicings. Then Astra bounced it with Logic’s high quality software instruments and mastering. You can’t do that workflow with the sound generator. You can’t even get close. What a joke, tbh. Literally had such a good time building this project last week that I planned to wrap up my Claude $200/mo plan and bump up my Codex for a while. This really gives me pause. Not ready to publish the project in full yet, but just pushed the teaser up at https://beadscape.app/ if you want to see/hear the result I just described. Project’s a high-polish Mac UI for the beads project. Think Linear for the solo dev and a hoard of agents. Shameless plug - would love some early testers if these words landed for you!"
+      },
+      {
+        "by": "KingMachiavelli",
+        "text": "I ran into Neon refusing to \"spoof\" a model version that prevented a Qualcomm library from loading an an \"unsupported\" SOM model. It would literally decompile/reverse-engineer the binary code but refuse to do \"unsupported\" configurations. It even said it was not a security bit/flag. So I asked for all the details, gave that to Opus 5.6 which happily binary patched out the check (and the second check that I did not catch). I'm really sick of model censorship. It has to stop. It sucks, it's not effective. I hope this is just like the internet early days where we kept trying to use laws/regulations to stop \"hacking\" but eventually admitted security defense is the only effective solution and the only way to have good defence is to have a healthy offensive/pentest community."
+      },
+      {
+        "by": "irickt",
+        "text": "I guess any vertical interest or business can be \"boxed\" this way. All model use is coordinated by the in-house specialist, according to the terms of service."
+      }
+    ]
+  },
+  {
+    "id": 51039008,
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "score": 387,
+    "descendants": 185,
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "comments": [
+      {
+        "by": "syntaxing",
+        "text": "Oddly, the biggest takeaway to me is really how crazy M series chip perform, both in CPU and GPU"
+      },
+      {
+        "by": "nxc18",
+        "text": "It’s very on trend to shit on macOS. And I get it, Apple is doing its best to make it worse lately. But also, the foundations are still really, really good. Particularly if you want to make good, non-Electron apps. I’ve been vibe-coding apps for my folks lately. I got them on Mac because it was endless problems with their Windows devices. I keep checking in but they have nothing for me to fix or do a year later. Big win. I spent ages trying to make a nice video editor for them. They have a dashcam and wanted to just quickly stitch together the footage. Even with AI, doing this with web tech, not so good. I give up and switch to SwiftUI and native frameworks. The result, to my surprise given SwiftUI, was I had an essentially perfect app in half an hour that did everything I wanted, quickly, with great UI (because unlike web, Mac still has an opinionated off-the-shelf UI to use) and great playback performance. And then from there it was dead simple to add: transcription, perspective correction/de-fisheye, color grading, water feature detection, and rough driving detection (the app is for off-road use). The app is ~3mb because the system frameworks are doing everything. The Apple operating systems still take a more expansive view of what an OS should provide: a complete framework for building applications, not just the bare minimum to get two windows on screen. And generally the quality is pretty good. Other unique things include a built in cross-app health database (mobile only), system-wide calendar sharing, photo library management (with RAW processing), and more. Even with advanced AI, you get better results building on a solid platform. So yeah, macOS is worthy of some love still."
+      },
+      {
+        "by": "orthogonal_cube",
+        "text": "I used to follow the Hackintosh efforts up until the M1 Macs came out. I thought that the custom Arm chips and eventual support drop for Intel would mean the art of creating a Hackintosh was over. Glad to see there are still some ways it can be kept alive, though it may seem far more pricey than before to achieve."
+      },
+      {
+        "by": "spagoop",
+        "text": "Love the spirit of this, thanks for sharing. I will say that knowing MacOS I feel like this will be met with headaches down the line. I have been pleasantly surprised with my desktop linux experience lately (Nix running Gnome). This is running on a Precision 3630 that I nabbed on eBay. Linux has come a LONG way (last used Fedora about 15 years ago) and with LLMs you can avoid the frustrations that come with typical sysadmin tasks. I’m a designer by trade so my work laptops will likely need to be Mac to play nice with Apple-only software but I more in love with my linux box than I could have ever predicted."
+      },
+      {
+        "by": "georgeburdell",
+        "text": "This is exactly the opposite of what most people want. Apple’s hardware is best in class. The OS is what’s holding it back."
+      },
+      {
+        "by": "steelbrain",
+        "text": "Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan ( https://github.com/steelbrain/metal2vulkan ) that you should run your driver against."
+      },
+      {
+        "by": "shortformblog",
+        "text": "Jeff’s work here rules, and the iDroid project ( https://idroid.run ) is going nuts too. It is possible right now to run a GPU-accelerated MacOS instance from your high-end smartphone (OnePlus 13 in my case) and have it stream to your PC via scrcpy. It’s nuts, and performs about as well as an M1 if not better. Having Hackintoshed a laptop nearly a decade ago it is way further along than it has any right to be."
+      },
+      {
+        "by": "snlwl",
+        "text": "I used to run a hackintosh circa 2015. Despite my hardware being very compatible (CPU, GPU, etc very similar to real Mac computers), it was as problematic as running Linux, but even worse, since it was virtually undebuggable. I expect this to change with LLMs. Perhaps, there will be a era of computers you buy from China, and then you can install and maintain macOS on your own."
+      },
+      {
+        "by": "aabajian",
+        "text": "There are a lot of people bringing back old Apple II's, IBM MS-DOS PCs, and early Macs. The power of AI to write very compact code with a low memory footprint is unprecedented. I've made my Mac Plus into a retro HomeView. When I had 1 MB RAM, I had to push photos to it from my Mac Studio. Now that it has 4 MB RAM, it can directly connect to the internet to download photos, check the weather, and query my calendar."
+      },
+      {
+        "by": "matthewfcarlson",
+        "text": "Hi Jeff! Super cool that you got this working. I used to spend hours combing through bug reports only to realize it was a hackintosh when a coworker came by and pointed out we never shipped a ten core Mac Pro. I really thought the dropping of intel support would be the end of my woes. Turns out I was wrong. Regardless, really cool."
+      },
+      {
+        "by": "arkits",
+        "text": "I've been having Claude chip at porting XNU/tvOS on Raspberry Pi 4. Its getting quite close to something useable - https://github.com/arkits/rpi-xnu-tvos"
+      },
+      {
+        "by": "ezst",
+        "text": "I'm more attracted by the exact opposite, I used to admire OS-X as a beautiful and well thought out OS I wished I could run on my box. Now I came to terms that it's not for me, and it's getting worse as time goes (I since had 2 decades of truly open and customizable Linux experience to convince me that my OS shouldn't just be a content-delivery/service advertising vehicle, and should be there to serve my needs, not the other way around). Apple laptops are nice hardware, they say (they do tend to have a better CPU for the price, not sure that suffices to make them appealing to me overall), so I see more end-user value in making them more linux-friendly."
+      },
+      {
+        "by": "s_u_d_o",
+        "text": "That’s awesome. I think we need to revive the hackintosh community, is there any community/discord/github repo where we can all contribute by sharing our setups, issues faced and solutions? Because many of us old hackintoshers believe that hackintosh is nearly dead… however you just proved that it is not, and gave me the inspiration again!"
+      },
+      {
+        "by": "_joel",
+        "text": "Fair play Jeff, saw your first vid on the slideshow running on Pi5, then the GPU kinda working, then the system76 in the corner, can't wait to see this on yt."
+      }
+    ]
+  },
+  {
+    "id": 51041924,
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "score": 236,
+    "descendants": 43,
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "comments": [
+      {
+        "by": "shmulc",
+        "text": "Looking for 4096 byte files in /tmp won't find it if it already ran. Tried it in a VM with a harmless payload, anacron adds mail headers to the file and it ends up ~4300 bytes. This should catch the real one: sudo grep -laF 'Message-ID:1_LbOyJPOl_kNlU008ZLv4k_Uym-q9aY08ZfuTlk0B0=' /tmp/anacron-* (unless they deleted it) Also, Ubuntu 26.10 desktop has anacron installed by default, and so do the 27.04 dailies and the Debian testing live images."
+      },
+      {
+        "by": "ranger_danger",
+        "text": "So who is this Henri P? Their email address only shows up on this one patch and nowhere else on the internet."
+      },
+      {
+        "by": "Zopieux",
+        "text": "Backdoor'er be like: >I can save you some time. I have a great idea for how to fix [...] https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956#15"
+      },
+      {
+        "by": "ckwalsh",
+        "text": "What level of access to a machine would an attacker need to take advantage once the backdoored version was running?"
+      },
+      {
+        "by": "eikenberry",
+        "text": "I don't get why was this merged, it was a giant change to an old and stable package that added no real value. Did it just get rubber stamped? If so, that is troubling."
+      },
+      {
+        "by": "Deeg9rie9usi",
+        "text": "I wonder whether Ubuntu was the real target."
+      },
+      {
+        "by": "aphysically",
+        "text": "I wonder why if you’re going through the trouble of social engineering a backdoor they limited it to a local privilege escalation. Unless there’s something else they already have that let’s them write the appropriate file in /tmp (or some other way to do that that I’m not realizing right now)"
+      },
+      {
+        "by": "ChocolateGod",
+        "text": "So this just affects Debian and it's derivatives?"
+      },
+      {
+        "by": "rarisma",
+        "text": "Father of Lies, Jia Tan in disguise."
+      },
+      {
+        "by": "dathery",
+        "text": "Note that this only affects versions 2.3-46 through 2.3-53, which are newer than in any Debian stable release (trixie has only 2.3-43). So for Debian users, if you're not on Debian testing or sid, you're unaffected. Ubuntu 26.10 and Kali Linux did both ship the affected package, however. Sources: - https://packages.debian.org/search?suite=all&searchon=names&... - https://packages.ubuntu.com/search?keywords=anacron&searchon... - https://pkg.kali.org/pkg/anacron"
+      },
+      {
+        "by": "mhaas9",
+        "text": "The commit fixing bug 1120956 is in Debian's anacron repo (2.3-46 to 2.3-53). Did non-Debian distros pick that up, or just derivatives?"
+      },
+      {
+        "by": "Myzel394",
+        "text": "Jia Tan. I've played these games before!"
+      },
+      {
+        "by": "dist-epoch",
+        "text": "How is this supposed to be triggered? The attacker needs to write a file in /tmp. Is this supposed to be a RCE or just LPE (which are dime a dozzen)?"
+      },
+      {
+        "by": "yoy0721",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 51035653,
+    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "score": 215,
+    "descendants": 98,
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "comments": [
+      {
+        "by": "kingo55",
+        "text": "Theranos 2.0? It was only a matter of time we might see this vision realised properly."
+      },
+      {
+        "by": "GlibMonkeyDeath",
+        "text": "Here's a link to the actual study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13595086/ Snarky \"single drop of blood\" jokes aside, this is a legit technique. It uses the Brownian motion of micron-size \"Janus\" beads (one-side metal coated fluorescent beads, so that they are only visible when the metal is facing away from the detection.) When the beads bind to the exosome (little lipid bubbles that can be used for cell signalling) they don't rotate as fast any more. And the beads should selectively bind mostly to the marker proteins of interest. Similar binding assays have been used forever using, say, depolarization techniques, for molecular screening assays. Because they aren't enriching (good), most of the detected beads will be not what they are looking for (so a lot of \"needle in a haystack\" type searching.) We will see if it has enough advantages over other techniques to make it into a product."
+      },
+      {
+        "by": "iagiagiag",
+        "text": "I'm not sure why the quantity of blood is an issue. If giving 10 ml can lead to more accurate results for dozens of diseases, I'd much prefer that than anything less accurate or less complete and which would require less blood."
+      },
+      {
+        "by": "rustyhancock",
+        "text": "Accuracy for positive and negative is an odd statistic to quote here. You need the specificity and sensitivity to interpret the usefulness of these kind tests (you intend to apply broadly)."
+      },
+      {
+        "by": "lr4444lr",
+        "text": "What's the specificity here at early stages of the disease? The GRAIL test had impressive numbers too, but it wasn't that successful at detection at a point where early enough treatment changed outcomes that much."
+      },
+      {
+        "by": "odyssey7",
+        "text": "How well might this scale beyond the initial four-disease checks? I’m no biochemist, and I’m afraid Anthropic would tell me to go f** myself if I asked them, but this reads to me as a generalizable / generalized technique."
+      },
+      {
+        "by": "ghm2180",
+        "text": "So I just understood for the first time, at a high level, the chemistry of COVID antigen test. The techniques use the same idea of binding a visible thingy to something you want to measure in the blood, while COVID antigen test has gold nano particles that you see on the line(once they bind to the COVID protein) and this janus thingy has these rotating particles that rotate slowly and blink(angular momentum?). So far so good. Could someone explain to me what is the most difficult part of detection? Like, Is it the finding of the binding sites of a virus that does not produce false positives—i.e. not bind to other stuff in the blood?"
+      },
+      {
+        "by": "jschveibinz",
+        "text": "Note: Galeri blood test was just approved by FDA in U.S. It takes longer, and uses a different technique; but it's available now."
+      },
+      {
+        "by": "gnarlouse",
+        "text": "One might say that, with this technology, you can see everything"
+      },
+      {
+        "by": "rfabbri",
+        "text": "[dead]"
+      },
+      {
+        "by": "marginsystems",
+        "text": "This is the kind of news I want to see more of. I hope the singularity means we also solve a lot of deadly diseases."
+      },
+      {
+        "by": "SoftTalker",
+        "text": "Be careful what you look for, you might find it."
+      },
+      {
+        "by": "throw_m239339",
+        "text": "You can see everything too! wonderful tech!"
+      }
+    ]
+  },
+  {
+    "id": 51011477,
+    "title": "New Inkling Interaction Model",
+    "score": 215,
+    "descendants": 43,
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "comments": [
+      {
+        "by": "yuxiaoyao",
+        "text": "[dead]"
+      },
+      {
+        "by": "synthiacipher",
+        "text": "Love this, but can't help but feel Richard Sutton's Bitter Lesson vibes (bigger general models eventually surpass systems built around hand-crafted human knowledge)."
+      },
+      {
+        "by": "chaosmanage",
+        "text": "Could this be used as the brain for an open source alternative to Skydive?"
+      },
+      {
+        "by": "baby",
+        "text": "What do they mean by interaction?"
+      },
+      {
+        "by": "brap",
+        "text": "I wish these voice models were less “American”. That fake corporate excitement tone is really irritating."
+      },
+      {
+        "by": "anigbrowl",
+        "text": "I hope it's more pleasant to deal with than the last release, which seemed to have been trained by a legal/HR department and argued with me about virtually everything. I'd give it a news photo, get a very reserved description, inform it that the photo depicted X and Y specific individuals and it would complain that it had no way of verifying that. It seems like they were so worried about alignment that anything other than a supplicatory factual queries or precisely specified tasks was treated as suspect."
+      },
+      {
+        "by": "Seattle3503",
+        "text": "I'm intrigued by this direction. Increasingly the frontier models are over eager to dive into what they think is the right direction or solution. I'm interested in models that try to be more collaborative about even small details."
+      },
+      {
+        "by": "kadhirvelm",
+        "text": "Anyone know how thinking machines makes money? Is it mostly tinker and their AI infrastructure business? How do these open source models and things help with that?"
+      },
+      {
+        "by": "n0on3",
+        "text": "I guess at least for now this is only the first step of the staged release process they mentioned. I was hoping for this to be already the release of an open model for full-duplex interaction by thinkingmachines. The closest thing around I could find weeks ago was AmphionLive [1]. Anyone who played with other open alternatives and can recommend them? Also, is there a de-facto standard harness to plug these things in with backend models or are we in the phase where everyone wires-in its own? [1] ref: - https://github.com/AmphionTeam/AmphionLive - https://arxiv.org/html/2612.13684 - https://huggingface.co/AmphionLive (Edit:formatting)"
+      },
+      {
+        "by": "ch_sm",
+        "text": "You know, no matter how good this model is, and I imagine it’s very good, their promo video is simply horrible out-of-touch corporate slop. They should immediately change their marketing partner, because this is just off-putting and odd."
+      },
+      {
+        "by": "Tepix",
+        "text": "So it's API only? Also they don't compare the latency with OpenAI Skydive?"
+      },
+      {
+        "by": "holistio",
+        "text": "I wanted to learn about the interaction model and all I got was \"The link is only available in the United States.\" I'm still taken aback by the new nationalisms of the AI age. And it feels like Europe is deaf in this situation."
+      },
+      {
+        "by": "Melatonic",
+        "text": "What's with the photo ? Looks like a fancy college dorm"
+      }
+    ]
+  },
+  {
+    "id": 51035998,
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "score": 201,
+    "descendants": 82,
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "comments": [
+      {
+        "by": "orphea",
+        "text": "- Scrolling the wall, zooming it in and out is jittery, e.g. around corners ( https://mackgrenfell.com/berlin-wall#9214 ). - The paving stone is z-fighting ( https://mackgrenfell.com/berlin-wall#10720 ) - The browser's navigation is broken."
+      },
+      {
+        "by": "ismaildonmez",
+        "text": "Living in Berlin I always hoped someone would do this, to put things into perspective. Well done!"
+      },
+      {
+        "by": "Stitch4223",
+        "text": "After walking for a while and looking at some of the original photographs, the art has been simplified and it loses meaning that way. The intent is there. Why not project the photographs on the wall where it is possible? For example https://mackgrenfell.com/berlin-wall#13016 And: https://www.bild.bundesarchiv.de/dba/de/search/?query=Bild+2... Still amazing."
+      },
+      {
+        "by": "OKJI",
+        "text": "It's a pity there's no color mode. Or did I miss something in the settings?"
+      },
+      {
+        "by": "taf2",
+        "text": "I remember walking the streets of Berlin in 90 or 91 right after the wall came down. The striking difference between east and west. I’ll never forget all the rubble on the east side building still blown up from world war 2… I think I might still even have my little piece of the wall in a box somewhere"
+      },
+      {
+        "by": "meibo",
+        "text": "You should take this down if you can't reproduce the actual art. It's actively harmful."
+      },
+      {
+        "by": "fjfaase",
+        "text": "A friend of mine went to Berlin shortly after the wall fell and was demolished. He came home with some pieces of the wall and gave one to me. I still have it."
+      },
+      {
+        "by": "sedictious",
+        "text": "Personal graffiti written 4 decades ago is now commodified, ingested by an algorithm and spewed back at us to scroll through. When I walk through Berlin, or in general any monument standing there to remind us of the atrocities that took place in our continent, I'm left with a long mix of emotions to process. Dread, awe, fear for the future and appreciation of the past. I start thinking of human resilience and the stories of people trying to scrape by, demanding a better future. I'm scrolling through the reconstruction, and while the words are the same, it feels closer to a Disneyfication of history As time goes on, I find myself understanding Baudrillard more and more. We start copying all the signals of culture but there is substance lacking on both the \"creator\" (retransmitter/proxy is more accurate in this case) and receiver."
+      },
+      {
+        "by": "adzm",
+        "text": "It is missing so much and the reconstructions of the graffiti are questionable. I really wanted to like this. Almost every reference photo had so much more character in the graffiti, and often much more graffiti entirely."
+      },
+      {
+        "by": "toto007",
+        "text": "The idea is really interesting, but I don’t see the point if you can’t use the original photos. I understand your concerns about copyright, but I feel that this way, the project loses its essence. Maybe you could contact the owner directly and ask for permission."
+      },
+      {
+        "by": "noduerme",
+        "text": "This is fucking brilliant. The sort of thing that accumulating and curating lots of information with AI could actually good for. Really fantastic work."
+      },
+      {
+        "by": "hugodan",
+        "text": "this is really cool! i bought a small piece of the berlin wall with graffiti this summer when I was there"
+      },
+      {
+        "by": "iririririr",
+        "text": "would be nice to run in a somewhat unsecured vm so new generations could deface/graffiti today"
+      },
+      {
+        "by": "tibbon",
+        "text": "Berlin, when the walls fell"
+      }
+    ]
+  },
+  {
+    "id": 51020661,
+    "title": "The Langlands Lab",
+    "score": 192,
+    "descendants": 83,
+    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+    "comments": [
+      {
+        "by": "kzrdude",
+        "text": "That's an example of how mathematics should be from now on, and why it can be an exiting time to enter."
+      },
+      {
+        "by": "synthiacipher",
+        "text": "Much of what mathematicians currently do (finding problems/tentative statements, proving new original theorems, and inventing definitions/frameworks) seems at risk of being surpassed by AI. Understanding and translating AI work may be the strongest human moat and even more important and urgent due to the overwhelming volume of AI-generated proofs."
+      },
+      {
+        "by": "inguz",
+        "text": "Not an academic, but: this looks very good to me, and educators of all sorts should be inspired by it. I don't hear anyone in the AI labs talk about what people will be doing in October 2031, and what it would be useful to do between now and then. \"One way you will learn the field is by teaching it\". I think that's worthwhile."
+      },
+      {
+        "by": "tadziokas",
+        "text": "Genuinely impressed by the resolve of the author to not surrender to what is ahead of us. Makes me jealous of the resources (money, time, knowledge necessary to do this kind of work) to be pursuing something like this."
+      },
+      {
+        "by": "cperciva",
+        "text": "This is the PhD I program I would do if I were 26 years younger. I've been thinking for a while that LLMs will be very usefully applied to Langlands, with expert hand-holding."
+      },
+      {
+        "by": "ironborn123",
+        "text": "He is trying to put an optimistic path forward and that should be applauded, but it isnt clear from the argument why not just do a masters, then transition to industry, and conduct math research as a hobby. Even a masters provides you critical thinking skills that intellectual jobs demand. Regarding teaching others, it requires being very patient and taking all kinds of students along, which i feel is not for everyone but an innate talent. And when models come up with all new theories and difficult proofs, how would the phd or postdoc justify their value if just like laymen they too dont understand anything fully and ask models to explain the work in simplifying terms to them?"
+      },
+      {
+        "by": "gradus_ad",
+        "text": "Here's a helpful way to reframe thinking about AI, intelligence, the pursuit of intellectual discovery and understanding. All truth, all that is intelligible, already exists. It is out in the universe waiting for humans to discover it. Humans never create, they only discover. The universe of mathematical truth, the full landscape of all possible mathematical truth, already exists and it is contained within some abstract Universe, just as all truth about physical reality is contained in our concrete Universe. The truths are already out there, it's not as if humans are conjuring them out of nothing. Very often they are hiding in plain sight and it is shocking it takes us so long to notice. But what matters is not that they merely exists out there in abstract or physical reality. What matters is that we/humans/me/you actually comprehend them. Very often science and discovery are simply the process of looking closely and patiently. In this light, AI generated proofs or scientific discoveries or whatever else are not the fundamental change they might seem to be. If our goal is understanding, if we are curious people who care about the world, then there is still work to do and there will always be work to do, because our highest and most noble work is pursuing understanding to the extent that we are satisfied that we do actually understand. Whether AI furnishes the material to be understood, or an experiment, or the Universe through its spontaneous operation, it is still up to us to reach an understanding."
+      },
+      {
+        "by": "pks016",
+        "text": "I have a friend who got his PhD in pure math. At some point we had discussions on future of research, PhD and Masters system. I also had frequent conversations with my colleagues and other profs. My takeaway: Keep doing what you love. Find yourself and your morality. Make sure you're the one making decisions, whatever that may be. The future is uncertain. People have become egoistic and overconfident in their assessment. Don't listen to outside noise."
+      },
+      {
+        "by": "reader9274",
+        "text": "Are the big AI labs looking into the Langlands Program with any success yet? I just feel like that whole theory is so out of reach without assistance."
+      },
+      {
+        "by": "adalacelove",
+        "text": "Good approach given the circumstances. Until recently experts in a field had two roles: to decide what is correct and to decide what is interesting. No one questioned the second role because of the first one. Who is going to decide its direction now? Who will receive funding? Math has two possible ways forward: either it finds other objectives or it becomes subjective (and more opinion-based like soft sciences). I think, and hope, it is going to be the first one. I hope also that we will provide the required funding because it is clear (so early!) that we cannot depend on the goodwill of private companies."
+      },
+      {
+        "by": "glimshe",
+        "text": "Great writeup. I completely agree with the author... The more the world changes, the more it stays the same. The view that LLMs will turn the universe upside down and humans will be fully replaced by the likes of Claude is a nerd fever dream that we see here daily because we are a group of nerds. Like it has happened throughout history, we'll adapt to the changes and sort out a way of life after the shakeup."
+      },
+      {
+        "by": "erelong",
+        "text": "rooting for AI to destroy academia as we know it (like we were hoping for with MOOCs in the early 2010s) because of academics engaging in regulatory capture / rent-seeking to protect their moat instead of making education more \"open\" In other words, hoping to see the compulsory PhD system \"go away\" entirely and am glad to see AI \"dunk\" on it currently"
+      },
+      {
+        "by": "empath75",
+        "text": "There will be more mathematicians employed in 5 years, with higher salaries, than there are today, IMO. They just will be doing quite different work than they are doing today. _Someone_ is going to have to ingest and understand and explain and put to use all these AI written proofs."
+      }
+    ]
+  },
+  {
+    "id": 51040075,
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "score": 174,
+    "descendants": 72,
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "comments": [
+      {
+        "by": "optimalsolver",
+        "text": "The Rest Is History podcast has a great 7-part series on the JFK assassination that tries to weigh all possibilities without getting too deep into the weeds: therestishistory.com/series/jfk"
+      },
+      {
+        "by": "fn-mote",
+        "text": "Grim reading. In line with anything else you have ever read about US involvement in Central America - Guatemala, Nicaragua, El Salvador. I think about this in relation to domestic politics as well."
+      },
+      {
+        "by": "throwaway532215",
+        "text": "Sure, ok, but I do wonder that the CIA is doing in modern times? Like... are they training and arming insurgents in Iran in order to destabilize the country and create an environment for an armed conflict? What destabilizing events are we witnessing today that result of some of these covert actions?"
+      },
+      {
+        "by": "sillywalk",
+        "text": "The Intercept has an interview with Claire Dorfman ( Assistant Director of the Mexico Project at the National Security Archive ) about this. https://theintercept.com/2026/12/24/cia-mexico-jfk-classifie..."
+      },
+      {
+        "by": "chrisweekly",
+        "text": "Related tangent: I'm reading \"The Predicament: A Gabriel Dax Novel\" by William Boyd (book 2 in Boyd's entertaining \"Dax\" series) about a travel writer from England in the early 1960s who gets caught up in MI-6 and then CIA operations as a reluctant spy. This 2nd novel's plot explores the \"lone gunman\" JFK assasination and its relationship to Guatemala and post-WWII Italian Mafia, among other things."
+      },
+      {
+        "by": "szvsw",
+        "text": "For more contemporary reading on CIA x Mexico… the story unfolding about the CIA officers killed in Mexico earlier this year and the nebulous nature of the collaboration with government officials has been interesting: https://www.nytimes.com/2026/04/21/world/americas/americans-... https://www.nytimes.com/2026/05/12/world/americas/mexico-cia... https://www.nytimes.com/2026/11/12/world/americas/mexico-pro... https://www.nytimes.com/2026/11/25/world/americas/mexico-pro..."
+      },
+      {
+        "by": "kbrisso",
+        "text": "If you want to know the history of the CIA read this book https://www.amazon.com/Brothers-Foster-Dulles-Allen-Secret/d... It will open your eyes on how Americas foreign policy was formed."
+      },
+      {
+        "by": "pandoro",
+        "text": "The CIA might very well be the most powerful and capable criminal organization in the world. For an idea of the degree of secrecy and compartmentalization within the US government, look into Special Access Programs (SAPs). - Acknowledged SAPs: Their contents are classified - Unacknowledged SAPs: Their very existence is classified - Waived Unacknowledged SAPs: Even standard congressional reporting requirements can be waived. Only a few people even know about the existence of the program. And that's only the levels of compartmentalization that are publicly known. Earlier this year, the FBI found $46 million worth of gold bars in the home of a former senior CIA official. He subsequently pleaded guilty to defrauding the government of nearly $200 million by, among other things, fabricating a Special Access Program . [0] If a single individual can exploit this architecture of secrecy to such an extent for personal enrichment, imagine what a coordinated group of individuals could accomplish. [0] https://www.justice.gov/usao-edva/pr/former-federal-employee..."
+      },
+      {
+        "by": "happyPersonR",
+        "text": "there’s a good John k (sorry John on being unable to properly spell your last name) podcast on this topic. After having followed this topic for a ton of my adult life, I’m now becoming more and more cognizant of how wild this whole thing was. No different today I guess, but the documents coming out about the gentleman tasked to be the CIA liaison to the 1979 commission being the same person that was actively running Cuban exiles was particularly wild. At the end of the day, what’re you gonna do about it ?"
+      },
+      {
+        "by": "CMay",
+        "text": "It was the Cold War. People were dying all around the world, even if it wasn't always an actual full on openly declared war. Communists were a large causal factor behind World War 2, because Russia weaponized communism to try to use it to take over the world with Comintern to the extent that it radicalized Japan and Germany to commit themselves to destroying Comintern. It was psychological and militantly armed warfare in many countries around the world. You mostly hear about the ones where it took root. What you hear about the CIA is one side of it. Communism led to so many deaths during World War 2, during revolutions and during mismanagement inside communist countries. If you don't push back, you let it fester and normalize. People think it is some kind of purely economic logical perspective on how people should organize for societal balance, but it is a deeply rotten, hateful, spiteful, greedy, ignorant and selfish religious genre of ideas that if it weren't so fragmented it could be labeled as insanely as scientology. The world is not a nice place. You cannot let an enemy who completely disregards the value of human life gain a persistent and growing advantage simply because you aren't willing to do what's necessary to push back. If there is some less tragic way to push back, that is preferrable. The alternative is an ideology that was massacring innocent people at scale, intentionally. Sadly, that war has historically been fought by manipulating the minds of naive young people who don't know any better and are looking to cling to something that makes more sense to them. Whatever story they need to hear, that is the story that will be told like a science. I think it's pretty well understood that the intelligence operations of various countries operate outside of man"
+      },
+      {
+        "by": "mukmuk",
+        "text": "A good book on this specific topic is Our Man in Mexico by Jefferson Morley, about longtime station chief Winston Scott. One factoid I took away was that four of Mexico’s presidents in a row were CIA assets."
+      }
+    ]
+  },
+  {
+    "id": 51028540,
+    "title": "Show HN: Say Sans – see how English sounds",
+    "score": 149,
+    "descendants": 84,
+    "url": "https://adam.am/saysans/",
+    "comments": [
+      {
+        "by": "layer8",
+        "text": "For a nonnative speaker, this is only semi-helpful. It tells me that the “au” in “Klaus” is like “ow”, but doesn’t tell me how to pronounce the “au” in “jaunt”. It shows “ah” for the “a” in “want” (a bit strange to use “ah” for a short-ish vowel), but shows nothing for the “u” in “blunt”. I’m also unclear on the difference between “ah” and “uh”."
+      },
+      {
+        "by": "orphea",
+        "text": "Should this have used IPA? https://en.wikipedia.org/wiki/International_Phonetic_Alphabe... Like, why are you telling me that \"ou\" in \"through\" reads like \"oo\" and that I need to know \"oo\" in turn reads as [u] when you could tell me it's [u] right away?"
+      },
+      {
+        "by": "bikeshaving",
+        "text": "Isn’t this an ideal/creative use-case for the HTML <ruby> element? Packing this into a font is cool, but I do wish that element could be used more for things besides furigana."
+      },
+      {
+        "by": "tescreal",
+        "text": "This reminds me of \"ruby text\" (furigana[1]). This is very useful once a person has their basics down and nesd to grow into additional, more challenging words. It should benefit ESL learners once they are past the simple lower layers of the language. Bravō! ^1 https://en.wikipedia.org/wiki/Furigana"
+      },
+      {
+        "by": "markansn",
+        "text": "This is very cool! However, I tried to throw some weirder english words at it and spotted that \"hyperbole\" is wrong, the font suggests that \"e\" is silent, which is not true."
+      },
+      {
+        "by": "lovelymono",
+        "text": "That's fun! It got the first 10 verses of \"dearest creature in creation\" almost right (as far as I can tell only the last \"sew\" is wrong, should be \"s(a)w\".) https://postimg.cc/Xp24JnR2"
+      },
+      {
+        "by": "NiloCK",
+        "text": "This is very nice! Any interest here in open-sourcing? I am responsible for https://letterspractice.com ( AGPL - https://github.com/patched-network/letterspractice ) and am curious to compare notes on the sorts of phonetic parsing that you're doing. CMUdict as a reference? Or something new, model-authored?"
+      },
+      {
+        "by": "mft_",
+        "text": "Surely 'cough', one of the prominent examples in the video, is wrong? The website shows the 'ou' hinted to be pronounced as 'aw' (as pronounced in 'saw') but 'cough' has a short 'o'. I'd probably spell it phonetically as 'kof', or the first half of 'coffee'. Cool idea with the font, but probably best to get actual promotional video right!"
+      },
+      {
+        "by": "emmelaich",
+        "text": "I was hoping to try it on https://en.wikipedia.org/wiki/The_Chaos without downloading. Alas."
+      },
+      {
+        "by": "schoen",
+        "text": "How did it know which syllables were stressed in the two different words spelled \"record\"? How could a font detect the part of speech?"
+      },
+      {
+        "by": "vagab0nd",
+        "text": "This is how this page looks like with the font: https://postimg.cc/5XrZD3Gw"
+      },
+      {
+        "by": "ByteAtATime",
+        "text": "Relevant: jan Misali has an interesting video that's about a similar system (PCUES) and its shortcomings: https://www.youtube.com/watch?v=2IsBsn1HVSI"
+      },
+      {
+        "by": "quantummagic",
+        "text": "Would have liked some assistance with the word \"expletive\", since I argue about the proper pronunciation (hard or soft e in the center) with a family member at get-togethers."
+      }
+    ]
+  },
+  {
+    "id": 51030842,
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "score": 145,
+    "descendants": 243,
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "comments": [
+      {
+        "by": "maccam912",
+        "text": "Not that I comment on it here, but I find the question fascinating and confusing and mysterious, the 5 on the scale, but it's so frustrating to try to discuss it with someone who doesn't have a good definition that it often feels like a waste of time. I dont have a good definition either though, so it's not like I'd even be able to have a fruitful discussion with myself on it."
+      },
+      {
+        "by": "xhevahir",
+        "text": "> Some people, especially autistic people, can’t visualize objects in their “mind’s eye” I don't think this is typical of autism, by the way. The opposite, thinking in largely visual terms, is at least as common—common enough, at least, that Temple Grandin titled her memoir Thinking In Pictures ."
+      },
+      {
+        "by": "pandoro",
+        "text": "Consciousness is an extremely ill-defined term in Western societies. Some people use it to mean \"wakefulness\", as in \"the thing that's absent during deep sleep or under general anesthesia\". Some mean sensory awareness as in \"a mosquito is conscious but a rock isn't\". Others mean imagination and the ability to generate mental images and internal dialogue. Virtually every discussion about consciousness devolves into very confusing arguments because people are talking about different things. Hindu philosophers have spent hundreds if not thousands of years developing a remarkably precise vocabulary to distinguish between these things. In Advaita Vedanta, for instance, the mind (antaḥkaraṇa) is divided into four functions: - Manas: thinking and processing sensory information - Buddhi: reasoning and discrimination - Ahaṃkāra: the sense of individuality and agency - Citta: memory and recollection All four belong to the subtle body (sūkṣma śarīra) and are considered intrinsically insentient. The mind appears conscious because it reflects consciousness (cidābhāsa), much like the moon appears luminous because it reflects sunlight. Pure consciousness (Ātman), that by virtue of which all experience is known (\"the witness\"), is ultimately identical to Brahman, the fundamental reality of existence. Regardless of whether you subscribe to this metaphysics, I think we'd benefit enormously from making some of these distinctions before we investigate further."
+      },
+      {
+        "by": "cardioidbloom",
+        "text": "The reason this is so controversial as a \"hard\" problem is that philosophers have not done a good job of explaining why it is hard at all. Why shouldn't subjective experience/consciousness arise out of inert matter? IDK, it just feels like it can't. The actual reason this is a hard problem is that, if consciousness is just information, then that would predict minds everywhere, in everything. I could take arbitrary data from cosmic rays and, depending on how I interpret it, I might find that it is conscious. Obligatory xkcd reference: https://www.xkcd.com/10/ This is a problem because the more arbitrary minds it is possible to observe in random data, the less likely the highly structured and continuous form of consciousness we experience becomes, relatively."
+      },
+      {
+        "by": "Animats",
+        "text": "This doesn't seem to say much. Maybe consciousness is just having a stored history and the ability to look at it, plus background processes. When LLMs are given that, they start to show signs of intention and personality. That might be all that's needed. There are potentially stages beyond human-type consciousness. Humans don't have much insight into how their own brains work. LLMs usually don't, but some systems can look at their own weights. AIs with self-understanding are not impossible. It's an architectural decision. That's maybe the beginning of the next stage."
+      },
+      {
+        "by": "sutterd",
+        "text": "I think the hard problem of consciousness is interesting. There is something \"easier\" I think is also interesting. What is the difference between a real thing, like a wagon, and a computer simulation of a wagon? Physics describes things, like the wagon, but it doesn't say what makes the wagon real. I don't think that is in the physics model, because they didn't try to answer that question. The model of physics doesn't try to address the question of consciousness either. I think we would need changes to model to understand consciousness. And whether a wagon is real or not."
+      },
+      {
+        "by": "agnosticmantis",
+        "text": "Like all important enduring philosophical questions, science and technology will render the \"hard problem\" moot/irrelevant before philosophers can answer it. In a few generations children will grow up alongside robots indistinguishable from their human friends (at least cognitively). At that point it'll be really hard to even pose \"the hard problem of consciousness\" and talk about qualia etc. with a straight face."
+      },
+      {
+        "by": "ion_trapper",
+        "text": "The epistemological conundrum of “ I know I’m experiencing consciousness, but there’s no way to prove it to anyone else” is, curiously, similar to the conundrum one would find themselves in after passing the event horizon of a black hole. You will subjectively experience approaching the singularity and eventually reaching it (and whatever may come after, if anything), but you will never ever be able to communicate your experience to anyone else, unless they follow you in. Or as my GR professor would say, you can go into a black hole’s event horizon, but if you can’t ever write a paper about what you saw, does it really (from a scientific perspective) exist? Are there other examples of problems in this epistemological class?"
+      },
+      {
+        "by": "sethev",
+        "text": "The 'hard problem of consciousness' is a technical term. This poll appears to depend both people understanding the definition of the hard problem and also it's asking whether they think the problem is interesting or not. Someone might think it's a dilemma but not interesting. Or they might think there's no dilemma but that Chalmer's framing of the hard problem is interesting. In other words, who knows what's actually being measured here. It would be interesting to do a similar poll but have some more specific questions. For example, \"if a doctor could scan a person's brain and describe exactly the sensations and feelings they would describe at that moment, and why they predict that from the brain's sate, would you say that the doctor had explained where those feelings come from?\" - Chalmer's answer would not only just be \"no\", it would be that no such experiment could even in principle explain consciousness. EDIT: not sure I characterized the question accurately - but I stand by the my point about the response depending on someone already knowing the definition."
+      },
+      {
+        "by": "simontlbt",
+        "text": "I’ve been suffering from mental health issues for a long time, I’ve dealt with many kind including ptsd like symptoms, dissociation, mania and etc, you can be one person one day and a different person the other day and still be aware in the same way in both those states. I’ve been thinking about conciousness for a couple of days now. I prefer the term awareness because I don’t think it’s related to a specific state of mind both more to the simple thing of experiencing reality. Yesterday the way I looked at it is that awareness might simply be about generating structured information, and the universe knowing everything might simply be able to recognize this information as structured and organized and “reward” awareness"
+      },
+      {
+        "by": "ergonaught",
+        "text": "The “hard problem” correlates directly with the ability to recognize what is hard about it. I know that isn’t what he was mapping against but whether or not someone actually knows enough to engage with the concept, and avoids dismissing or handwaving, isn’t going to neatly correlate to anything."
+      },
+      {
+        "by": "nilslindemann",
+        "text": "The hard problem is, in my opinion, whether matter is an attribute of consciousness or consciousness is an attribute of matter. Or, to say it more poetically with Castaneda, am I the dreamer, or am I the dreamed?"
+      },
+      {
+        "by": "javier_e06",
+        "text": "In boxing a knock-out is synonym of unconscious. If you get up the ref holds your gloves up to see if you can pull them back. Then it ask questions like. \"What is today's date, who is the President?\" If you were touched in the brain, another blow my put you away for good. So there a state machine buried there somewhere, doing what is supposed to, like the lane-assist on the new cars."
+      },
+      {
+        "by": "barnacs",
+        "text": "> how inert matter somehow becomes a conscious brain I would argue this framing makes it uninteresting. \"Inert matter\" is an interpretation of our conscious brain of the sensory inputs we receive. The better question is, why do we observe some of the stuff out there as \"inert matter\"? What else is out there that we can not observe?"
+      }
+    ]
+  },
+  {
+    "id": 51027650,
+    "title": "The Technobenedictine Way",
+    "score": 123,
+    "descendants": 57,
+    "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+    "comments": [
+      {
+        "by": "Animats",
+        "text": "This is an old, old line of thinking. Which the OP recognizes, fortunately. \"On The Persistence of Pastoral\" (1987) by Paul Fussell, has a history of this over the ages. You can always re-read Thoreau's \"Walden\". Don't take it too seriously. Thoreau, with his little cabin and garden, had rich friends nearby and often had dinner at their homes, and Thoreau had income from a publisher in New York. Minimalism as a hobby for rich people is common but not laudable."
+      },
+      {
+        "by": "beloch",
+        "text": "\"Phil, meanwhile, hadn’t changed. When I met up with him again a decade later, he still checked his email just once a day. Then he would close his laptop and go enjoy the real world, unencumbered by the dozens of notifications and alerts that seemed so important to me. \" -------------- There is something to be said for a hierarchy of urgency depending on the communication method. Phone calls or in-person chats for the urgent, texts for things that can sit for a couple hours, and email for things that can sit for days. If everyone viewed it this way, we could all be like Phil. ______________ \"Benedict’s withdrawal followed a path well-trodden in late Roman society. Early Christianity was partly defined by the mad influence of wandering holy men. The early Christian canon is dominated by the Desert Fathers, hard-bitten monks who rejected society to live in unfathomable hardship in the wilderness. As social life deteriorated in the late empire, the proliferation of monasteries shows it was a path that became ever more popular. “The troubled, jaded, weary heart, the stricken, laden conscience … turned their backs upon the wrangling forum, the political assembly, and the pantechnicon of trades,” Newman wrote. “All they wanted, all they desired, was … flight from the world, and nothing else.” -------------- Also, fame. The ascetics were rock-stars of their time. People who were willing to do masochistic or outright silly things (e.g. living on top of a pillar), ostensibly to worship God, swiftly drew followers. Groupies even. This was especially ironic for those trying to become hermits living alone in the wilderness. \"Holy men\" would go to live alone in a cave and a village of fans would form on their doorstep. For every honest lunatic there were probably a dozen frauds look"
+      },
+      {
+        "by": "jonah",
+        "text": "The Benedictine motto is Ora et labora. Seek a balance."
+      },
+      {
+        "by": "paulorlando",
+        "text": "There is always resistance to new tech but much less commonly thoughtfulness on how to decide what to adopt or reject. As for the Luddites mentioned (who are always mentioned), in his essay \"The Machine Breakers,\" Eric Hobsbawm notes two types of machine breaking. There is the type that is not hostile to machines, but which was used to coerce employers to improve conditions and pay. Unpopular employers and owners were often the ones targeted with “collective bargaining by riot.” Those machine breakers were more pro trade-unionist than anti-machine. But the second type of machine breaking was more about resistance to machines themselves, especially those that were labor-saving. For that second type, Hobsbawm notes that workers, manufacturers, and the general public often shared in the discomfort of machine impact on peoples’ livelihoods. Unlike the conditions and pay from earlier, this other type of machine-breaking helped workers to control their employment. That included situations where machines made workers more productive and where, as a result, fewer of them were required. Or situations where machines enabled pay to decrease, as highly-skilled and highly paid workers were replaced by less skilled and lower paid workers. I've been tracking the resistance piece here: https://docs.google.com/spreadsheets/d/1M_UjOPxpbKMYes5CcWRW..."
+      },
+      {
+        "by": "card_zero",
+        "text": "I liked the pessimistsarchive.org collection of bicycle fears. I wonder whether LLMs will be regarded in retrospect as an invention of such importance? It's possible."
+      },
+      {
+        "by": "NateEag",
+        "text": "I appreciate the idea of \"preserving the best parts of digital society.\" I'm trying to do exactly that for my kids, who have had very little exposure to software and even less to the Internet. We do allow them a half-hour of screen time daily, for console games or TV shows, but we filter those extremely carefully and one of the parents is around for almost all screen time. I've started introducing them to computing by way of a teletype hooked up to my basement server (a TI Silent 703, specifically). Step 1 of digital literacy has been a minimalist typing tutor with a UX designed to work on teletypes, which is basically working but still needs a full set of lessons defined and a few more minor tweaks: https://gitlab.com/NateEag/teletyper (Yes, obviously I could use an LLM to build it, and no, I really don't want to. That would be bringing in the worst piece of digital technology thus far, not preserving what's been good.)"
+      },
+      {
+        "by": "saulpw",
+        "text": "02011 is octal for 1033."
+      },
+      {
+        "by": "simpaticoder",
+        "text": "I'd be curious to know what the analog to the Benedictine Rule would be for modern times. What are the values and ideas they'd most want to preserve? What would they do, hand-copy manuscripts? Would such a group live apart? What sort of barbarism are we talking about? Doesn't the group need widespread support among the population, because they mostly live on alms, right?"
+      },
+      {
+        "by": "tclancy",
+        "text": "Oh Christ on a rubber crutch, as someone who went to a Benedictine high school and still consumes books written by the monks there, this all reminds me of a different school of thought I happily encountered in the late 80s and early 90s: letters to Penthouse Forum. Hell, Phil is even from Canada. It also reminds me of my time in chemistry class in that school, where the textbook had every other answer in the back and you could work out the explanation in reverse. But at crucial points in history, that instinct to recoil from presumed “advancements” in society has been powerful enough to birth wholly alternative modes of living Yes because there are lots of places with lots of people living under something other than late-stage capitalism. new technology of agriculture first transformed nomadic societies into sedentary ones Ah here comes the good stuff about the glory of the curiosity and valor of nomads written by someone in a gaming chair. “The early Christian canon is dominated by the Desert Fathers” no it’s not and try to find someone other than you who can name two of them. They’re interesting but they’re not influential. And like them, you and I will both die and the world will spin on. ora et labora, prayer and work So my favorite monk from my school, him long dead before I got there, worked very hard to explain to the west how at least some bit of Catholicism and Zen were a lot alike, if not the same. “Chop wood, carry water” or, in Dom Aelred’s phrase, “when you are washing dishes, wash dishes”. Benedict’s rule is only a rule because it’s not obvious to most people (I’d say it was obvious to me because I have lots of things wrong with me), but it’s not magic. People staring at their phones isn’t wildly different from whatever people did to disassociate from the "
+      },
+      {
+        "by": "coderintherye",
+        "text": "Shoutout to \"Summer of Ludd\" https://www.404media.co/luddite-events-nyc-off-tech-summer-o... which I heard will a recurrence back again next summer."
+      },
+      {
+        "by": "lo_zamoyski",
+        "text": "[dead]"
+      },
+      {
+        "by": "suttercane",
+        "text": "[flagged]"
+      }
+    ]
+  },
+  {
+    "id": 51032936,
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "score": 108,
+    "descendants": 40,
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "comments": [
+      {
+        "by": "peter_d_sherman",
+        "text": ">\"Today’s mainframe can have up to 240 server-grade CPUs, 40TB of error-correcting RAM, and many petabytes of redundant flash-based secondary storage. They’re designed to process large amounts of critical data while maintaining a 99.999 percent uptime —that’s a bit over five minutes’ worth of outage per year.\" [...] When you process a financial transaction, it means you’re making money. If you’re processing a lot of transactions, you need to spend a lot of money on redundancy to keep things running smoothly . When parts inevitably fail, the show must go on. That’s where mainframes’ built-in redundant processing comes in. [...] Whereas Intel-based servers can support error correcting code (ECC) memory that can correct for bad memory bits in RAM, Telum CPUs can correct for bad RAM bits and more. The memory can detect and recover from failed hardware memory channels, failed DIMM memory chips, and failed CPU operations.\" This seems to be the primary sales proposition for IBM Mainframes (and other highly-reliable, mission-critical, fault-tolerant) high-end computers: 1) You/your organization is making a large amount (either in terms of quantity or dollar amount or both) of financial transactions. 2) Each second of time that those financial transactions do not happen costs your organization time, money, reputation, customer service, and possibly lawyers... 3) Our high-end computer is better than all of the other high-end computers because it is guaranteed at multiple levels to have failover systems that the competition's computers simply do not have! A rather simple sales pitch ... but rather huge in its implications ; in its ability to sell super-expensive, very niche-specific hardware, to proverbial \"clients with deep pockets\"... Anyway, great article!"
+      },
+      {
+        "by": "dang",
+        "text": "Discussed at the time: The IBM mainframe: How it runs and why it survives - https://news.ycombinator.com/item?id=36846195 - July 2023 (192 comments)"
+      },
+      {
+        "by": "maxwelljoslyn",
+        "text": "In my day job, most customer sites run Linux on beefy commodity hardware, but a small percentage use AIX on Power servers. One of our in-house Power experts likes pointing out that the higher-end offerings in the Power line - which we work with - possess some of the virtues of IBM mainframes, like being able to lose a clock, a service processor, or even a whole CPU core and keep on trucking. [Take my summary with a grain of salt: not my area of expertise.]"
+      },
+      {
+        "by": "hinkley",
+        "text": "IBM and its competitors invented a whole lot of wheels that are being invented again for cloud and personal computing. Saw a tear down of one a good while back now, with liquid cooling that still looks better than what we use now. Kubernetes is substantially trying to reinvent mainframe computing on rackmount."
+      },
+      {
+        "by": "UltraSane",
+        "text": "I worked for a company that had one IBM mainframe rack, one rack for IBM storage, and one rack for IBM backup. It cost millions but had uptime better than 5 nines."
+      },
+      {
+        "by": "LeBit",
+        "text": "I work in the municipal sector and an IBM mainframe still runs the most important workloads (eg taxation). The cute web stuff is left to k8s."
+      },
+      {
+        "by": "hn_submit",
+        "text": "I wonder if LLMs will speed-up the conversion of COBOL programs to other languages (of your choice, basically). The enormous size of these code bases and the time it would take to convert them was a major bottleneck and most organizations thought better of it. So in a sense the LLM boom could be the last nail in the IBM Mainframe coffin."
+      },
+      {
+        "by": "torcete",
+        "text": "I find their hardware/software very interesting and I was considering getting certified on IBM mainframes as an exit for my long-term unemployment situation. However, the courses are really expensive and they seem to be oriented to companies and no individuals. On top of that, nothing guarantees that I will get a job after investing all that money on it."
+      },
+      {
+        "by": "sbseitz",
+        "text": "Legacy software."
+      },
+      {
+        "by": "gjvc",
+        "text": "never trust a computer you can't lift"
+      }
+    ]
+  },
+  {
+    "id": 51028723,
+    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "score": 107,
+    "descendants": 59,
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "comments": [
+      {
+        "by": "SamuelAdams",
+        "text": "> While many have hailed Mr. Cu Cámara as a brave protector who keeps the city running, others see him as a symptom of a flawed system: an aging man who dives into the sewers, on a monthly salary of about $1,025, to make up for the government’s technological, institutional and budgetary shortcomings. It seems like a pretty simple problem to me: if no one wants to replace him, raise the wages. Plenty of people scuba dive for sport, I am sure they will do an equivalent job for 1 million pesos a year."
+      },
+      {
+        "by": "RyanShook",
+        "text": "Article says he works on a salary of $1,000 per month. If he’s the only person who does this can’t he command much more?"
+      },
+      {
+        "by": "jakzurr",
+        "text": "I loved this quote: \"I don’t want to die sitting at home.\" I think it explains almost everything about this man. The really funny thing is, I'm getting up there in years, and I think I'd prefer to die sitting at home. Especially if I was working on a fun project. But I guess this man can't do his projects at home."
+      },
+      {
+        "by": "UltraSane",
+        "text": "This seems like a classic supply and demand problem where the wage has to rise to make someone else willing to do the job."
+      },
+      {
+        "by": "Qiu_Zhanxuan",
+        "text": "The man deserve at least double the wage he had as backpays for all those years. Clearly he was paid below market rate, unfortunate to be the outlier that accepted way too little for something clearly valuable."
+      },
+      {
+        "by": "robenheimer",
+        "text": "that guy is commendable for doing a job nobody wants to do. however, if nobody else will do it, the only way to attract them is to raise taxes and pay the poop-diver more money, or pay a research lab to design an automated poop-diver."
+      },
+      {
+        "by": "sonicrocketman",
+        "text": "Fascinating. A total legend. Also a complete failure by the government of Mexico City."
+      },
+      {
+        "by": "vijayr02",
+        "text": "Echoes of one of Issac Asimov's short stories: https://en.wikipedia.org/wiki/Strikebreaker_(short_story)"
+      },
+      {
+        "by": "hinkley",
+        "text": "Generally speaking, whenever someone indispensable leaves, they get replaced by several people. Not just because nobody has all of their skill set in one brain, but so people can divide his onerous tasks by intervals as well as subject matter. One of the shitty things about working at a place with a hiring freeze is that there are fewer and fewer people to share the scut work."
+      },
+      {
+        "by": "toomuchtodo",
+        "text": "https://wallhop.io/https://www.nytimes.com/2026/12/23/world/... https://unwall.app/www.nytimes.com/2026/12/23/world/americas..."
+      },
+      {
+        "by": "Havoc",
+        "text": "Always wondered who does that sort of thing or whether it’s robots or just excavating the entire thing The salary is shocking though. I had expected something well north of what deep sea welders get. > no one wants to replace him Yeah I think I know why"
+      },
+      {
+        "by": "barkut",
+        "text": "I will do this for an appropriate wage, which I suspect might be the issue here."
+      },
+      {
+        "by": "amelius",
+        "text": "Meanwhile AI gets all the fun jobs, such as programming, writing and painting and making music."
+      },
+      {
+        "by": "6c696e7578",
+        "text": "If AI is going to replace humans, it's going to need a robot to clean water/cooling systems. This should be top of the list. Also, where are the robots to clean graffiti from walls or fix broken windows?"
+      }
+    ]
+  },
+  {
+    "id": 51041097,
+    "title": "An Ode to Header Files",
+    "score": 102,
+    "descendants": 69,
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "comments": [
+      {
+        "by": "piratejon",
+        "text": "I guess the author has not considered Ada or does not consider it to be modern or does not consider its use of spec files to describe package interfaces as similar to header files. But I think Ada's use of spec files meets the author's criteria: modularity (i.e. implementation changes to not drive rebuilds of client code coupled to the interface), and being free of implementation details. These are not reimaginings of Ada's specs, it's what they have been intended for from the get-go. Maybe they aren't autogenerated, but they could be!"
+      },
+      {
+        "by": "layer8",
+        "text": "The article proposes to automatically generate the equivalent of header files from the source, for diffing and other purposes. However, I always found it useful to author header files, i.e. author the interface of a module separately from its implementation. Hence I would prefer an interface-file-first approach. How to prevent or reduce the duplication between interface files and implementation files is a difficult problem when you want the interface to be separately editable. Probably the best solution is IDE support that would automatically (or on demand) sync edits of corresponding elements in the interface versus the implementation."
+      },
+      {
+        "by": "init1",
+        "text": "Hello author. I agree the header file is a good thing, unfortunately it's more of a convention in c/c++ than an enforced language feature. Ada has a forced spec body package structure that is best in class. It also has many other features sadly still missing in other modern languages such as user defined types, discriminant records, and first class threading."
+      },
+      {
+        "by": "haberman",
+        "text": "Hi, HN! I wrote this article a while ago, and was pleasantly surprised to see it hit HN today. I can report that, in the almost two years since it was published, I've developed and experimented with these ideas, and they worked out as well as I had hoped. In particular, I have a large Rust-based project I've been working on with the help of AI. As part of that project, I created a tool to actually create a per-crate foo.hdr.rs file from each crate foo, just as I dreamed of in the article. Besides helping me to audit the way the crate APIs change, I've found that there is yet another benefit in the age of AI: auto-generated headers help AI agents see the impacts of their changes on the public API surface. AI agents can only understand what can fit into their context window. With normal Rust, you can't observe a crate's API surface directly except by running Rustdoc, which is expensive and agents aren't generally going to do. With header files that are constantly auto-generated from the sources, the API surface is distilled and condensed into an artifact that an agent can easily inspect without overloading their context window. Unfortunately this tooling is kind of hacky at the moment; it's difficult to do it properly without depending on the unstable internal Rust compiler APIs. So for now it has to remain a local experiment. But I'd love to see this tooling grow stable at some point, because I think it's a valuable workflow and I'd like to use it more in the future."
+      },
+      {
+        "by": "nathell",
+        "text": "OCaml has module interface definitions in separate files (.mli). Unlike C/C++, these _actually_ are header files as the author would like to see them, without violating the (1) or (2) boundaries."
+      },
+      {
+        "by": "skrebbel",
+        "text": "For a while I've been exploring a model where I write the header files but let an AI implement and test the implementation files. I find this to be an excellent middle ground between totally vibe coding (letting an AI turn the codebase into soup), and reviewing ~every line of code (which means, for me, hardly going faster than without an AI, and a lot less fun also). If the header files contain all publicly exported types and function signatures, then the human dev still stays on top of the data structures and how they relate. And we all know that data structures, much more than logic, determine the correctness and maintainability of software. I'm mostly using typescript so I invented some mechanism where a thing.ts contains all types, plus a bunch of lines like const someFunction: (param: SomeType) => boolean = impl.someFunction; and then on top there's import * as impl from \"./thing.i\"; and then I let the AI make thing.i.ts until it all typechecks and works (and often also thing.test.ts). A bunch of rules in my AGENTS.md for now seem sufficient to enforce the rules (no module may import anything from .i files, stuff like that) but if it keeps working well I'll make some sort of linter. To my experience, AIs are pretty terrible at getting large complex bits of software right in all nuances. But most modern LLMs can implement a bunch of functions from a header file + some comments just fine . Sometimes I write a header file, sometimes I have an AI write it too and then I review it and iterate. Nobody reviews the implementation file except what's externally visible (eg UI design, UX etc). Notably, PR reviewers also merely review the header file - if they don't understand what's going on without looking at the implementation, then it means the header needs more work (eith"
+      },
+      {
+        "by": "cogman10",
+        "text": "Java has exactly what the author is after, it's called an \"interface\". Rust has what the author is after, it's called a \"Trait\". Header files are, importantly, not what the author thinks they are. Which is a big reason why other languages haven't adopted them. Header files are, as the name suggests, files which are inserted, typically, into the head of a C/C++ file. They often include function prototypes, but they don't necessarily contain those. You can put whatever you want in a header. Classes, macros, functions, templates, code fragments (some of the nastier C++ I've seen made use of this. They'd `#include<fragment>` in the middle of a function). The sky's the limit."
+      },
+      {
+        "by": "ddosmax556",
+        "text": "I feel like docs generators already fill this purpose. Restricting header files to public interfaces is useful to humans precisely because the extract the public part of an interface in a human readable way - which is exactly what docs generators do, and they add very nice formatting and navigational features. In fact libraries are already navigated this way. Generating docs for a library for the first time can be a sobering experience. You notice too many things being exported, too few, documentation is missing here & there, or is incorrect, and you immediately start refactoring the module structure from the perspective of a consumer, instead of a producer. All the features the OP is lacking sound like a plugin or frontend for a docs generator, and can easily be built as such. This goes down to the design - if you want ot looking like a header file, you can do that easily."
+      },
+      {
+        "by": "OskarS",
+        "text": "I very much agree in principle (I love a well-written header), but there's one unsolved issue here that the author speeds over a bit too quickly: > For example, C++ requires private member variables and functions to be declared in the class body (which will go into the header file for any public class), even though they are not part of the public API. It's so annoying that you have to do this, and indeed it does leak implementation details in a bad way (it's also bad for compile times, since the private members frequently require importing other headers). However, I think the author is wrong that it's not part of the public API: the reason you have to declare them in the header is that it contributes to the size of the object, and the size of the object is part of its public API. There's no real easy way to solve this without introducing trade-offs. You could use pimpl or make the class pure abstract, but then you're introducing unnecessary indirection (and likely allocation). You could make your members void pointers (or something similar that takes the same space as the private members you want), but that's awful for like 10 different reasons. You could do the C thing of having opaque pointers, but that's essentially just a more annoying way of doing abstract classes. It's a really sticky problem for the \"headers are great\" philosophy."
+      },
+      {
+        "by": "plorkyeran",
+        "text": "Swift does something a lot like what the author proposes. When you compile a distributable precompiled library it generates a .swiftinterface file, which is basically the Swift equivalent of a header file. Xcode also has the ability to display any source file in swiftinterface format, which hides all non-private symbols and replaces function definitions with declarations. It's sometimes a nice way to explore the API of a module."
+      },
+      {
+        "by": "budro",
+        "text": "I question whether having the interface and implementation together is actually a bad thing? Everyone knows abstractions are leaky, so you might as well start off at a point where you acknowledge that. Zig has probably one of THE most readable standard libraries out there, it's a joy to read and I've learned a lot from it. The language is optimized for reading, so you get a majority of the benefit that dedicated header files would give imo. As for the semver point, I _wish_ the popular package registries actually enforced this. Something like \"Can't publish 1.2.0 due to breaking API change (if this was intended publish as 2.0.0 instead)\". Having header files would be helpful here, but probably not necessary. There are of course degrees to this, from my experience Dart seems to be the most advanced regarding codification and respect of semver even though it doesn't really enforce anything: https://dart.dev/tools/pub/semver-rules"
+      },
+      {
+        "by": "drdexebtjl",
+        "text": "C# has an official package [1] that does something similar for API compatibility, and it’s pretty nice. I know there’s a built-in tool for checking ABI compatibility too, but I never had to use it. 1: https://github.com/dotnet/roslyn/blob/main/src/RoslynAnalyze..."
+      },
+      {
+        "by": "munchler",
+        "text": "F# has signature files. It’s a nice idea, but in practice almost no one uses them. https://learn.microsoft.com/en-us/dotnet/fsharp/language-ref..."
+      },
+      {
+        "by": "stephbook",
+        "text": "Header files are tech debt from a bygone era. 1) Modern languages such as Java or Typescript offer interface-only files, but they're rarely used nowadays. But they're fully integrated into the language. 2) When people think they \"only need the interface\" and code OOP style, they usually have an object instance already. A standard IDE offers you only public methods on \"dot\" autocomplete anyway. 3) Header filess are indicative of an underdeveloped compiler toolchain and languages that makes you run `sed` to replace \"is_empty\" with \"has_value\" and similar shenanigans. 4) Header files are a way to force \"your ONE TRUE WAY OF CODING\" upon everyone else, without being able to convince others of your superior ways. (Teams could agree to write *.d.ts Typescript definition files, but they usually don't.)"
+      }
+    ]
+  },
+  {
+    "id": 51016958,
+    "title": "Community Sans: an average of crowdsourced handwriting",
+    "score": 92,
+    "descendants": 17,
+    "url": "https://communitysans.com/",
+    "comments": [
+      {
+        "by": "treesknees",
+        "text": "It’d be interesting to have a sort of tagged and HEAD version of the font. Then people could include the external font file on their website and it’d change overtime with the latest drawings. Or use a tagged version for a consistent stable typeface."
+      },
+      {
+        "by": "doctor_phil",
+        "text": "Lots of reasonable characters were \"not quite\" discarded without reason. Also hard to have a good sense of scale/placement, feels like people were drawing all over the place. Would be better to autoscale/position imo."
+      },
+      {
+        "by": "Brajeshwar",
+        "text": "So, we all have collectively really bad hand-writing!"
+      },
+      {
+        "by": "theandrewbailey",
+        "text": "Where's the TTF/OTF?"
+      },
+      {
+        "by": "Yashjit",
+        "text": "How are you picking the 1.0 snapshot? With each new drawing pulling a letter a fifth of the way, a few late drawings could change it quite a bit."
+      },
+      {
+        "by": "theowaway213456",
+        "text": "The demented uppercase K makes this completely unusable imho. A shame, because this is a pretty neat concept"
+      },
+      {
+        "by": "goto6056738",
+        "text": "[dead]"
+      },
+      {
+        "by": "clueless",
+        "text": "This'll be perfect for my pen plotter..."
+      },
+      {
+        "by": "PcChip",
+        "text": "if this is all collected from fingers on a phone's screen, I feel like the quality won't be great compared to actual handwriting with a pen and paper Cool project though!"
+      },
+      {
+        "by": "Timwi",
+        "text": "Despite having over 2000 data points, my own drawing of a capital B turned it from having an unsightly hook to looking reasonable. I also seem to have improved the curvature of ß (Eszett). I could not repeat the feat with þ (thorn). The bottom connection of the body with the stem looks wrong (it should look like a p). Needs more contributors I guess. I contributed a haphazard drawing of ŋ (eng; U+014B) and pressed the button that said “ask to add”. Wonder how many contributors it'll need to cover all Latin characters in Unicode..."
+      },
+      {
+        "by": "enoch_hou",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 51043296,
+    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "score": 83,
+    "descendants": 12,
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "comments": [
+      {
+        "by": "randycupertino",
+        "text": "Unsurprising the company that makes delivery workers pee in bottles is also violating pregnant worker labor protections. https://theintercept.com/2021/03/25/amazon-drivers-pee-bottl..."
+      },
+      {
+        "by": "sbseitz",
+        "text": "One of the worst places to work hands down."
+      },
+      {
+        "by": "BLKNSLVR",
+        "text": "Found written on a Postcard dated 10 years in the future: This picture reminds me of that time my girlfriend got pregnant unexpectedly, We managed to get her a job in the Amazon mines. We laughingly refer to it as an Amazonbortion. It was our only legal option at the time."
+      },
+      {
+        "by": "lurquer",
+        "text": "[flagged]"
+      },
+      {
+        "by": "iugtmkbdfil834",
+        "text": "I will admit that it makes me question what kinda of selection bias exists for managers there if they feel comfortable doing that. I don't think I have ever asked anyone to do something that is likely going to result in pain edit: and very avoidable suffering."
+      },
+      {
+        "by": "thinkybrewster",
+        "text": "[dead]"
+      },
+      {
+        "by": "cmiles8",
+        "text": "Is anyone surprised? Amazon doesn’t exactly have the best reputation for ethics and quality when it comes to being an employer."
+      },
+      {
+        "by": "avazhi",
+        "text": "So I guess in its ultimate iteration we’d be presented with the absurdity of a surgeon (who only became a surgeon through affirmative action) committing gross negligence during an operation defending himself by saying that as an affirmative-action surgeon he shouldn’t actually be performing surgeries. I mean, it’s the same logic. If you’re going to force companies to hire or retain certain people, you can’t simultaneously damn those companies from making those certain people work. Now, obviously preggo women shouldn’t be doing manual labour. But if that’s true it must also be the case that companies shouldn’t be forced to hire or retain preggo women to the extent those companies hire workers to perform manual labour. The only part of this that’s inexplicable if the part where certain people try to have one but not the other."
+      },
+      {
+        "by": "specproc",
+        "text": "I've not bought anything from Amazon in years. They're a company for basic people who don't care about anything but their next fix of plastic Chinese crap."
+      },
+      {
+        "by": "listenallyall",
+        "text": "I imagine Amazon could (and probably would choose to) avoid this problem by refusing to hire anyone who could possibly get pregnant. But they would likely get in even more trouble for adopting that policy."
+      },
+      {
+        "by": "NDizzle",
+        "text": "[flagged]"
+      }
+    ]
+  },
+  {
+    "id": 51035762,
+    "title": "I built a live commentator for my kids' table hockey game",
+    "score": 82,
+    "descendants": 13,
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "comments": [
+      {
+        "by": "drop_star",
+        "text": "I need this for my foosball table"
+      },
+      {
+        "by": "schiffern",
+        "text": "But what will we do when AI– THIS. This right here. Thank you, super cool project. More of this please, universe!"
+      },
+      {
+        "by": "BLKNSLVR",
+        "text": "Going back to the archives for this reference, but the thing I loved most about the QPong Quake 2 mod was the hilarious commentary. \"Send him back to the minors, he's not ready for QPong\""
+      },
+      {
+        "by": "humanoidweekly",
+        "text": "[dead]"
+      },
+      {
+        "by": "Growtika",
+        "text": "Such a great idea. With all the different benchmarks and crazy use cases I see for AI and coding lately, making your kids happier is the best one by far. Also love that the app said you lost 0–2 when you actually won 3–2. I can see why your son preferred that version"
+      },
+      {
+        "by": "simedw",
+        "text": "Thanks for sharing, let me know if any questions!"
+      },
+      {
+        "by": "s_u_d_o",
+        "text": "Hey, this is an extremely cool project. I’m really interested in understanding the delay between a realtime event and the commentator's voice, and if you optimized it to mimick an actual commentator’s speed."
+      },
+      {
+        "by": "EGreg",
+        "text": "I right away realized the coolness potential of this :)"
+      },
+      {
+        "by": "learn_more",
+        "text": "Will hobble the kids shit-talking skill development."
+      }
+    ]
+  },
+  {
+    "id": 51043148,
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "score": 80,
+    "descendants": 13,
+    "url": "https://calif.io/research/airdrop",
+    "comments": [
+      {
+        "by": "neverrroot",
+        "text": "Not only iOS vulnerable to such pdf exploits. The combination between the AirDrop exploit and the PDF one is absolutely fatal."
+      },
+      {
+        "by": "cromka",
+        "text": "That PDF viewer exploi, though... why is iOS particularly suspectible to this class of exploits? This happens A LOT. You'd think that they'd put that viewer/lib in a sandbox?"
+      },
+      {
+        "by": "bethekidyouwant",
+        "text": "Neat but this is just an advertisement and a nothing burger"
+      },
+      {
+        "by": "neuralkoi",
+        "text": "If I'm reading this correctly, they're also saying they're holding onto three critical iOS exploits including a sandbox escape? Do we know if they disclosed those to Apple too or are they waiting until a nation state borrows the exploits from them? > Lockdown Mode also helps. With Lockdown Mode on, your phone does not accept a file automatically. It asks you first. But the forged identity still works. The request can look like it comes from your own device or from one of your contacts. Do not accept an AirDrop request that you did not expect. At least it's good to know Lockdown Mode helps out in this scenario."
+      },
+      {
+        "by": "cute_boi",
+        "text": "Another reason why closed source software doesn't prevent bugs."
+      }
+    ]
+  }
+]

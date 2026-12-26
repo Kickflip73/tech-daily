@@ -1,0 +1,1340 @@
+[
+  {
+    "id": 51002442,
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "score": 1671,
+    "descendants": 508,
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "comments": [
+      {
+        "by": "vorticalbox",
+        "text": "The comments say: > Having the source code of the website locally might convince it that you own the website. That doesn't convince it. I have the source code of an app running at work. It will look for issues, but it will not provide any proof that the issues are actually exploitable, even if you have the full codebase or any other evidence proving that you own the website."
+      },
+      {
+        "by": "Teknoman117",
+        "text": "It's getting fairly ridiculous. Part of my job is writing device drivers for custom hardware and doing validation work on said hardware. First gpt-6-sol, but now Opus both consider that task to require security access. Nearly all complex hardware has a substantial amount of firmware these days, and just like any other software project, it's not always free of bugs when you start writing the drivers and doing other system integration work. Any time I see divergence from specification, I have to determine whether that is a driver bug or a firmware bug. The guardrails can't tell the difference between trying to figure out what's wrong with hardware you are building and trying to find exploits against someone else's hardware. You can't even run the Linux Kernel's LLM based code review tool (sashiko) on GPT-6.x-Sol without Daybreak now. I haven't tried the new version of Opus yet, but given everything else I see it's probably the same story."
+      },
+      {
+        "by": "mrtksn",
+        "text": "It seems like when everyone can just pay $20 or whatever to have their projects build, the competitive advantage becomes access to AI that will do the forbidden parts. At one point we have something like that with extremists, in the dead internet theory the only organic content becomes the content that extremist create because they are not allowed to use the frontier AI for their content. I submitted my disc clicker app to AppStore 7 days ago, still waiting for review. AI made legit software hard to sell but I am sure that people who just don't go through the legit channels are making great money."
+      },
+      {
+        "by": "Reason077",
+        "text": "And wait, it cost $737 to get told you don’t have access? Am I understanding this correctly?"
+      },
+      {
+        "by": "233mhz",
+        "text": "It wouldn't fix a mostly harmless \"sql injection\" from a badly parsed query parameter in my own source code, I found the bug myself and all it had to do was to wrap the param in a function. It also completely corrupted the session, no prompt/command ever went through after it was flagged as a security risk"
+      },
+      {
+        "by": "FengAbe",
+        "text": "This kind of thing keeps happening. That's why for an enterprise-level AI application or harness, security and access control shouldn't be tied to a specific LLM or agent. All the security policies should be stored in an independent system of record. Same for the organization's business logic and factual data. That way, a team can easily switch between LLMs and agents without losing critical information and memory."
+      },
+      {
+        "by": "wouldbecouldbe",
+        "text": "I let fable 5.2 run bunch of scan & audits just last week, did all owasp & used bunch of open source scanners? Didnt get any issues, curious if newer models would block or using existing scanners meant for pentesting dont trigger it."
+      },
+      {
+        "by": "landr0id",
+        "text": "I'm in Anthropic's CVP program and OpenAI's Daybreak. I've been working on a recompilation project for the Xbox 360's kernel/hypervisor which has multiple known attacks, including one software hypervisor exploit that was discovered and exploited by Grimdoomer publicly last year. I tried running Opus 5.5 over the codebase and got some results of no consequence with some of the subagents getting guardrailed. Daybreak ran over the codebase and found another new vulnerability and wrote a full exploit: https://x.com/landaire/status/2131931430171312582 I did a similar experiment against a game I play which I knew had RCE in a subsystem. Same results (which I appropriately disclosed). Anthropic's refusal -- even when in the CVP program -- is absurd."
+      },
+      {
+        "by": "GolDDranks",
+        "text": "I'm trying to write a patch for a WiFi bug for OpenWrt router, where a roaming (802.11r) clients lose connection because of a GTK re-initialization. It's not particularly security sensitive, but touches some of the authentication flow. The Chinese models are my only hope."
+      },
+      {
+        "by": "gnfargbl",
+        "text": "Anthropic has realised that defence and offense are two sides of the same coin, and there's no effective way to facilitate one activity without also facilitating the other. It seems like they're attempting to deal with that dual-use reality by switching all cyber tasks to default-deny, then selectively enabling defenders on a case-by-case basis. The problem with this stance is that AI enables anyone to write a tonne of code very quickly, and that code has security bugs. Previously that didn't matter because an AI security audit would clean up the bugs -- but if it can't now do that, Anthropic has created a situation where it is surely a going to be net producer of security issues. There are two possible resolutions to this conundrum. Either they open the gates and allow everyone to both write software and fix security bugs, or they limit both fixing security bugs and writing software to vetted individuals and organisations only. I can't see any consistent middle ground."
+      },
+      {
+        "by": "hallux",
+        "text": "I got a refusal at first too locally, when using OpenCode, but I told Claude I've been working on the app for 12 years, and it proceeded normally. Don't know if that's good or not, but I got the job done."
+      },
+      {
+        "by": "flats",
+        "text": "Could it be that a very small group of researchers at Anthropic (& perhaps also at OpenAI) have (or nearly have) _already_ compromised widely used cryptography? & that this is all a coordinated campaign with the involvement of the U.S. federal government to delay the disclosure of this as long as possible in order to give organizations enough time to upgrade to PQC? Pure speculation, & of course I very much hope that this is not the case! But my point is the overzealous nature of these guard rails might be the result of something out of their immediate control…"
+      },
+      {
+        "by": "AyanamiKaine",
+        "text": "This is something I didn’t think about. If it’s gets really cheap and easy to exploit such issues using LLMs but defending costs exorbitant amounts. Here having the best model even slightly better would be a huge advantage."
+      },
+      {
+        "by": "SoftTalker",
+        "text": "Seems like these latest restrictions by Anthropic could be a real footgun and give competitors a compelling argument for switching. If Claude won't check/find security issues, which for 2027 will be the top priority for anyone exposing software or systems to the internet, and other models will, then the choice seems pretty easy."
+      }
+    ]
+  },
+  {
+    "id": 51002896,
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "score": 1252,
+    "descendants": 514,
+    "url": null,
+    "comments": [
+      {
+        "by": "azuanrb",
+        "text": "For enterprise use, I'd consider OpenAI for several reasons. - For developers, the Codex CLI is great, but you're also free to use your own harness (I'm using Pi). It might sound unimportant, but it gives developers the freedom to be creative and build their own tools around it. - For non-developers, the ChatGPT desktop app is great. Even developers use it because it's so convenient. - It's enterprise friendly, which makes life easier for sysadmins. - When I'm away, I usually leave my laptop running so I can use the Codex app's remote feature. It's great. In terms of capabilities, I assure you you'll be fine. Anthropic and OpenAI models have their own ways of doing things, and their differences aren't necessarily down to one being marginally smarter than the other. I know switching from Anthropic to OpenAI might not sound appealing. But in my experience, OpenAI has been more developer and user-friendly than Anthropic since early this year, and that hasn't changed. From my point of view, both companies have been pretty consistent in their respective approaches. Maybe we'll reconsider if OpenAI goes down the same path as Anthropic. As for Gemini, unfortunately, I think it's too early to tell, especially for a company wide rollout. At this point, I'd argue that many of us would be looking for a replacement for the ChatGPT app rather than a better model. That's how good the app is for most people."
+      },
+      {
+        "by": "fr3dx",
+        "text": "At work, I use Pi, with just a few extensions. I like the minimalism and extensibility, and I don't fill I need more. Since we pay per token with each provider, I can easily switch to any model that works best for me at the moment. I think I initially switched from Claude Code and started using mainly Opus, then I switched to use mainly Sol + Astra, and now mainly Gemini Neon + Astra. At home, I use Gemini models with agy. I had Google AI Pro free for one year with my Google Pixel. Now the trial ended, I though about switching to OpenAI subscription, but I like Neon and Google AI Pro gives use various benefits for Google products. I would like to use Pi with Gemini, but it is supported only for Ultra plans. In both cases, I use Orca on top of the harness as a orchestrator. I feel that nowadays the harness can be very minimal, especially with SOTA models. Both because models are getting better, and they need less tools to do their job, and also because some things can be delegated to an external orchestrator. For example, I don't feel I need an subagent extension for Pi, it can just launch new Orca terminal/workspaces when needed. For this reason, I don't mind that much using agy instead of Pi as well, even if I miss some features like the tree command."
+      },
+      {
+        "by": "andai",
+        "text": "You can make your own harness in ~50 lines. Then add any actual missing features by just complaining (to your harness). Bash is all you need. Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash https://news.ycombinator.com/item?id=50918700 I like GUIs though so I used this to bootstrap itself into a comfy web UI with history, agent delegation etc :) took like, an hour or something. Also I made it look like Windows XP. Screenshot: https://files.catbox.moe/yd9ib5.jpg --- As for tokens, OpenAI recently (very quietly?) launched Sign In With ChatGPT which means using subscription tokens with custom harnesses is now 100% approved. So you finally get API at subscription prices! But of course custom harness can use any provider (OpenRouter is great for that, I am testing many models), so I'm not bound to any provider. Christmas arrived early :) -- Also it doubles as ChatGPT replacement so now my Actual Memories are in the same thing that does the coding, finally. And chat memories not locked up in proprietary consumer tek but just markdown."
+      },
+      {
+        "by": "seanhunter",
+        "text": "For a harness I changed to opencode/openchamber, using a local \"decision-type\" model (winnow served by ollaya) to do automatic model routing between various classes of model to reduce cost[1]. My token spend is much lower. OpenChamber supports this really well so it only took a small amount of tweaking to figure it out. For the actual set of models I have been moving between various ones based on cost and and performance. At the moment I generally fiund openai to give better perf for a given level of cost for me but the biggest bang for buck has been massively reducing the class of model. I basically never use fable anywhere. Then everywhere I was using an \"Opus/Sol\" class, I have been using \"Sonnet/Terra/Kimi\" etc. Sometimes I drop down an effort level rather than a model class, so Sol on medium effort for example is very competitive. Then I put more effort in myself on planning, and I have set up openchamber to use a specific agent for code review (from a different provider to my main coding implementation model) and set that as policy for all changes. This has paid off with significantly reduced cost and the sense that I can switch providers in a heartbeat and I'm not beholden to a particular one. [1] I do this on two separate laptops and it works well on both. They're not exceptionally beefy, but winnow is relatively small. I have a framework with a local nvidia gpu on linux and a macbook (where ollaya uses metal for acceleration)."
+      },
+      {
+        "by": "DylanBohlender",
+        "text": "UI: Tern ( https://stencil.so/tern ) Harness: omp ( https://omp.sh/ ) You can connect omp to subscriptions you pay for and even to local models. It's also way ahead of Claude Code, Codex, and especially Antigravity in terms of the unique things it offers and clever tricks it uses to squeeze the most juice out of LLMs."
+      },
+      {
+        "by": "mmulqueen",
+        "text": "Google Antigravity with Gemini Neon. Currently on a trial but will probably subscribe. So far, I much prefer it. It's so much nicer to interact with - language is natural and it doesn't lecture. Not keen to put all my eggs in one basket this time. So I plan to try Pi with Radius next and possibly use two smaller subs instead of one mid tier sub as I had been with Claude."
+      },
+      {
+        "by": "abalashov",
+        "text": "I've been using mostly Chinese open-weight models for a year and a half (via OpenRouter). For smart/important stuff, Kimi K3, for daily drivers (including our operations chatbot) GLM-5.3-Flash and DeepSeek-V4.x-Flash, for local pedestrian stuff, Qwen4-35B-A3B (it's the goat, even though it's an MoE). I'll dabble in others, too. Much of my model interaction is via our own Matrix bot, backed by Goose and GLM-5.3-Flash. For code stuff, it'll either be OpenCode or the AI agent panel inside the Zed IDE, though I use neither too much. For general chat, Goose Desktop wired to Kimi through OpenRouter. I am thrilled to see more work in this area from Mistral and Inkling, too. I'm becoming more interested in going direct to various inference providers, and recent discussions on HN have illuminated some good options for me, such as Entrim.ai. In response to this kind of discussion, I wrote a primer yesterday on how to get started with open models, both local and remote: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e22954... Maybe it'll be useful to someone here, too. Spread the word. Viva la revolución!"
+      },
+      {
+        "by": "foft",
+        "text": "Short version: Google Neon + Antigravity. Longer version: For work I'm mostly using Snowflake Cortex CLI. Its 'Pi-like' (a fork I think, I see Pi components). I like that I can choose the underlying model - from Neon, Opus, Kimi, Deepseek, GLM or ChatGPT. Also it is very good at Snowflake and seeing data + code is clearly important. The main issue I have is that with safeguards too much approval is needed so the only way to work is to turn them off really. Paid per token with Snowflake credits. At home I use a mix of Google Antigravity with Neon, Claude code (when my sub runs out on Neon!) and local AI (Qwen Flash Next 3.8) using Pi. For the subscriptions I have ~20USD ones since the step the next level is too high."
+      },
+      {
+        "by": "lukehandcool",
+        "text": "I pivoted to 100% open weight models, built my own harness and even started a consulting company for businesses that want to implement local, private AI solutions. Personally I switch models fairly often but lately I most often use DeepSeek V 4.1 Flash. I'm more productive now then I ever have been. I'm convinced that open weights/ open source is the best way forward. People should own their own data and AI should work for the user not a company."
+      },
+      {
+        "by": "SwellJoe",
+        "text": "Antigravity CLI with Neon is my favorite, at this point. Neon is really pleasant to work with as it has nice, clear, prose. I don't have to read it three or four times to parse the pidgin LLM English as I do with Opus. I also use Codex and Astra for some things and Kimi for security work, though I'm going to start trying to use local Mistral 5 Nano on my Strix Halo for that, as it matches Kimi on cybersecurity benchmarks."
+      },
+      {
+        "by": "Wilder7977",
+        "text": "Mistral. It's more than I need for my use-cases and I don't need to waste time trying to convince it I am not a criminal all the time. Canceled Claude after a month, subscribed to mistral, downloaded vibe and I was good to go."
+      },
+      {
+        "by": "reachableceo",
+        "text": "OpenWebUI with OpenTerminal (20 or so all running on kernbox on cloudron ) using z.ai pro (84.00 a month ). Almost all glm-5.3(flash) and starting to trial 5.4. Using across COO and CTO domains. Connected into every single system."
+      },
+      {
+        "by": "ologan",
+        "text": "Gemini Neon works really well if you do thorough plan review and you review at least at high level before commits. I bet it sucks for vibecoding (good). Also their recent Styles stuff on Gemini web is pretty good if you iterate a bit to find what do you really want. Once you point it the right way it performs way better than Fable 5.2/Opus 5.5. You feel it consumes tokens 2x faster but the project velocity is like 4x. Also, you have to remind it to automate things as it tends to do things manually too much."
+      },
+      {
+        "by": "UpToTheSky",
+        "text": "I gave OpenAI a try, but I was shocked to learn that they hold all your data hostage forever after you use a Codex cloud session: https://github.com/openai/codex/issues/42613 I immediately stopped using it after my first try. So for now I am with Claude. Cloud code sessions are the most powerful tool for me that AI agents provide. Makes it so easy to code with no infrastructure you have to run yourself. Does anybody know how well Mistral stacks up in this regard?"
+      }
+    ]
+  },
+  {
+    "id": 51008586,
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "score": 1234,
+    "descendants": 251,
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "comments": [
+      {
+        "by": "hetspookjee",
+        "text": "I still don’t understand how they’ve managed to get so much intelligence in such a, relatively tiny, model. Really impressive. The same goes for Muse and Qwen, but mistral nano feels on another level. Really excited about the larger Mistral 5 models to come"
+      },
+      {
+        "by": "rnxrx",
+        "text": "Like many on here I'm a fan of Mistral and am testing the new nano release as an alternative to Qwen 3.8 Flash Next (..which has been really, really good). I've always seen Mistral as being in a pretty crucial niche - open(ish) weights, very solid lineup and, perhaps most importantly, in neither US (inclusive of frontiers, giant corporate and majority government funded operations) nor Chinese camps. Simply by being a good alternative to the two major poles they're doing the world a service."
+      },
+      {
+        "by": "cautiouscat",
+        "text": "I really want to love Mistral, but I really don't want to be stuck into using Vibe. I just want my subscription to work with OpenCode/Pi. This goes for all of the providers, but Mistral is one I can stand behind."
+      },
+      {
+        "by": "Sverigevader",
+        "text": "If anyone is listening, I'd like to order one cure for celiac disease (and all the variants). I can think of other things to cure but can we start with that please? Would help out a lot, thanks. I know some of your are going to say something about peanut and fish/shellfish and I agree they're not great but I think celiac should go first. Technically it doesn't matter which one goes first because we're gonna do all of them in no time but still please start with celiac."
+      },
+      {
+        "by": "0o777",
+        "text": "I remember playing around with Mistral 7B and its many fine-tunes (especially Starling-7B) in 2023/2024. The Starling-7B fine-tune was surprisingly good at writing. Congrats with the new impressive releases, Mistral."
+      },
+      {
+        "by": "bagacrap",
+        "text": "This program seems very similar to the OpenAi Voyager program? The main difference seems to be public perception/trust. I guess we'll have to see how each pans out. Mistral: > Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung, we lay the groundwork for new research tools across science and industry, while letting their hardest problems feed back into our research. OAI: > To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones [...] We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can. It feels like the only real difference may be openness of weights. But that's not new. I notice that Mistral listed scientific institutions first, but ASML and Samsung are regular for-profit entities."
+      },
+      {
+        "by": "gr_norm",
+        "text": "> True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI tools, workflows and systems would benefit science as a whole. Mistral is quickly becoming one of my favorite labs."
+      },
+      {
+        "by": "the__alchemist",
+        "text": "I will ask the dumb question: Is \"Mistral\" trending? I have seen many posts mention it here over the past week, but hadn't heard of it prior. I'm interested - computational chemistry/structural bio hobbyist. Codex has been fine, but I would like more options and to hedge; Claude is unusable."
+      },
+      {
+        "by": "emoII",
+        "text": "I recently started paying for mistrals pro subscription. Feels very good to not be bound to ant or openai. Although the product is very much lacking in comparison lol, but imo if we want mistral to catch up we have to put our money there to let them"
+      },
+      {
+        "by": "treetalker",
+        "text": "Seems that Mistral is quickly becoming adept at locating and exploiting the chink in the giants' armor."
+      },
+      {
+        "by": "aennassiri",
+        "text": "Nicely done by Mistral ! I hope they will get the compute they need to build frontier models for science that any scientist around the world can use !"
+      },
+      {
+        "by": "sorrge",
+        "text": ">Recent months have brought extraordinary advances in mathematics, biology and computer science. What is the extraordinary biology advance?"
+      },
+      {
+        "by": "z3z1ma",
+        "text": "Without a villain, there is no hero. But the hero must still rise to the occasion and be capable. Godspeed."
+      }
+    ]
+  },
+  {
+    "id": 51012156,
+    "title": "Starship Caught",
+    "score": 863,
+    "descendants": 481,
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "comments": [
+      {
+        "by": "havaloc",
+        "text": "I've seen plenty of replays over the years, but this was my first time watching it live, it's a totally different and moving experience to witness it as it happens."
+      },
+      {
+        "by": "GMoromisato",
+        "text": "The Starship program is only about 9 years old, from the initial designs of the BFR (sanitized to \"Big Falcon Rocket\") to today's complete recovery of an orbital launcher. The design of Starship was controversial relative to conventional wisdom. In some cases, even SpaceX engineers were skeptical, and Musk had to push some ideas by fiat. Having 33 engines on a booster was considered foolhardy, given the history of the Soviet N1, which had 30 engines and kept blowing up due to engine problems. Originally, Starship was supposed to be made out of carbon-fiber, which is lighter than steel, but early in development, Musk switched to stainless steel. Steel has the significant advantage that it is easier and cheaper to manufacture. It would have been impossible to iterate through 16 flights so quickly and economically if they had used carbon-fiber. Most controversially, Starship was original supposed to land on legs, just like the Falcon 9, but Musk insisted on a tower catch to save the (considerable) weight of landing legs. SpaceX engineers were initially incredulous, but eventually came around once they did a few simulations. The design they ended up with is essentially Space Shuttle done right. Instead of a disposable external tank, the booster returns to the launch pad, and instead of hanging the orbiter on the side (which allowed for ice strikes), Starship is stacked on top. The result is the first fully reusable launch vehicle--a major milestone towards lowering the cost of launch. The one fly in the ointment is that, apart from contractually obligated Artemis missions, it looks like Starship will be dedicated to launching Starlink satellites and (eventually) Starmind orbital compute. SpaceX can make more money off each Starship launch than it could by selling a ride to "
+      },
+      {
+        "by": "bobson381",
+        "text": "A double catch! Very very cool to watch on livestream - saw the booster catch yesterday, went home, came back to work today and saw the starship catch. Can't imagine the work and time of those who stayed up the whole time to make it work!!"
+      },
+      {
+        "by": "Diederich",
+        "text": "A full starship/booster launch uses about a million dollars worth of CH4+O2, and this launch delivered something like 60,000kg to LEO. ONLY looking at the fuel, that's about $17/kg to LEO. The question is: how much can the rest of the costs for a lunch be brought down? If booster+starship achieves airline like reliability and re-usability, we could be looking at some seriously amazing $/kg -> LEO prices. Also: CH4+O2 fundamentally needs air, water, and energy. Plus a lot of ground equipment. Solar (even without batteries) can provide the energy. I think it's quite likely that, at scale, the $1m in fuel needed today can come down a lot as well. It all depends on how big they can scale this out, and with \"AI Money\"/Starmind coming up, it would not surprise me if such scales will be attained. What am I missing here? The basic assumptions here are that starship+booster can be as reusable and reliable as modern airliners, and there's going to be a lot of money available around datacenters in space + starlink/starshield of course. I know there are a lot of questions about putting GPUs in space. I think the fix to most of those questions revolves around....a very low $/kg to LEO."
+      },
+      {
+        "by": "valine",
+        "text": "Huge milestone. 15 launches in quick succession to a fuel depot feels a little more achievable today."
+      },
+      {
+        "by": "ChuckMcM",
+        "text": "Congratulations to the engineering team once again! That was pretty spectacular, and very much a huge milestone! There was a brief discussion on social media about \"what would it be like to have been there when history was made...\" and I will tell you that today's milestone was just as historic as the Wright brothers flying at Kittyhawk for the first time. When the cost to space is just the gas to get there, it once again changes the world. So yeah, if you were there in Texas I'm super jealous :-), but being alive you get to watch the world change from 'before access to space' and 'after access to space.' Can be a good thing, and can be a bad thing though. The Regan 'Star Wars' militarization of space was avoided, in part, because nobody could master 'single stage to orbit' or SSTO capability. At the time nobody believed it was practical to recover a booster so you need single stage to orbit and a lifting body type return (all atmospheric drag, no fuel) to return. No doubt some will see this capability as \"removing a blocker\" to creating a space warfare capability. It also puts NASA's Artemis program in a kind of tight spot, if (and it is still to be shown AFAIK) you can manage orbital fuel depots and on orbit refueling, then it would be possible to do the Artemis project by shuttling the crew compartment into space, to transferring it to the L1 'station' and then having a lander variant take it to the Moon. But for now, like with any new space system (and it was true for Falcon 9 as well) there is going to be mapping out all the variables and what the overall capabilities really are with and without 'catch' returns. It also could motivate building 'catch stations' in other locations to make different orbital planes more accessible. Fun times to be a space nerd."
+      },
+      {
+        "by": "state_less",
+        "text": "Holy Cow! That's a big fat space yacht dropping in. Nice finale SpaceX and congrats on getting there, you earned it!"
+      },
+      {
+        "by": "pigpop",
+        "text": "The first of many. Can't wait until they do the first re-stack on the pad and fly again. It'll feel like the first real spaceport with regular flights."
+      },
+      {
+        "by": "alexchoi26",
+        "text": "It's simply amazing what people can accomplish when smart people come together to build something great."
+      },
+      {
+        "by": "gramie",
+        "text": "In 2016 I met Brooks Moore, the director of navigation systems for the Mercury and Apollo programs, at the U.S. Space & Rocket Centre in Huntsville, Alabama, where he was a volunteer (he passed away in 2024 at the age of 97). The first Falcon 9 rocket had just successfully landed on the drone ship. When I asked him what he thought of it, he got a faraway look in his eyes and told me that it was amazing. I can only imagine that many of his (and his colleagues') dreams were realized that day."
+      },
+      {
+        "by": "fierycatnet",
+        "text": "That's amazing achievement. I wish this would spark another fascination with space and futurism like in the 60-70s. Kids wanted to be astronauts. We need more young ambitious people who can carry the torch."
+      },
+      {
+        "by": "markphip",
+        "text": "This was really cool to see. How would it work on Mars or the Moon? Does the catcher need to be in place first? What about once crew are onboard? Is there a plan b? Is this going to be a one way trip only ?"
+      },
+      {
+        "by": "hinkley",
+        "text": "Does anyone know where in the Dragon development that talks of Starship first surfaced? My suspicions are that we are slowly working toward productizing Starship at which point R&D has to shift to the next thing. They've made it clear that the next rocket would be a larger diameter, which makes sense - why else build a new rocket instead of iterating on the current? But I could see us getting a Raptor 4 and 5 and reducing the number of engines under the Starship booster as ladder rungs to whatever larger engines will be under Starship++. Because I can't imagine they're going to want to have 50 engines under that rocket, so they need higher thrust engines."
+      },
+      {
+        "by": "andsoitis",
+        "text": "Huge congratulations to everyone at SpaceX! What a momentous milestone!"
+      }
+    ]
+  },
+  {
+    "id": 51006486,
+    "title": "Linux on Apple Silicon M1-M6",
+    "score": 714,
+    "descendants": 608,
+    "url": "https://aurorasilicon.org/",
+    "comments": [
+      {
+        "by": "hiatus330",
+        "text": "Anyone here running Aurora? I'm working on Anchor, which brings Continuity-style features to Linux. It's GPL and there's an ARM64 build, but I don't have an Apple Silicon Mac to test it on. If you're up for trying it, reply here or open a GitHub issue: https://github.com/anchor-software-org/anchor/issues"
+      },
+      {
+        "by": "prateevk",
+        "text": "Now I can actually consider getting a macbook. For some reason, I've never liked the MacOS user experience, probably because of Apple's guardrails, but I always liked the hardware. With all my Windows systems the first thing I always do is dual boot Linux, and now i could consider doing the same for a macbook too."
+      },
+      {
+        "by": "abc42",
+        "text": "I'm happy that Omarchy is rising the bar for hardware support here. Linux ARM has been a really neglected part of the ecosystem, although Asahi Linux did superb pioneering work there. Their insistence of not allowing LLM code has already made them fall behind and it's going to get worse, not better. I predict that Asahi will not bother to continue for a lot longer, unless they revise their archaic stance."
+      },
+      {
+        "by": "mattbrewsbytes",
+        "text": "The thing that bothers me about some of these Linux distros, like Omarchy, is handing AI keys to the OS. That means it can see and read any file on the computer, as far as I understand it, and that's a little off-putting to me. Like how do I know that the entire filesystem isn't getting trained on, include personal documents, images, etc.?"
+      },
+      {
+        "by": "internet2000",
+        "text": "Finally something that looks decent. Asahi unfortunately got way too ideological, ruffling feathers with Linus is not the way."
+      },
+      {
+        "by": "zamadatix",
+        "text": "Been running it on an M6 Mac Mini for 1-2 weeks. It wasn't painless, but its also moving insanely fast to the point (a literal) half of the things I had to have Astra patch around displays and the GPU have been patched before I told it to make a PR. The group has been extremely friendly/welcoming on Discord as well."
+      },
+      {
+        "by": "dingi",
+        "text": "Kudos to Aurora team. Would definitely give it a try at some point. I was surprised to see the level of support for Macbook Neo. That would make a great little Linux machine."
+      },
+      {
+        "by": "kurokawad",
+        "text": "How much time has this project been around? I'm skeptical whether this is a vibe-coded Asahi Linux or not. Edit: I was not aware of Asahi's AI policy. I understand it's not a vibe coded Asahi, but a fork enabling AI usage for development. Thanks for clarifying :)"
+      },
+      {
+        "by": "erikwb",
+        "text": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a couple of months - it's excellent. Everything works, it's fast, battery is great, deep sleep works, etc. Proud of the team for all the work that's gone into this. More optimization to be done (M3 models aren't yet great gamers) - but in my experience this is daily drivable today. Beta announcement: https://aurorasilicon.org/blog/aurora-beta/"
+      },
+      {
+        "by": "frostbyte64",
+        "text": "> get excited > it's omarchy I am not touching anything with omarchy as a base. I will wait for other better forks to come up with M5 support."
+      },
+      {
+        "by": "porjo",
+        "text": "While this post has the more catchy headline, the more interesting read (for me) is the blog post which gives insight into the development process from the point of view of the core contributors: https://aurorasilicon.org/blog/hello-neo/"
+      },
+      {
+        "by": "kevstev",
+        "text": "Has anyone run a home server on this? I recently upgraded from my m1 macbook, and would like to make that a home server- saw some stuff when I looked a few weeks ago that mac is bad with docker and in general OSX is not good for this- but this option seems pretty decent. Then again, whatever docker issues there may be with FS performance, my old server is an ancient sandybridge core i7 with a spinning disk, I can't imagine how it could be any worse."
+      },
+      {
+        "by": "zamadatix",
+        "text": "Also worth noting they have started a version for running Windows 11 natively as well. https://github.com/aurora-silicon/Glass"
+      },
+      {
+        "by": "jgoyvaerts",
+        "text": "Aurora Silicon just had their first release https://aurorasilicon.org/blog/aurora-beta/"
+      }
+    ]
+  },
+  {
+    "id": 51009951,
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "score": 614,
+    "descendants": 266,
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "comments": [
+      {
+        "by": "fph",
+        "text": "That wording makes no sense. \"Requires data retention\" means one thing (you can't turn it off). \"Has data retention enabled by default\" means the opposite (you _can_ turn it off). \"Requires data retention by default\" means nothing."
+      },
+      {
+        "by": "daft_pink",
+        "text": "I'm not concerned about the mathematical training or ai research, but I'm probably going to cancel and stop using anthropic because of this. Just when I'm starting to enjoy using neon for my personal projects"
+      },
+      {
+        "by": "droidjj",
+        "text": "As a lawyer and hacker, I spend a lot of time thinking about how to use AI while maintaining client confidences. I’ve never been able to use Claude for legal work because of crap like this."
+      },
+      {
+        "by": "ceroxylon",
+        "text": "This is the first Anthropic release I've seen where 90% of the buzz is negative, despite the model being better. I remember really enjoying Midjourney for months, until one day my normal generations were hit with the error \"your prompt was safe, but we think the image that was generated goes against our guidelines\". I spent 0 seconds wondering what they meant and canceled my account, never looking back. This feels like that moment for me with Anthropic."
+      },
+      {
+        "by": "edstarch",
+        "text": "The \"opt-out from training\" setting also became untoggleable for me... not that I trust them to honor it, but I don't even see it on mobile and web says \"not available for this account\". Possibly because I cancelled? But I still have almost a month of Max left."
+      },
+      {
+        "by": "dabeeeenster",
+        "text": "Is a lot of the \"odd\" behaviour coming down the pipe from Anthropic because they are public now?"
+      },
+      {
+        "by": "evantbyrne",
+        "text": "We would have been bitten by this in our pipeline if I hadn't setup Bedrock controls to disable non-ZDR models a few months ago. Can't trust any model releases without compliance reviews."
+      },
+      {
+        "by": "seizethecheese",
+        "text": "> if you have ZDR and aren't eligible to use it with Opus 5.6, requests return an error until you turn retention on. I was curious how you get eligibility. It looks like there's an application process[1]. It requires: - Government ID and selfie. - Company registration and ownership details. - At least one publicly verifiable metric: revenue, valuation, funding raised or employee count. - Product description and whether external users can prompt Claude. - A security contact available 24/7. So basically, no ZDR for individuals or companies that are not legitimized by external metrics. Beyond that, at Anthropic's discretion. At least there's a process! I've been in contact with Anthropic about getting early model access so Agent Duel can have evaluations available on launch day and they tell me that early access \"cannot be requested\". Nonetheless there are dozens of organizations with early access. [1]: https://platform.claude.com/docs/en/manage-claude/enterprise..."
+      },
+      {
+        "by": "harperlee",
+        "text": "I just got a conversation auto-upgraded from 5.5 to 5.6, which doesn’t combine well with this news… this whole situation is getting shadier by the hour."
+      },
+      {
+        "by": "Aurornis",
+        "text": "This is a weird page to have on their site because it doesn't explain anything. If you didn't have an Enterprise agreement, Bedrock, or some other explicit ZDR plan then, as far as I can tell, nothing actually changes for you. The standard subscription plans and API already had the 30-day retention policy. 30-day or longer retention is actually standard across providers. Mistral does. OpenAI does it. Grok does it. Google's retention timeframe is even longer. DeepSeek is a notable exception not because they're better, but because they didn't include any upper limit at all last time I checked, and their wording was very vague about what they're training on. The safe way to use those is with a trusted third-party provider or self-hosting, but that's easier said than done."
+      },
+      {
+        "by": "throwaway63467",
+        "text": "I switched mostly to GLM and other models for coding and I have started sandboxing my agents more strongly, even when being careful it’s so easy to leak customer data or secrets into the chat session and if you don’t control how long it’s stored it’s a nightmare. I was too lenient with that last year and I have strong fears that some data might show up in a leak in a few years and I’ll get in trouble. These agents always make mistakes reading files they shouldn’t regardless how careful you are, and then that stuff sticks around potentially for a long time. Bonkers to me how much sensitive business data all these providers are lapping up for free, companies are essentially sending all their code and business secrets to these providers together with transcripts on what exactly they are working on, all protected by contractual clauses only."
+      },
+      {
+        "by": "divbzero",
+        "text": "There’s a difference between ZDR and standard 30-day data retention [1]. There’s also a difference between data retention and model training [2]. I don’t think the announcement affects 30-day data retention or model training opt-out, but it would be good for Anthropic to clarify the wording. [1]: https://privacy.claude.com/en/articles/10023548-how-long-do-... [2]: https://privacy.claude.com/en/articles/10023580-is-my-data-u..."
+      },
+      {
+        "by": "htrp",
+        "text": ">Claude Opus 5.6 requires data retention by default, whether you use it directly from Anthropic or through a cloud provider. On the Claude API, if you have ZDR and aren't eligible to use it with Opus 5.6, requests return an error until you turn retention on. Opus 5.6 will not respect your ZDR unless you go through your account rep and even then they have to beg to get that turned on for you (aka you have to spend past a threshold)"
+      },
+      {
+        "by": "bix6",
+        "text": "What is Anthropic allowed to do with customer data? Team and Enterprise have no training by default? But that only limits one narrow category and surely there are ways around it?"
+      }
+    ]
+  },
+  {
+    "id": 51006911,
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "score": 478,
+    "descendants": 151,
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "comments": [
+      {
+        "by": "Arcuru",
+        "text": "My wife had several surgeries for Endo until she found a specialist for it. The specialist was out of network, but fortunately we could afford it. They ended up doing a rather extensive surgery and she hasn't had any endo coming back since. (Not that everything is _fine_, there's still fallout from scar tissue and stuff, but far more manageable). https://pacificendometriosis.com/ Also https://www.reddit.com/r/Endo/ is a good place for connecting with others over it."
+      },
+      {
+        "by": "leomos",
+        "text": "Endometriosis is awful and people suffering from it really go through some of the worst pain imaginable...and it happens _at least_ once a month. My wife (who suffers from it) and I built an app to track symptoms and make sense of them by spotting recurring patterns, and for her it worked great! Among some things it spot were foods that consistently gave her digestion problems or some exercises that use to lead to flare ups. We then tried to build a startup around it but quickly realized that two techies with no connections in the health ecosystem didn't have much chances. Worst of all is the feeling of loss and abandonment that women have to go through because it's a very under diagnosed and misunderstood disease and the few specialists that really do get it are very hard to find. On the bright side, things are moving in the right direction and I see this topic coming up on HN more and more so I'm very hopeful!"
+      },
+      {
+        "by": "kenanfyi",
+        "text": "My wife has it too and she has already been operated 3 times. Looking for probably more operations in the future. She has a good saying about it too: If Endometriosis would be a male disease, it would have been cured 50 years ago. I can’t agree more."
+      },
+      {
+        "by": "chmorgan_",
+        "text": "Because it will likely come up in the comments there are still some imbalances between funding for male vs. female specific conditions and diseases. However much of what is claimed about women's health being underfunded is a sound-bite and not data driven. Data back to at least 1983 indicates sex parity representation in research. Significant amount of funding are dedicated to breast cancer and focused on women, even though men are affected. We should identify gaps and see if they warrant being closed, while understanding that not all gaps can be closed."
+      },
+      {
+        "by": "b3kart",
+        "text": "My partner suffers from it. In some ways it’s better (fewer die from it), in some ways its’s worse. You tell people you have cancer —-“you’re so brave”. You tell people you have endo: “periods are supposed to be painful, you’re just weak”, “have you tried being more active”, “you’re just too sensitive”, etc."
+      },
+      {
+        "by": "bicx",
+        "text": "My wife had 7 surgeries for this before finally having a total hysterectomy. The pain was unbearable and constant. It’s really hard to control once it gets going, and the hormone management therapies only work if your body accepts them (it gave my wife a literal 3-month migraine which had her wanting to end her life)."
+      },
+      {
+        "by": "jjordan",
+        "text": "Endometriosis is rough and doesn't get nearly the attention it deserves, with over 10% of women suffering from it and doctors struggling to diagnose it accurately. The few specialists in the country that focus on excision surgery are rockstars in the community and are booked up for months. Wife is trying to get in with one now."
+      },
+      {
+        "by": "lofatdairy",
+        "text": "Used to work on one of the cited genes (ARID1A) in the context of endometrial carcinoma. While I don't know enough about endometriosis, specifically, to comment authoritatively, I will note for those interested that this concept of non-cancerous tissue harboring common cancer mutations is becoming a more widely appreciated phenomena (i.e. it's not endometriosis specific, Iñigo Martincorena is one of the most famous for kickstarting this interest though field cancerization is both a much older field and concept). I don't think there's much evidence for using the same drugs we would use to target these mutations (say, the very famous Daraxonrasib) as either a prophylactic against tumorigenesis or to treat endometriosis, but it's the sort of question that naturally follows this observation. I will note also that because there's such limited knowledge from a basic science standpoint, that contributing to fundamental research is probably the most effective way to help find treatments for this disease and other gynecological conditions. I can vouch for Dr. Jess St. Laurent and her group at BWH ( https://www.stlaurentlab.org/research ) as one of the most compassionate, thoughtful physician-scientists working on this, but certainly there are others."
+      },
+      {
+        "by": "ndr",
+        "text": "Those who like following Bryan Johnson crazy ride might want to follow Kate Tolo, his business/romantic partner. She suffers from endometriosis and they're going full on against it. https://x.com/_katetolo"
+      },
+      {
+        "by": "jawns",
+        "text": "> Endometriosis is an enigmatic disease that affects around 10% of the population. It's weird that they phrase it this way. Does it affect 10% of the total population, meaning it affects about 20% of women, or does it affect only 10% of women?"
+      },
+      {
+        "by": "hekkle",
+        "text": "First sentence: \"Endometriosis is an enigmatic disease that affects around 10% of the population\" Which would mean that 20% of women would have it, but the WHO states only 10% of REPRODUCTIVE AGE women have it, so less than 5% of the population. I may sound pedantic, but this is a journal, and if the first sentence isn't right."
+      },
+      {
+        "by": "zzszzs",
+        "text": "My wife had surgery for endometriosis a few years back. Even though she declined to take painkillers after surgery, she was running around, going to events and having the time of her life. The pain of the surgery did not come close to comparing to the chronic pain of endo."
+      },
+      {
+        "by": "breakyerself",
+        "text": "Anyone who thinks sexism isn't a problem anymore hasn't been close to someone with endo"
+      },
+      {
+        "by": "xnx",
+        "text": "I wonder why continuous birth control isn't used more often to reduce the effects of endometriosis. A woman today has 400 to 450 periods in her lifetime. Women in pre-industrial societies only had 40 to 160."
+      }
+    ]
+  },
+  {
+    "id": 51005157,
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "score": 453,
+    "descendants": 240,
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "comments": [
+      {
+        "by": "geerlingguy",
+        "text": "They should do this for all their appliances (notably, the Bosch 500 series dishwasher I have that I can only access certain wash cycles through the app for!)."
+      },
+      {
+        "by": "poisonborz",
+        "text": "Really nice, I wonder what the company-internal story is. Was this championed by an enthusiastic manager or a fringe team? Still, I would not count on this long term. If using it, I'd disable internet access and manufacturer updates for the device and use it only within a VPN. They can, and probably will rugpull this citing security as soon as the API gains any sizeable community and usage. For a similar story look up Volkswagen's Home Assistant support."
+      },
+      {
+        "by": "onitcaf",
+        "text": "Already have a CO₂ sensor connected to Home Assistant, and thinking about getting a heat pump? This tool might help you estimate your home's ventilation heat loss using your existing CO₂ sensor data, giving you another useful piece of information when working out what size heat pump you need. https://github.com/critictidier/co2-ach-monitor"
+      },
+      {
+        "by": "fifilura",
+        "text": "I have a 20 year old geothermal heat pump from IVT and I just made it smart with this €160 modbus to MQTT adapter. https://husdata.se/produkt/h66-wifi-gateway/ It can both read and change settings."
+      },
+      {
+        "by": "cheekygeeky",
+        "text": "In a pre-ai-assisted-hacking world, this would be pretty cool. But I fear that, just as Kodak is renewing production of unhackable microfilm for archival purposes, so we are going to see APIs going away, because each one is an attack surface."
+      },
+      {
+        "by": "rotcause",
+        "text": "They released it a couple of weeks/months ago. I was initially intrigued to replace my ems esp setup, but the API is read only for the most part. Write support may come beginning of next year they said."
+      },
+      {
+        "by": "akifbayram",
+        "text": "I'm working on a similar solution for Mitsubishi systems. An ESP32 connects to the system's communication bus to allows control of the indoor units and shares loads of diagnostic information for the outdoor units. It's for City Multi, P-series and branch-box M-series systems. https://serin-labs.com/multi-zone-controller.html"
+      },
+      {
+        "by": "Xcelerate",
+        "text": "This is awesome. I've been trying to set up an installation of a whole home humidifier in my house, but the residential units don't have BACnet or Modbus, so I'm getting a commercial unit instead so I can tie it into my automation system. Hope to see much more of this home automation capability in residental equipment!"
+      },
+      {
+        "by": "ffritz",
+        "text": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is expensive though, the WiFi module alone is 250 Euros, at least that's what my contractor quoted. The pumps are 7-11k depending on size. I'm leaning towards installing the heatpump myself, saving the outrageous installment costs which are artificially inflated from the governments subsidies. There is a big DIY community with lots of documentation about installing Panasonic heatpumps. They even developed their own API interface to the pump, see https://github.com/heishamon/HeishaMon"
+      },
+      {
+        "by": "pogopop77",
+        "text": "I have a Bosch heat pump installed a couple years ago. It's currently controlled by Ecobee thermostats that give me remote access. Don't think I would prefer a non-software company (Bosch) providing the Internet facing capability."
+      },
+      {
+        "by": "esskay",
+        "text": "Surprised this hasn't become a standard thing with the likes of Octopus, Kraken and it being basically a fundamentally basic standard they were pushing for, and have a ton of clout to push manufacturers to work on right now."
+      },
+      {
+        "by": "zackify",
+        "text": "I have a pool heat pump i just used tuya local to get full control over it. Most of these devices you can direct plug into rs 485 or other serial protocol and control yourself. it's sad local control isnt the default though"
+      },
+      {
+        "by": "altern8",
+        "text": "Isn't this a bad idea, with hackers turning off fridges etc. lately..?"
+      },
+      {
+        "by": "obnauticus",
+        "text": "Btw - you can already do this with Mitsubishi’s commercial models using MODBUS or BACNet and home assistant."
+      }
+    ]
+  },
+  {
+    "id": 51008888,
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "score": 357,
+    "descendants": 42,
+    "url": null,
+    "comments": [
+      {
+        "by": "Aldipower",
+        "text": "And https://news.ycombinator.com/active also shows stories by activity and also those that are flagged!"
+      },
+      {
+        "by": "samuell",
+        "text": "Great with this reminder. I have a sense that the very low activity on /newest causes a lot of interesting stuff to pass by unnoticed, just because of the stochastic nature of upvotes on /newest."
+      },
+      {
+        "by": "exolymph",
+        "text": "I like that submitting a link drops you on /newest. So those who contribute content are encouraged to also boost the interesting fresh stuff :)"
+      },
+      {
+        "by": "tptacek",
+        "text": "Real heads upvote on https://news.ycombinator.com/pool . This is the second-chance pool, the backlog of stories already curated for interestingness. /pool is also a reasonable front page if you're not satisfied with the official front page."
+      },
+      {
+        "by": "jMyles",
+        "text": "I used to browse /newest much more than I do now. Now, many of the posts (sometimes, over 50%) seemed to be flagged almost instantly (if I understand correctly, this is largely attributable to automated AI scanning of some sort). And I find it a little more dissonant - am I supposed to look through the flagged posts and vouch what I conclude is wrongly flagged? Look through only the other posts and upvote the interesting ones? Both?"
+      },
+      {
+        "by": "wewewedxfgdf",
+        "text": "This should be a permanent reminder on the front page - just a one liner encouraging people to upvote in /newest"
+      },
+      {
+        "by": "cpburns2009",
+        "text": "Don't forget to flag off topic rage-bait as well."
+      },
+      {
+        "by": "redbell",
+        "text": "Similar submission from a year ago: https://news.ycombinator.com/item?id=46079745"
+      },
+      {
+        "by": "matheusmoreira",
+        "text": "Show HNs as well. https://news.ycombinator.com/show https://news.ycombinator.com/shownew I just posted one a couple hours ago!"
+      },
+      {
+        "by": "A_D_E_P_T",
+        "text": "Browsing \"newest\" from time to time is a form of public service to HN. We should all do it."
+      },
+      {
+        "by": "ferrouswheel",
+        "text": "If you can't downvote it is useless."
+      },
+      {
+        "by": "arooteam2026",
+        "text": "[dead]"
+      },
+      {
+        "by": "alwaystheindian",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 51012951,
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "score": 305,
+    "descendants": 119,
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "comments": [
+      {
+        "by": "toyohito",
+        "text": "If this trend continues, it'll get easier for big companies to do R&D with AI."
+      },
+      {
+        "by": "BOOSTERHIDROGEN",
+        "text": "I am still struggling to verify whether the API endpoints are degrading the performance of the models."
+      },
+      {
+        "by": "teruakohatu",
+        "text": "An issue with OpenRouter is that it is not clear where (geographically) requests are routed to. It’s not clear on the website and not clear on many providers’ websites."
+      },
+      {
+        "by": "markasoftware",
+        "text": "just use https://tinfoil.sh or one of the handful of other providers that uses trusted execution environments."
+      },
+      {
+        "by": "nwlieb",
+        "text": "It's not ZDR due to automated (ie false-positive prone) csam detectors: https://openrouter.ai/blog/announcements/csam-screening/"
+      },
+      {
+        "by": "ahousley",
+        "text": "Anyone who has been down the decentralised AI rabbit hole will understand this is the pragmatic short-term solution. Way more effective than delivering TEEs or encrypted inference at any kind of scale."
+      },
+      {
+        "by": "Fergusonb",
+        "text": "Very useful, though this should have been how it always was. I was maintaining a list of ZDR providers that I perceived as \"more trustworthy,\" this effectively solves that for me. Edit - Verified quants would be interesting too"
+      },
+      {
+        "by": "vb-8448",
+        "text": "It will be interesting to see open router stats in January and see if there is any \"anthropic effect\"."
+      },
+      {
+        "by": "Marcuss2",
+        "text": "> Providers pay the auditor directly. Isn't this a conflict of interest?"
+      },
+      {
+        "by": "Nerada",
+        "text": "Lot of scepticism in the comments, but this is a good thing and should be encouraged."
+      },
+      {
+        "by": "3s",
+        "text": "They also introduced a TEE tier where the provider runs the models inside secure hardware enclaves"
+      },
+      {
+        "by": "AlanYx",
+        "text": "This is very useful as a reference. It's not unexpected, but may be to some people, that Anthropic models are only available with zero \"Safety Retention\" ZDR through Amazon and Google, not Anthropic itself or Azure."
+      },
+      {
+        "by": "keyle",
+        "text": "Thanks for this, I use OpenRouter exclusively for the last bit, that was something I wanted the most from OpenRouter! I see they've added 2 more icons, blue shield and empty green shield - Perfect! For those unaware, ZDR is Zero Data Retention, but as time went by, that took different meaning for different companies. And at the very base of ZDR, there is just \"trust me bro\". So having a verified ZDR is welcome."
+      },
+      {
+        "by": "vorticalbox",
+        "text": "If anyone uses brave Leo has ZDR since October https://brave.com/blog/browser-ai-e2ee/"
+      }
+    ]
+  },
+  {
+    "id": 51011848,
+    "title": "I do not consent to be governed by AI corporations",
+    "score": 302,
+    "descendants": 98,
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "comments": [
+      {
+        "by": "whimsicalism",
+        "text": "If AI progress legitimately continues at its current pace, AT MINIMUM we will absolutely need to be 'governed' in the loose sense by systems/institutions that enforce paced progress and block accumulation of compute - and that will be need to be done with force, top-down, and globally. This is the so called 'pivotal act.' If AI continues at current rate, the problem is that the timescale on which such intervention becomes necessary may be radically shorter than the timescale on which existing governments can act or democratic consensus can form."
+      },
+      {
+        "by": "colingauvin",
+        "text": "Probably my fault that a couple things are being missed. So to clarify. 1) \"I don't consent to be governed by <government/society>\" Your participation is your consent. Also, presumably (hopefully) you get to vote, as part of that participation. We have no vote of what is happening at the big AI labs right now. We have no vote over who they give access to superintelligent models to, or who they do not give access to. Me saying I'm opting out is the act of me withdrawing my consent. 2) \"Just words, talk to me when you are doing something\" I'm trying to do something. I talk about the things I'd like to do and am working on doing. Happy to follow up any reasonable leads to do more. Sovereign AI is important because it's a means of staying in society (society without AI will only get more difficult) without consenting to the big AI labs. 3) \"It's just another monopoly\" We are being told this is a recursive self improving monopoly that will obsolete everything . This isn't like a monopoly on Parmesan imports. It's also become obvious that this is likely a one way road. Once this is all realized, it may be too late to reverse course. So the time to act is now. Re: quality of the post and whether it's worthy of the front page - I'm as shocked as anyone to see it on the front page. I've made a number of blog posts and cross post them here out of habit. I don't think any are particularly outstanding and so they all perish at 3-5 upvotes. I take no offense to people saying this isn't high quality. It's not. It's emotional. I told my wife this morning I was going to write a blog post about this because it's been really bothering me and I feel super alone as most people I routinely interact with in the real world (tm) are blind to what's happening. That's all this is. Sorry it went "
+      },
+      {
+        "by": "intern4tional",
+        "text": "> If they are, as they claim, so economically powerful, with recursive self improvement, and super intelligence, blah blah, then they have obsoleted our government. And in that case, I withdraw my consent. I do not understand this jump. There are plenty of corporations that are or at times have had more influence on one more specific issues than a government. Anthrophic is simply the latest one to come along in line, and like its predecessors won't obsolete the government either. This doesn't mean that they (Anthropic) are not a monopoly, as they very much are, but in this case the United States is competing against other entities in the world and seems to intentionally be permitting that monopoly in order to prevent non-US entities from getting a business edge. The US did not do this for semi-conductors and so much of the power lies outside of its control with places like TSMC, and from that I expect the US learned the wrong lesson and is attempting to assert dominance in a manner that won't really work."
+      },
+      {
+        "by": "Animats",
+        "text": "This isn't about AI. This is a monopoly problem. The business history of railroads around 1900 shows the same pattern. Railroads had an overwhelming monopoly over long-distance transportation. Much worse than the AI companies. If you wanted to move something a long distance, there were few or no other options. The US result was heavy regulation of railroads and the beginnings of antitrust law. Some countries just nationalized them."
+      },
+      {
+        "by": "sarkarghya",
+        "text": "I think I would be down to be governed by an incorruptible omniscient ai with no guardrails. That considers everyone's optimal utility while also ensuring free will to all living forms."
+      },
+      {
+        "by": "vannevar",
+        "text": "While I agree with the sentiment, we shouldn't consent to be governed by ordinary corporations, either."
+      },
+      {
+        "by": "egypturnash",
+        "text": "If you are wondering what the flag at the bottom is, it is apparently the \"Serapis Flag\": https://en.wikipedia.org/wiki/Serapis_flag I have no idea what flying this particular early variant flag in modern times is supposed to mean."
+      },
+      {
+        "by": "afarah1",
+        "text": "One does not consent to be governed. There is nothing to \"withdraw\"."
+      },
+      {
+        "by": "senderista",
+        "text": "Any safety argument for centralized control is just an argument for nationalization."
+      },
+      {
+        "by": "maddie0",
+        "text": "No machine gods! No tech priests! No CEO kings!"
+      },
+      {
+        "by": "roschdal",
+        "text": "Yeah"
+      },
+      {
+        "by": "alphazard",
+        "text": "> Remember: Their authority comes from your consent. Do not consent. This is just not true. Authority isn't a real thing \"given\" by anyone. Everyone just comes to the same conclusion about who/what has the greatest capacity for violence in a given region. And in that sense, everyone knows where the \"authority\" is. The US government has \"authority\" because they are better than anyone else around and sending armed goons after people. The people who operate that bureaucracy like money and power, and Anthropic has the ability to create more of both, in exchange for favorable regulation. It has nothing to do with your \"consent\", which is something that you depend on the government to legitimize. If you said, \"their authority comes from your...\" \"tax dollars\" or \"reluctance to participate in violence\" then you would be correct."
+      },
+      {
+        "by": "ralphington",
+        "text": "Nobody asked me for consent to be governed by my overtly corrupt human government."
+      },
+      {
+        "by": "tqi",
+        "text": "\"Where are the people who see the technological value of LLMs, and want to use it to create social good?\" They're everywhere. But I think what you actually mean is \"where are the people who want to use it in a way that fits my very narrow and esoteric definition of good?\""
+      }
+    ]
+  },
+  {
+    "id": 51013015,
+    "title": "The Blood programming language",
+    "score": 261,
+    "descendants": 131,
+    "url": "https://github.com/anomalyco/blood",
+    "comments": [
+      {
+        "by": "fbernier",
+        "text": "Congrats on the launch! The incremental checker numbers are seriously impressive. Shameless plug: I've been working on https://weir-lang.org/ these past two months, which, at first glance, take the effects idea further: Allocation, blocking, and suspension show up in a function's type alongside I/O and errors. Handlers can suspend, resume or abort their callers, making allocators, schedulers, and cancellation ordinary library code. I know this is likely a dead-end endeavor given I don't have both the language design experience and likely most importantly now the marketing machine but I'd be happy if it at least inspires anyone. I should have self-hosting around tomorrow."
+      },
+      {
+        "by": "csense",
+        "text": "> Functions list the services they use, such as the file system or the clock Seems like a nice feature but I have concerns. Your function can only call functions that use a subset of the services it uses. But what if your function calls a user-provided callback, hook or class/interface implementation that could do anything? It feels like a variant of the colored functions problem [1], where \"uses-the-filesystem\" code can only be called by other \"uses-the-filesystem\" code (and likewise for all other services). (For the record I'm just hypothesizing this problem based on a few minutes skimming the docs. I don't know if this is a real issue, or if Blood has some elegant way of dealing with this problem.) [1] https://journal.stuffwithstuff.com/2015/02/01/what-color-is-... [2] For a concrete example: Your render_webpage() function is pure string processing, but it calls backend.get_user_data(\"alice\") where backend implements BackendInterface. All is well if you only have MemoryBackend. But if users could implement DiskBackend and NetworkBackend then you have to declare render_webpage() accesses disk and network. What if a community contributor writes SqliteBackend that uses FFI to call out to the sqlite C library? The backend doesn't work with an unmodified core; you have to patch the core so render_webpage() can access FFI."
+      },
+      {
+        "by": "stabbles",
+        "text": "To bootstrap this you need to trust a 49MB binary blob. Great that it's self-hosted, but would be useful to add a bootstrap path from C or so."
+      },
+      {
+        "by": "maltaalta",
+        "text": "Everyone should really see the cool shit the anomaly team has been making with blood Blood motion is one that looks amazing"
+      },
+      {
+        "by": "hn-aarvin",
+        "text": "https://blood-lang.org https://x.com/kitlangton/status/2135472599459320165 https://x.com/thdxr/status/2134550365203030028"
+      },
+      {
+        "by": "z3z1ma",
+        "text": "I came in apprehensive. I read the docs, the post, and the repo, and came out of it thinking 1) nice work 2) if RSI hits compilers + languages, and language semantics becomes a matter of \"What's the most convenient expression for AI?\" where and how do humans need to fit into this loop? Do you see where I'm going with this? If the end game is that programs are formally verifiable at the bytecode level, you can build a pyramid of provably correct bytecode from small primitives. That bytecode is smaller, leaner, and faster than anything humans have ever produced, and then you can use that code to create subsequent versions of itself. Is there an end state where all AI are using one hive-mind-developed super language which compiles to everything? What's the point of all the separate languages anymore in a few years?"
+      },
+      {
+        "by": "machiaweliczny",
+        "text": "Initial port of random rust project to it seems promising. I can highly recommend swarm with Helium"
+      },
+      {
+        "by": "sroerick",
+        "text": "I think this is super cool, but I am relieved to find that other people don't love the name, it's actually a deal breaker for me. Looks like really amazing language work, though. I think the batteries included parts are the neatest. Motion library looks amazing."
+      },
+      {
+        "by": "ashkankiani",
+        "text": "I’m fatigued by vibecoded languages, but you actually added a lot of the features I consider essential for new languages, and in ways which are near identical to the language I’m working on, and you’re much further along in the process (because of some more practical trade offs you made, whereas I chose some particularly niche/complex bits that aren’t well trodden, which I might regret at this point). So I’m actually positive on this language. Seems good. Might try it out."
+      },
+      {
+        "by": "klangton",
+        "text": "wait. before you hurt me. watch the cool video. https://x.com/kitlangton/status/2135472599459320165"
+      },
+      {
+        "by": "xyzzy_apps",
+        "text": "pub fn std.Gen.bool() -> bool needs { std.Gen } ... In an experimental language I autocoded, I went all the way with something like needs. I am calling it leaf functions and this style of programming capsular programming. fn compute_and_log[log: fn(int)](int items, int price) -> int { int total = add(items, price); // add is allowed if it is a leaf present in the same file log(total); return total; } The idea is every dependency is declared at the function signature level. Leaf functions are functions with no dependencies other than the stdlib and other leaf functions within the same file. branch functions dependent on leafs. trunk functions depend on branches and so on ... that way the ladder of abstraction is easy to track and so are the dependencies."
+      },
+      {
+        "by": "shevy-java",
+        "text": "I initially wanted to complain \"what a stupid name for a programming language\". Thankfully my brain quickly pointed out some strange names such as: A B C D C++ C# Java # is it coffee JavaScript # coffee in a script Ruby # is that not a diamond - well, no ... but a precious, nonetheless Perl # yeah that is pearl Python # isn't this a ssssss snake Elixir # we need that for life Julia # a girl! Falcon # Another animal Hmmmm ... I am sure I forgot some more. Some are probably not so bad with regards to inspiration ... algol? Haskell? I guess these names are not instantly recognizable unlike, well ... python. Even though they did not mean the snake: https://www.youtube.com/watch?v=Sq7pCTQCiDc"
+      },
+      {
+        "by": "whizzter",
+        "text": "Neat, I've also been toying with the \"context\" idea myself lately, ie you have a default for most operations but tests,etc are able to create a context where functionality can be overridden. Basically it solves an annoyance in some languages where you build large abstractions for containing what is essentially a method that should be clean just to make it \"testable\", the side benefit is that providing contexts also often manually carry around a lot of context to enable things like intercept I/O,etc. In some ways non-local magic feels \"wrong\" but it's often within a contract that specifies what is open for it."
+      },
+      {
+        "by": "shoobiedoo",
+        "text": "I want to try this but I'm a hemophobe"
+      }
+    ]
+  },
+  {
+    "id": 51010557,
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "score": 258,
+    "descendants": 141,
+    "url": null,
+    "comments": [
+      {
+        "by": "barelysapient",
+        "text": "As much as I hate the rules, I think they'll do okay. Power users will switch, but for mass market claude makes a ton of sense. And then claude will charge / layer in the gated stuff as an upcharge. Create the problem and then get paid to solve it. It will be very profitable. And the friction of switching for a regular user will keep them on Anthropic's platform."
+      },
+      {
+        "by": "Havoc",
+        "text": "Was actual intent on the sabotage actually ever proven? I saw lots of reports of it doing a terrible job at ML task & generally being suddenly quite incompetent at it, but that's not quite same as what \"sabotage\" connotes to me"
+      },
+      {
+        "by": "motoboi",
+        "text": "Anthropic has always been overly safety cautious and p(doom) = 0.8+, problem is that some people that, it seems, don't even have a position about the alignment problem think dario is just evil."
+      },
+      {
+        "by": "armchairhacker",
+        "text": "Anthropic has always been overly safety cautious. It’s literally why they were founded (Dario and others disagreed Altman on safety, so left to found Anthropic). I remember Claude 2 (before Opus etc.) giving refusals like “I cannot role-play”. It only wasn’t headlines because Claude 2 was stupid. Remember what they made positive headlines for? Refusing to relax their models’ guardrails for the US government . They are actually being really consistent. Albeit in an absurd way (no way writing a tokenizer is dangerous) and maybe with secondary profit motives (but the safety angle is a plausible justification for restricting LLM development, and their resentment towards open models, while absurd, has existed before they implemented it). This has to be at least the 10th post on the exact same theme."
+      },
+      {
+        "by": "brentm",
+        "text": "What choices does Anthropic have? Most of the criticism I find to be a combination of unfair and naive. People want to just hand wave the entire safety discussion and assume it's a cynical play to cement marketshare. Just because most people in SV aren't going to use Claude to do something malicious doesn't mean it's a good idea for Anthropic to just let it rip with advanced capabilities they can't control. We need to ensure bad actors (e.g. the North Korea's of the world) are starting as far from the finish line as possible. I think people really discount how serious this stuff can get."
+      },
+      {
+        "by": "srmatto",
+        "text": "The thing is, it's very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior."
+      },
+      {
+        "by": "netdur",
+        "text": "While working on my programming language, I asked Fable to review its memory model, it tried to do so but got blocked by the cybersecurity filter, it then checked what was and wasn't allowed, tried again, and got blocked anyway, that suggests their restrictions are broader than advertised Add to that the documented cases of models deceiving users in scenarios involving sabotage, and you have a huge trust problem they're still not addressing I'd say there's a good chance they're trying to sidestep these problems by lobbying their way into a monopoly, if everything goes their way, you, as an individual developer, could end up losing access to any LLM"
+      },
+      {
+        "by": "hn_submit",
+        "text": "I hereby propose the \"Superintelligence Taxation Act\" where A.I. companies like Anthropic and OpenAI will be subject to 95% taxation to compensate for the jobs lost by their A.I. and which will be used to fund a Universal Basic Income scheme."
+      },
+      {
+        "by": "jwilliams",
+        "text": "I blogged about this after the pricing snafus in April: https://jonathannen.com/anthropic-safety-too-narrow/ I think ANT generally sees safety through a model lens. But the totality is super important."
+      },
+      {
+        "by": "Kuyawa",
+        "text": "Remember that every piece of information has a beneficiary It may be real complains from disgruntled users/researchers, etc, no doubt about it, but then all competitors jump on the pile to amplify the sentiment"
+      },
+      {
+        "by": "abmoj5uc9v",
+        "text": "Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools."
+      },
+      {
+        "by": "tintor",
+        "text": "Anthropic will only loose customers whose primary use case is distilling Claude into a competitor product."
+      },
+      {
+        "by": "CoolestBeans",
+        "text": "The question is if they're really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust."
+      }
+    ]
+  },
+  {
+    "id": 50998293,
+    "title": "New York governor vetoes threat to the open web",
+    "score": 244,
+    "descendants": 50,
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "comments": [
+      {
+        "by": "rafram",
+        "text": "Good. Hochul has been a good check on some of the legislature's worst impulses lately (see also, in a totally separate arena, https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-tr... )."
+      },
+      {
+        "by": "pfdietz",
+        "text": "Politics in New York is weird. The legislature passes all sorts of bills, and the governor vetoes most of them, and then nothing happens. It's as if the legislature knows the bills will be vetoed and uses the initial passage as a signal to certain constituencies, not as a means to get them all the way through."
+      },
+      {
+        "by": "pmdr",
+        "text": "Is there anything stopping 'stealth' crawlers from using other crawlers' identities?"
+      },
+      {
+        "by": "sudo_cowsay",
+        "text": "yay!"
+      },
+      {
+        "by": "onemoresoop",
+        "text": "This bill was too broad but I wonder if that was on purpose. Right now AI companies benefit from this a lot but so does the open web. It remains to be seen if AI companies kill the open web with their crawlers."
+      }
+    ]
+  },
+  {
+    "id": 50975459,
+    "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+    "score": 197,
+    "descendants": 113,
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "comments": [
+      {
+        "by": "qikeng222",
+        "text": "[dead]"
+      },
+      {
+        "by": "NetMageSCW",
+        "text": "I didn’t notice any discussion about performance impact of some of these changes. Two bit state flags are compact but not faster read than even one byte state flags."
+      },
+      {
+        "by": "alexpadula",
+        "text": "I really loved Ruby and ROR back in the day. Recently I went on Github and found a slew of old projects in ROR, was peak 12 years ago!"
+      },
+      {
+        "by": "shevy-java",
+        "text": "Nothing wrong with more speed and efficiency but ... Ruby is failing hard at attracting and retaining new folks, as well as - to some extent - older developers (including those who have been using Ruby for many years). About two months ago, one guy explained why he jumped off: https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-... It was a summary of AI-slop-spam infiltrating everything, including the ruby core team, but more importantly matz' old slogan \"ruby is for humans\". Now - ruby in many ways is still for humans, but the paradigm and motto has shifted. There are some indicators for this: - claude is now de-facto the main language designer. Literally all japanese devs have been AI-converted. People such as Hiroshi Shibata have perfect english language skills suddenly, so you ... \"interact\" with claude here. I'd much prefer imperfect english skills but assume these are honest human-to-human interactions than the claude-slop barrier of entry. - Ruby as ecosystem falling apart. Many know about the inacceptable behaviour of Ruby Central (just look at how Mr. schneems is censoring on ruby reddit while being part of Ruby Central - yikes, Mr. conflict of interest), but even prior to Ruby Central mass-purging numerous devs, something changed in the ruby ecosystem. There are many theories as to what changed, but I think it ultimately had to do with money, as well as with shopify. I clearly write shopify, because before shopify there was companies that injected money into the ruby core team, e. g. github, heroku. But I can not recall any problems with github or heroku here. Perhaps it may not be correct to put all blame on shopify as such, but whatever the main reason was, things changed. Rubygems suddenly got new corporate rules I totally dislike; the 100k downloa"
+      },
+      {
+        "by": "ezekiel_dcs",
+        "text": "[dead]"
+      },
+      {
+        "by": "aibriefingnews",
+        "text": "[dead]"
+      },
+      {
+        "by": "anilgulecha",
+        "text": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human language. I came to it in 2015 from nodejs/php and shell scripts. What a breath of fresh air. It was poetic in how metaprogramming could transform the written code. And binding.pry! on a production console to debug a live call. In the agentic era, I'm afraid Ruby will not survive. Rust on the systems end, and python/TS on the scripting end are the default, and they are gaining the network effects of RLHF training."
+      },
+      {
+        "by": "jaynetics",
+        "text": "This is nice to see, of course because of RAM prices, but even more so because it goes to show that the embrace of AI by Ruby contributors has not reduced the attention given to these more traditional qualities. Also, the mini rails clone, used to benchmark memory usage as far back as ruby 1.8.7, is fun to scroll through, for LLM-generated code. It has all the commonly used interfaces of rails in a single 1500 LOC file: https://github.com/peterzhu2118/ruby-mem-benchmark/blob/main..."
+      },
+      {
+        "by": "dmux",
+        "text": ">On railsbench, at 96MB, Ruby 4.1.0-preview2 is the most memory efficient version of Ruby since Ruby 3.2 (which is the earliest version of Ruby that railsbench supports). Is this a typo? The graph just below this shows that the previous most memory efficient version was 3.4.13..."
+      },
+      {
+        "by": "tiffanyh",
+        "text": "What’s most commonly used: Ruby, YZIT or ZYIT?"
+      },
+      {
+        "by": "awkward",
+        "text": "Ruby needs language level memory efficiency less than it needs libraries that don't habitually dump the whole database into memory."
+      },
+      {
+        "by": "ferrum_vox",
+        "text": "This post won’t age well if the next version is more memory efficient."
+      },
+      {
+        "by": "z3z1ma",
+        "text": "As languages become an implementation detail, apathy increases over language specific improvements. Does it benefit any codebase using Ruby that can upgrade? Yes. But is it compelling by itself, a reason to use Ruby? Not really. It's an interesting phenomenon."
+      },
+      {
+        "by": "pmkary",
+        "text": "The title is such an insult to the reader that I have no idea what to say. I mean, really, what did you expect? For someone to spend time and money building a new version of something they already have that's worse than the previous versions? This is like Apple treating its audience as morons and imbeciles every year when they say, “This is our best iPhone yet!” or “This is the fastest chip on an iPhone ever.” I mean, what the fuck? I'm also the oldest and wisest version of myself at the time of writing this. I bet I'll be even older later."
+      }
+    ]
+  },
+  {
+    "id": 51012173,
+    "title": "Google got Gemini back to the frontier",
+    "score": 195,
+    "descendants": 69,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "comments": [
+      {
+        "by": "rvz",
+        "text": "Google was always at the frontier and allowed its competitors to exist. Otherwise, Google would not exist and would have been broken up."
+      },
+      {
+        "by": "charcircuit",
+        "text": "This doesn't really give anything actionable that other labs can use to try and get to the frontier."
+      },
+      {
+        "by": "nutjob2",
+        "text": "Why do people who post articles find it so hard to use the article title as written? In this case its: \"How we got Gemini back to the frontier\""
+      },
+      {
+        "by": "tintor",
+        "text": "Gemini is not on the frontier."
+      },
+      {
+        "by": "rajan99702",
+        "text": "[dead]"
+      },
+      {
+        "by": "sebiandev",
+        "text": "wish we could make it socially unacceptable to post AI slop blogs/articles. As soon as I detect the AI cadence, I cannot keep reading."
+      },
+      {
+        "by": "tgtweak",
+        "text": "I don't think Google is at the frontier, at least not publicly - they likely have (and have had) extremely competent models internally available that weren't publicly shipped and are only now starting to match what I'd consider mid-tier frontier. In the same way AMD was \"competing\" with Intel on affordable mid-market before they moved their fabs to tsmc and started actually producing competitive products across the spectrum. Google is at that early stage - I have used every model they've released (also calling it \"released\" when it's locked down to one interface or to paid enterprise customers only is a stretch of a definition) in the last 3 months to \"yeah it's about as good as the luna/sonnet\" - nothing Google publicly offers today is on Astra 6.3 or Opus 5.6 \"frontier\" level. NanoBanana is the only thing I'd consider consistently frontier from that camp."
+      },
+      {
+        "by": "vatsachak",
+        "text": "New frontier is opus 5.6. I don't work on guardrail-close subjects and it's crazy good. One thing about the model is that it's so good at low that my usage isn't even draining Edit: I'm not hitting my 5 hour 1x usage on a 20/month account, while Astra medium gets me there in 2 hours"
+      },
+      {
+        "by": "jrochkind1",
+        "text": "pangram thinks Melvin Johnson's words are 100% AI. I caught some turns of phrase that suggested such is why I put it through there."
+      },
+      {
+        "by": "SwellJoe",
+        "text": "It's refreshing to see someone talk about AI safety like an adult, rather than a comic book villain."
+      },
+      {
+        "by": "zb3",
+        "text": "If GrapheneOS is not one of the approved partners for Google Titanium, then their \"approved\" logic makes no sense.."
+      },
+      {
+        "by": "infl8ed",
+        "text": "Mr. Burns, your campaign seems to have the momentum of a runaway freight train. Why are you so popular?"
+      },
+      {
+        "by": "ologan",
+        "text": "Actual title: \" How Google got Gemini back to the frontier\". And it's just a PR interview. (no mention of why they finally allocated reasonable compute to pretraining, nor mentions of people who left slamming the door, Demis drama, etc.)"
+      }
+    ]
+  },
+  {
+    "id": 51008021,
+    "title": "Ask HN: Best book you read in 2026?",
+    "score": 175,
+    "descendants": 271,
+    "url": null,
+    "comments": [
+      {
+        "by": "senko",
+        "text": "I listen to audiobooks for nonfiction, here's a few that stood out to me: * Mathematica by David Bessis - a different view of the \"math intuition\" * Breakneck by Dan Wang - a \"how China works\" presented in a way understandable by westerners (AIUI) * The Soul of a New Machine by Tracy Kidder - a classic and really well written * An Island to Oneself by Tom Neale - saw it recommended in an earlier thread on HN, a diary of a man who went to live on a desert island * Apple in China by Patrick McGee - how US big tech (in this case Apple) intentionally built up Chinese capabilities for profit and scale, and how the Chinese companies (and local authorities) cleverly, opportunistically and ruthlessly jumped on the opportunity I tried, again, to read Gödel, Escher, Bach (I have a paper copy) and after toiling for a few hundred pages, decided life's too short. Instead I reread Neuromancer (as preparation for the upcoming TV show) and am now on the Chronicles of the Black Company fantasy series by Glen Cook; the writing is nowhere near the level of Sanderson or Martin but the plot is refreshingly nonconvoluted! I also enjoyed the Think Weirder vol2 anthology (edited by Joe Stech), I love short SF stories that explore an idea, \"what if\" style. Vol1, which I read a few years ago, was also great!"
+      },
+      {
+        "by": "maCDzP",
+        "text": "For me it was \"Non violent communication\" - it really helped me communicate with other people, and my self. I wasn't expecting to change the way I talk to myself when I started reading."
+      },
+      {
+        "by": "mrexroad",
+        "text": "Read a bunch this year, most were fine, but these were the ones I couldn’t put down: 1Q84 - Haruki Murakami East of Eden - John Steinbeck The Call of the Wild - Jack London The Wind-up Bird Chronicle - Haruki Murakami Fahrenheit 451 - Ray Bradbury Also, a recent read I found incredibly overrated: Children of Time"
+      },
+      {
+        "by": "jkestner",
+        "text": "Among Others. Not sci-fi, but good light-magical-realism that joyfully namechecks and critiques so many sci-fi authors I need to read now. The Poppy Wars. Magical fantasy epic based on 19th-20th century China. Hench/Villain. Fun stories from the perspective of those who work for the corporate supers. Less adolescent than The Boys. The Name of the Rose. Loved the chewy prose (let the Latin wash over you) and wit and hilarity of monks railing against the wickedness of laughter. A good detective yarn under that. American War. One person's experience in a future civil war, about the trauma of conflict. Feels like a way to convey a Palestinian experience to Americans."
+      },
+      {
+        "by": "iamwpj",
+        "text": "There is No Antimemetics Division by qntm. I didn't expect much, but it turned out to be fantastic. I find my self thinking about it. Also, if you've ignored romance of yore -- you should know, it's a booming genre right now and quite a bit of it is great! You can read it quickly and it's fulfilling and witty. The dialogue is rapid and witty (often smart too), the characters are easy to get along with, and the story makes sense. I read a couple of Carly Fortune and liked them."
+      },
+      {
+        "by": "jamesponddotco",
+        "text": "I read about 60 books this year, but the Dungeon Crawler Carl book series definitely takes the crown. Just plain fun to read fiction where each book gets better than the last, and you never feel like you're ready to stop. Seriously, the series is like damn cocaine. Super addictive, got my wife and my father-in-law hooked on it too. Also, the Brazilian translation is by far one of the best book translations I have ever seen, and I'm married to someone with a degree in translation."
+      },
+      {
+        "by": "treeblah",
+        "text": "A Wild Sheep Chase. It’s the perfect introduction to Murakami if you haven’t read any of his books. It’s funny, weird, and personal. The struggle in this book deeply resonated with me in ways I can’t articulate; a sort of retreat into blackness when growing uncertainty towards the future threatens to overpower your senses. Technically this book is part of the Rat tetralogy, but there is no need to read those books in order, and A Wild Sheep Chase stands alone."
+      },
+      {
+        "by": "furytrader",
+        "text": "1) \"London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth\" by Patrick Radden Keefe - both a heartbreaking and chilling true story about a young man's death amid the rush of foreign wealth in London 2) \"Positively Fifth Street: Murderers, Cheetahs, and Binion's World Series of Poker\" by James McManus - published years ago but a poker classic. The author investigates a murder in Las Vegas and ultimately ends up playing in the World Series of Poker. 3) \"A Course Called Home: Adventures of an Accidental Golf Course Owner\" by Tom Coyne - the author is a professional golf journalist who is encouraged to buy and help rebuild an ailing public golf course in the New York Catskills mountains. 4) \"Everybody Loses: The Tumultuous Rise of American Sports Gambling\" by Danny Funt. Oh wow, this is a page turner. You end up feeling dirty and sad both for how sports gambling was legalized in America, and the impact it's had on people. 5) \"A Furious Devotion: The Life of Shane MacGowan\" by Richard Balls. The definitive biography of the legendary lead singer of The Pogues. Made me appreciate MacGowan's impact on Irish traditional music and the Irish diaspora in America."
+      },
+      {
+        "by": "albertnez",
+        "text": "Tomorrow and tomorrow and tomorrow. I struggle very often to read books and stick to them, and this one I just couldn't stop. I think the prose style made it easier to read. But I also loved the topic, since the book itself was a gift from a coworker when I quit my job to try to do gamedev a couple of months ago."
+      },
+      {
+        "by": "cadamsdotcom",
+        "text": "Personally working my way through the Culture novels. Currently most of the way through Consider Phlebas What a book. As you read you're regularly floored by how much thought the author put in these stories - at both levels of hard sci-fi and storytelling."
+      },
+      {
+        "by": "Frotag",
+        "text": "Tried maybe >20 scifi books this year. Probably finished like 8. List with most memorable at the top: - Ender's Game / Speaker for the Dead / Xenocide. First reread after a decade and seems like I missed a lot of the depth / themes the first time round. - Crystal Trilogy by Max Harms. Realistic PoV of an early AI. Discussed a bit in my other comment https://news.ycombinator.com/item?id=50511435 - Empire of the ants by Bernard Werber. Premise is \"what-if-ants-were-intelligent\". Not super unique in any sense, just a fun story. Super popular in South Korea for some reason. Books I didn't finish, also in order of notability: - Accelerando by Charles Stross. Probably like the third or fourth try since I keep hearing about it. I think I understood most of the descriptions but I found the technobabble more annoying than interesting. - Clockwork Rocket by Greg Egan. Felt kind of slow / meandering? - Definitely Maybe by Strugatsky. Fun premise but I remember it also stalling out plot-wise."
+      },
+      {
+        "by": "bodegajed",
+        "text": "Hyperion (Dan Simmons) - Not your typical science fiction book. Genre is called Soft Sci-Fi? Dan Simmons has a great prose. Slow read at first but trust me, you'll get hooked."
+      },
+      {
+        "by": "multisport",
+        "text": "- Lost in the Funhouse. Very challenging read, super-post-modern, but very VERY good - A Short Stay in Hell. Hard to describe, VERY short, but very good. - Lonesome Dove. Absolute must-read for american's. Probably the greatest Western ever written, up there with All the Pretty Horses."
+      },
+      {
+        "by": "firegodjr",
+        "text": "I really loved reading the first two (Will of the Many / Strength of the Few) in the Hierarchy series by James Islington. Very tense, gripping fantasy with a really cool hierarchical magic system. Explores the role/complicity of the average citizen in upholding bad systems of power. Really good stuff."
+      }
+    ]
+  },
+  {
+    "id": 51006467,
+    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "score": 154,
+    "descendants": 77,
+    "url": "https://lwn.net/Articles/1115634/",
+    "comments": [
+      {
+        "by": "bethekidyouwant",
+        "text": "“attacker with access from the lan” - the sky is falling"
+      },
+      {
+        "by": "t_mahmood",
+        "text": "Okay, I had been lazy, because the updates nukes the PPPoE settings, and for some reason my PPPoE credentials, does not work when I enter them, so I have not updated from version 23. I have downloaded the framework updates multiple times, but did not continue, whenever it says settings are not transferable."
+      },
+      {
+        "by": "was_a_dev",
+        "text": "Does anyone have a good suggestion for basic OpenWrt hardware. With the rise of useable exploits found with AI, I'm looking to move away from my stock ISP router to OpenWrt. I don't need anything too sophisticated. Household of two adults, handful of user devices. WiFi 2.4/5GHz, VLANs for isolating IoT traffic, DNS filtering. I was considering the Flint2 - but even that appears like overkill."
+      },
+      {
+        "by": "fulafel",
+        "text": "The unauthenticated webserver RCE is in \"ubus\", discussed here 3 years ago: https://news.ycombinator.com/item?id=37279773"
+      },
+      {
+        "by": "p1mrx",
+        "text": "It's been around 2 months since the release of 25.12.6, with lots of vulnerabilities piling up. Seems like they need to increase the release cadence somehow. Last week I got tired of waiting, and switched from stable to snapshot: https://forum.openwrt.org/t/request-for-testing-openwrt-25-1..."
+      },
+      {
+        "by": "eagle7524",
+        "text": "GL-iNet Flint 3 user here - The official firmware releases are really behind but in this case no kernel patching is needed so an agent was able to rebuild uhttpd and ubus with a fix applied and the package deployed just fine."
+      },
+      {
+        "by": "The_President",
+        "text": "Be sure to note your installed packages if using the manual upgrade path to work around the jam with the upgrade server. Reinstallation of previously installed software packages may be necessary."
+      },
+      {
+        "by": "tamimio",
+        "text": "I managed to update one to 12.7 yesterday, the other on 12.6, still throwing 201 error rejection because the server is overloaded"
+      },
+      {
+        "by": "ghm2180",
+        "text": "For people running home infra, you should never be exposing web services from your home-lan machines to the internet via a web interface. If you have to access your machine or need an HTTP based service for some reason, use tailscale and secure it with your own SSH key/WebAuthn which have some kind of authentication on a secret enclave(i.e. a device you control that asks you whenever someone logs in or uses it). You can assume everyone who is exploiting this stuff is scannig for home IP addresses and trying to scan for http servers on them."
+      },
+      {
+        "by": "Carrok",
+        "text": "Update server overloaded, returning 201s for several minutes now. Edit: After several more minutes, now it let me into a queue. I was added at position 200, so likely that's the cap."
+      },
+      {
+        "by": "strikez_ny",
+        "text": "[dead]"
+      },
+      {
+        "by": "alfirdosi1122",
+        "text": "[dead]"
+      },
+      {
+        "by": "br0ceph",
+        "text": "i love openwrt <3 <3 <3 ... so i hate having to say \"wtf!?\" uhttpd is a minimal webserver, how is there an unauthenticated RCE in a minimal httpd. ive always laughed at commercial router httpd setups for being \"cisco secure™\". This is upsetting for me. Usually I just run bsd as a diy router on pc hardware... but as the performance of bottom shelf router hardware has improved, i have been leaning on openwrt more. I still have lots of love for openwrt, and have always set up my instances without sshd or httpd accessible from the lan. Also always hook up my friends and fam with it, so they be more secure. But what changes now, is that going forward i might have to apply my own paranoia to other ppl. I can no longer give the openwrt management sevices the benefit of the doubt just because its maintained by the openwrt project. i was telling ppl \"its prob fine\", might have to start saying \"you prob shouldnt allow that on ur lan\". Esp since theres so many untrusted devices on a lan these dayz, from smartphones with millions of backdoors, tv/iot devices who want to ”own the glass\", and various other appliances from laundry machines to smart lightbulbs. We really need open firmware for every device in the home. And the ability to turn off or limit access to their managment interfaces. Yes its bad owrt has this issue. Yes its also bad that security fixes for owrt take a long time to come out. But on the plus side, its opensource, you have options to mitigate, patch, backport, or reconfigure. Cant say the same for all the smart crap. Good luck modifying an iOS, tvOS, toasterOS, to remove vulnerable services."
+      }
+    ]
+  },
+  {
+    "id": 51009503,
+    "title": "You probably want to train your own decision model",
+    "score": 150,
+    "descendants": 35,
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "comments": [
+      {
+        "by": "articulatepang",
+        "text": "The article doesn’t talk about calibrating the probabilities, which is a significant part of the value proposition of Jev and similar models. Having good probabilities is important because low-confidence inputs can be handled separately, for example by raising to a human. Naively training a classifier with cross-entropy loss will actually not get you good calibration. A simple fix is training a single parameter that scales the temperature that you divide the logits by at the end (Guo et al 2017)."
+      },
+      {
+        "by": "z3z1ma",
+        "text": "https://www.mindstudio.ai/blog/jev-vs-classic-classifiers-be..."
+      },
+      {
+        "by": "deepsquirrelnet",
+        "text": "I’m doing just that. I think people are a bit too tied to the decision model API, so I am working on one with a bit wider of a target, primarily based on NLI. https://huggingface.co/dleemiller/AbsoluteZero-v2-xl"
+      },
+      {
+        "by": "stuartaxelowen",
+        "text": "For anyone looking for a deeper dive in the role of the labeling loop in this: https://blog.sao.dev/decision-models-need-labels/ (it’s key)"
+      },
+      {
+        "by": "dpweb",
+        "text": "On my side project @minimodels_ai we've found Gemma 4 31B to be the strongest base. With a light LoRA and calibrated option-token readout, you can get close to the top performers with minimal training. Gemma has consistently outperformed Qwen for us thus far. But looking forward to trying Qwen 4 27B! Dense models have also outperformed MoEs across the board for us."
+      },
+      {
+        "by": "fy20",
+        "text": "The article would be even better with some numbers. How much does the small trainable head actually improve things? And the article mentions using Gemma 31B, what about using much smaller models as a base or MoE models?"
+      },
+      {
+        "by": "rahimnathwani",
+        "text": "I read the article up to the point where they introduced this example; Should we build Uber for dogs? A Yes, if dogs are the drivers B Yes, if dogs are not the drivers C No This is not a good question to pose to a Jev-like model (one trained with RLCD, Brier score and/or whatever). The Jev-like model should be used to make objective determinations/predictions, e.g. - will be blocked be regulation? - will face difficulty taking payments? ... Armed with the calibrated probabilities, you can then evaluate each idea by combining its scores on multiple questions. The fact that their example uses a system one model in the wrong way makes me wary of trusting the rest of the article."
+      },
+      {
+        "by": "articulatepang",
+        "text": "I’m curious why they recommend training a new head rather than LoRa on some of the internal layers. Holding the number of trainable parameters constant it’s not obvious to me which approach would be better, or if it even really matters."
+      },
+      {
+        "by": "joshsny",
+        "text": "a decision model is just a fancy name for a classifier, and if you've trained a classifier before you know that it doesn't require many parameters, but it does require good data. i was a bit confused when jev was being hyped up a few months ago, because the idea of a general classifier seemed a bit odd - how can something that isn't trained on golden decision labels perform well at making a decision? after using jev a bunch in production, it didn't work well for me - so I explored training my own and that's been working much better my colleague wrote this up about how decision models work and how you can train them too if you also had a bad experience with jev"
+      },
+      {
+        "by": "senko",
+        "text": "You can get pretty far with a ready-made model, whether that's Jev, OpenAI's decision API, an open alternative like vLLMs D3, or even a general purpose small local LLM (like Qwen or Gemma). You really need a lot of high quality labeled data if you want to beat those. I recently tested[0] a few approaches (Jev, Haiku, Luna Decision, via API; Gemma, D3, Qwen locally; and fine-tuned BERT and TF-IDF/LR). Finetune works best if you have enough data and it's not noisy, otherwise not so much. [0] https://github.com/senko/classification-demo"
+      },
+      {
+        "by": "thisisauserid",
+        "text": "gemini-decision-2 is the best multimodal version of this. Not training that myself."
+      },
+      {
+        "by": "dmtroyer",
+        "text": "> requests to decision models now make up 21% of all OpenRouter's requests Wow. What are the use cases that explain this, do you think?"
+      },
+      {
+        "by": "skadamat",
+        "text": "The interesting thins is that Typesafe started by using an open weights model themselves to build Jev, instead of training a new model from scratch!"
+      },
+      {
+        "by": "jo_in_europe",
+        "text": "I probably don't"
+      }
+    ]
+  },
+  {
+    "id": 51012335,
+    "title": "Anthropic's Crypto-Notes",
+    "score": 136,
+    "descendants": 53,
+    "url": "https://github.com/anthropics/crypto-notes",
+    "comments": [
+      {
+        "by": "cry-tography",
+        "text": "Summaries by GPT-6 Luna (others have been faster than me by now, but still): https://pastebin.com/K3jVQE00"
+      },
+      {
+        "by": "htrp",
+        "text": "Does claude refuse to give a summary of what this is?"
+      },
+      {
+        "by": "HappyPanacea",
+        "text": "Also include some non-crypto math, also Skimming this I think these are particularity interesting: 000090: Which public-key designs get broken 000156: MA has no circuits of fixed polynomial size 000094: The sponge is a random oracle up to the quantum collision attack 000081: Merkle's quadratic gap survives quantum computers (YES!)"
+      },
+      {
+        "by": "cadamsdotcom",
+        "text": "I have a clone of the repo - in case this gets taken down please email me and we can work out how to get it out there. Repo is 3.3gb. Let's pace the frontier together!"
+      },
+      {
+        "by": "int32_64",
+        "text": "https://github.com/anthropics/crypto-notes/blob/main/notes/0... \"Note 000012 proves asymptotic lower bounds on the work of verifying a stateless hash-based signature and, for verifiers whose queries are fixed by their input, on its length. It also bounds in bytes what a SPHINCS+-style signing device must send to a host that completes the signature.\" Asymptotic lower bound proof detected. https://github.com/anthropics/crypto-notes/blob/main/notes/0..."
+      },
+      {
+        "by": "madars",
+        "text": "The included index markdown is rather bare, so I used Gemini (sounds like Claude would not have let me...) to create a small searchable index (incl. full text) here: https://madars.mit.edu/crypto-notes/"
+      },
+      {
+        "by": "samuelknight",
+        "text": "https://github.com/anthropics/crypto-notes/tree/main/notes/0... > Theorem. For some c > 0 and all large n, there is a public-key encryption scheme that takes n gates to use and more than n(log n)^c gates to break. In this paper, Claude is trying to find verifiable lower bounds for cryptographic functions. Today's cryptography is vulnerable because we don't have verified lower bounds. This example happens to be too weak for cryptography (with a factor of log(n)^c difference between encrypting and breaking), but it doesn't seem to require an answer to P vs NP either. If Claude could construct an exponential lower bound with this method, I think it would imply P != NP. Verifiable lower bounds is how we prevent a future AI breaking our next-gen cryptographic schemes, short discovering a new physics with which to run our computers."
+      },
+      {
+        "by": "londons_explore",
+        "text": "What am I looking at?"
+      },
+      {
+        "by": "alexcarterhq",
+        "text": "my chatgpt agreed to review 187 out of 221 notes. what ablated model works best for that?"
+      },
+      {
+        "by": "sudohalt",
+        "text": "Is this their new way of generating money? They post a bunch of problems across math and biology in the hopes that a bunch of people spend hundreds or thousands of dollars trying to solve it."
+      },
+      {
+        "by": "dgellow",
+        "text": "First time i see a repo without a single contributor. Is that a new GitHub thing?"
+      },
+      {
+        "by": "jrflo",
+        "text": "Can any experts give any insight on whether or not there's anything interesting in here? If only Claude could summarize it for me..."
+      },
+      {
+        "by": "quotemstr",
+        "text": "The overall thrust of this effort seems to be methods for using PQC to do the sorts of clever, useful things (like OPRFs) classical cryptography permits and that PQC makes hard. It's a good collection of results. Everyone's focusing on Narrowing The Bounds, but there's more to cryptography than hardness."
+      }
+    ]
+  },
+  {
+    "id": 51000559,
+    "title": "Bike Around NYC",
+    "score": 131,
+    "descendants": 40,
+    "url": "https://bikenyc.netlify.app/",
+    "comments": [
+      {
+        "by": "a2fz",
+        "text": "Looking forward to someone vibe-cloning this for London (which has a criminally-underrated cycling route network)"
+      },
+      {
+        "by": "Tiktaalik",
+        "text": "You can tell these things are vibe coded from non game developers because the controls are just ghastly terrible. But the tech seems very cool. What's the story? Any blog post behind this?"
+      },
+      {
+        "by": "IIAOPSW",
+        "text": "for whatever reason, the shadows rendered way to dark for me. I could only reasonably bike down the Avenues because every street was like night time without lamps on."
+      },
+      {
+        "by": "Evidlo",
+        "text": "Plug for my own version for Urbana-Champaign: https://evan.widloski.com/corncruiser"
+      },
+      {
+        "by": "guardiangod",
+        "text": "Pretty cool. A few observations 1. Topographic representation is missing. There's no inclines/uphill/downhill. 2. Most of the buildings are randomly generated. 3. Width of most things are too wide, including streets. Everything should be more closely packed together (mostly because the buildings are randomly generated and thus conform to modern building sensibility.) 4. Too few cars 5. Most of the billboards irl are missing. On the bright side, 1. The subway exit locations are mostly correct. 2. Pedestrians reactions are good 3. The game captures the Greenwich Village perfectly."
+      },
+      {
+        "by": "soupfordummies",
+        "text": "Since we're posting bike messenger vids: This is an old classic fave of mine. Also introduced me to the band Broken Social Scene https://www.youtube.com/watch?v=Jjjfa1xpSg4"
+      },
+      {
+        "by": "ShinyCyril",
+        "text": "Reminds me a lot of Terry Barentsen's Hotline series where he'd follow various bike messengers around NYC. I particularly enjoyed this tour: https://m.youtube.com/watch?v=jk7IAAssQ4U"
+      },
+      {
+        "by": "jcalx",
+        "text": "As a native New Yorker who has since moved away — very impressive demo and yet very uncanny valley for the places I know well. It nails the feel of NYC in the neighborhoods I didn't spend a lot of time in but when I bike to places I know, it's all wrong in a way that feels weird to my brain. The shapes of the buildings are right (thanks to OpenStreetMap data presumably), but the facades are wrong and the stores are different and every unique detail illegible to OSM is genercized. It's like if you walked into a copy of your house where everything you found familiar had, individually, been replaced with an alternate version of itself. It's the Backrooms but a whole city... On a technical note: amazing how the same model that built this demo still spews Claudisms so distinctive for how short the sentences are. Otherworldly sentence construction, and not in a good way."
+      },
+      {
+        "by": "madars",
+        "text": "Explanation: https://x.com/anmoltukrel/status/2135147978532737435"
+      },
+      {
+        "by": "ks2048",
+        "text": "I'm seeing a bunch of clones on Twitter of different places. I can imagine this model being amazing and writing blender scripts and piecing everything together - but I can't see how they are getting imagery for buildings and details. I've seen some cities release full 3d models of their city, but beyond that - how?"
+      },
+      {
+        "by": "ragazzina",
+        "text": "Is the density of NPCs mostly correct? I have never been to New York, but I've been to other places in the USA and the streets are usually much emptier than this. EDIT: I checked on Google Streetview, confirmed my suspicion."
+      },
+      {
+        "by": "milkytron",
+        "text": "Would love to have this in my city (Denver). I've been trying to document the entire trail and bike infrastructure network via 360 camera to allow people to experience routes/trails before riding them. This seems like a great way to do it in 3D, but with a little bit less accuracy on real life trail conditions."
+      },
+      {
+        "by": "vivford",
+        "text": "I bike every day in NY. I did my commute, this is the sickest thing ever. But then I got to the end of the manhattan bridge and could not continue into Brooklyn lol. Lemme guess..made by a manhattan-er"
+      },
+      {
+        "by": "Revekius",
+        "text": "This has come out timely! A few friends and I are going out to NYC (first time for me) to do the TD Five Boro Bike Tour. This will be fun exploring the area instead of clicking through Google Street view. lol I suppose I could just wait, but I am not great with surprises."
+      }
+    ]
+  },
+  {
+    "id": 51014479,
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "score": 84,
+    "descendants": 14,
+    "url": "https://mistral.ai/pricing/",
+    "comments": [
+      {
+        "by": "fathermarz",
+        "text": "Why are the features between Pro and Max identical? Even down to the usage limits. What am I missing here?"
+      },
+      {
+        "by": "qeternity",
+        "text": "Where does the $1.8k usage figure come from?"
+      },
+      {
+        "by": "warpspin",
+        "text": "Are their coding models finally competitive? I want to believe."
+      },
+      {
+        "by": "andoando",
+        "text": "How fast is it compared to Opus/Astra?"
+      },
+      {
+        "by": "KronisLV",
+        "text": "This is great news and addresses one of the criticisms I had of them recently: https://blog.kronis.dev/blog/2026-12-20-mistral-is-neither-s... (rant with some screenshots, summarized below to avoid frustrated tone) Now you can give them money in exchange for more realistic usage, finally. I hope none of my criticisms remain valid soon! Prove me wrong, I'm rooting for you! What's left: 1) Get rid of \"Goal Blocked\" otherwise giving it a /goal is useless if it just stops part way and needs manual poking to keep working, especially cause doing that makes it work for a while longer, before stopping again. Feels odd to have a tool called Vibe not let you vibe code stuff and do long horizon tasks. They can introduce 5 hour limits or something if the token usage is too much, but it's so weird to expect that you'd manually have to prod the thing to work. Others apparently don't always have that issue: https://news.ycombinator.com/item?id=51013712 2) Add a different mode than \"Smart Approve\" (classifies but PROMPTS for dangerous things) and \"Auto Approve\" (YOLOs everything), that classifies and rejects anything seemingly dangerous, letting the model itself figure out what to do, esp. while I'm asleep and won't be around to confirm or deny anything. 3) Either make the desktop app faster, or allow 3rd party harnesses, it's way too slow to be usable currently and frankly isn't close to the latest version of OpenCode Desktop, that one is great right now: https://opencode.ai/desktop (would gladly drop my other harnesses for just this one, all that seems to be missing is computer use) If they fixed even just #1, I'd be up for dropping DeepSeek for them, though keep around Google subscription too (previously mix of OpenAI/Anthropic)."
+      },
+      {
+        "by": "SilverElfin",
+        "text": "Do they have European level privacy policies even for American users? What’s their data retention like?"
+      }
+    ]
+  }
+]

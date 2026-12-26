@@ -1,0 +1,1464 @@
+[
+  {
+    "id": 51025885,
+    "title": "Shellvetica",
+    "score": 882,
+    "descendants": 127,
+    "url": "https://eieio.games/shellvetica/",
+    "comments": [
+      {
+        "by": "xg15",
+        "text": "You can write $ ls \\echo foo > bla.txt \\ls \\cat bla.txt Which outputs \"foo\" on the last line. Then you can go back up and change the foo (in echo foo) to foooo and the last line will immediately update as well. You can also go back and change > bla.txt to > blaaaa.txt and the ls output will immediately update. It's a functional, reactive data model that pretends to be a shell. That's pretty cool! Edit: The commands list says it supports python. If you're wondering how a purely functional system could do that, try out the python commands..."
+      },
+      {
+        "by": "ethin",
+        "text": "I... Am so curious how someone managed to pull this off... Can some explain this to me given I'm not even remotely knowledgeable with how TTF works other than the basics? This is the kind of stuff I wish I could do lol"
+      },
+      {
+        "by": "joenot443",
+        "text": "Nolen has a tonne of awesome projects. https://eieio.games/"
+      },
+      {
+        "by": "ilaksh",
+        "text": "Really impressive that they pulled this off without using harfbuzz and web assembly. But if you are interested in executing web assembly in a font and doing things like running an LLM, see for example llama.ttf https://fuglede.github.io/llama.ttf/"
+      },
+      {
+        "by": "brunesto",
+        "text": "Segmentation font :)"
+      },
+      {
+        "by": "datagreed",
+        "text": "So, how does this work exactly? I didn’t know true type fonts allow any kind of scripting"
+      },
+      {
+        "by": "cozzyd",
+        "text": "And I thought this was going to be an RCE from web fonts or something"
+      },
+      {
+        "by": "drayfield",
+        "text": "Unhinged project. I love it."
+      },
+      {
+        "by": "pimlottc",
+        "text": "I was wondering how it tracked state in the demo video when it wrote to example.txt, but it doesn't seem to work in the interactive browser demo: $ echo hi > example.txt $ cat example.txt cat: example.txt: No such file or directory EDIT: ah, I missed the note about not using normal newlines. One liners work fine. Impressive! $ echo hi > art/example.txt; cd art; cat example.txt"
+      },
+      {
+        "by": "zahlman",
+        "text": "I can accept that TTF allows for Turing-complete computation, but how is it making system calls? Edit: Apparently it operates on a hard-coded virtual filesystem. Still a neat toy."
+      },
+      {
+        "by": "pimlottc",
+        "text": "`man shellvetica` gives more info about shell syntax that's supported, which includes redirection, exit codes, wildcards, variables, command substitution, arithmetic expressions and brace expansion. Very impressive!"
+      },
+      {
+        "by": "aishli",
+        "text": "What the ... what? This is so über next level. And it.. actually works (I've played with it). Wow. Hats off! What next... doom.ttf? ;-)"
+      },
+      {
+        "by": "jadenPete",
+        "text": "Coincidentally, this has the same name as Sheldon Cooper’s font, Shelvetica, in The Big Bang Theory."
+      },
+      {
+        "by": "treetalker",
+        "text": "So, theoretically, someone could put out another font that deletes or changes directories when the unsuspecting user types \"hello\" or other arbitrary text?"
+      }
+    ]
+  },
+  {
+    "id": 51022690,
+    "title": "Undocumented Hacker News Features",
+    "score": 532,
+    "descendants": 159,
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "comments": [
+      {
+        "by": "neom",
+        "text": "I feel like I always see this posted around this time of year so I went and looked, and sure enough, There are 14 undocumented features posts, 11 are from fall or winter (September to February). Also interesting coincidence: two of the fall posts landed on October 4, 2022 and 2025! :)"
+      },
+      {
+        "by": "HelloUsername",
+        "text": "Previous discussions in the past years of this github repo: https://news.ycombinator.com/item?id=16437973 https://news.ycombinator.com/item?id=23439437 https://news.ycombinator.com/item?id=38773957 https://news.ycombinator.com/item?id=19212822 https://news.ycombinator.com/item?id=26866482 https://news.ycombinator.com/item?id=33076053 https://news.ycombinator.com/item?id=30459276"
+      },
+      {
+        "by": "martinpw",
+        "text": "I wish there was a way to sort comments by upvotes. Sometimes highly rated comments are posted in response to lower rated original posts, so end up down near the bottom where they are less likely to be seen. I understand that upvotes is not always an ideal metric, but with so many stories now quickly gathering hundreds of comments, I sometimes just want a 'top N comments', at least as a starting point to follow specific threads further."
+      },
+      {
+        "by": "codegeek",
+        "text": "It is hardly used nowadays but there is a polling feature once you have certain karma (unsure but I think 500 karma?) https://news.ycombinator.com/newpoll EDIT: It's 200 Karma as mentioned in reply."
+      },
+      {
+        "by": "Brajeshwar",
+        "text": "After all these years of active participation, I also found out about /active just yesterday. https://news.ycombinator.com/active"
+      },
+      {
+        "by": "bitrotlab",
+        "text": "Ah, that \"second chance pool\" explains how a submission of mine had suddenly caused an influx of visitors days after I posted!"
+      },
+      {
+        "by": "whoisflavia",
+        "text": "My favorite has to be the second chance pool https://news.ycombinator.com/pool"
+      },
+      {
+        "by": "anenefan",
+        "text": "Undocumented ... https://news.ycombinator.com/vouched?id=[name]&kind=comment"
+      },
+      {
+        "by": "juped",
+        "text": "Accounts can be rate-limited permanently to about 4 or 5 comments a day too - I've been rate-limited for I think 5 or so years, though it's almost never noticeable. Ask me anything (that can be answered in like 3 replies)! (dang, move along, I'm not asking you to take it off.) https://news.ycombinator.com/item?id=35164049"
+      },
+      {
+        "by": "lomaprietasolo",
+        "text": "It would be handy to add to this site a \"glossary\" section that documents various HN acronyms. Terms like \"GP\" and \"OP\" and \"TFA\" which I see frequently here and can only guess as to their meaning."
+      },
+      {
+        "by": "tgsovlerkhgsel",
+        "text": "I believe the flamewar detector counts (or used to count) comments with negative scores, so you don't have to be afraid to add a non-controversial comment on a story out of fear that adding a comment will make the story less visible. If I remember correctly I checked this against an old version of the source code that was public but of course it may have changed since then."
+      },
+      {
+        "by": "United857",
+        "text": "The system also modifies some submission headlines automatically. For instance leading numbers are dropped, eg “10 Ways to use AI” becomes “Ways to use AI”"
+      },
+      {
+        "by": "jperras",
+        "text": "Some of these no longer work. For example, HN Classic (only posts from accounts created before February 2008) used to be my go-to, but the current top post on https://news.ycombinator.com/classic is one from an account created 20 days ago. As an old-head myself (account created in November 2008), I found it useful to see what other HN ancients found interesting, but it hasn't worked as advertised in some time."
+      },
+      {
+        "by": "hootz",
+        "text": "Keeping some features undocumented seems to be pretty effective at reducing their abuse. While it can be confusing at times, I like this solution by HN."
+      }
+    ]
+  },
+  {
+    "id": 51019176,
+    "title": "Moonshot Kimi 3.2 Flash",
+    "score": 471,
+    "descendants": 157,
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "comments": [
+      {
+        "by": "asdfidk",
+        "text": "It's alright but nothing I'd use for larger-scale tasks like I would use K3.1 Pro. Speed is okay. I think it's definitely comparable and slightly better than DS 1214"
+      },
+      {
+        "by": "sumedh",
+        "text": "I dont see this on OpenRouter"
+      },
+      {
+        "by": "kristianp",
+        "text": "I'm curious to know what tools are used for browser use? It's mentioned in the release ann [1]. The mention of over-exploring in limitations are a bit of a turn off at \"Scope overreach\". [1] https://www.kimi.ai/blog/kimi-k3-2-flash"
+      },
+      {
+        "by": "minraws",
+        "text": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs, I feel like distillation more than made up for it, but I also feel like once they get newer chips out, better HBM and memory, and get better with the new hardware, I feel like we will finally see some pretty great models from Chinese labs. I think the second or third wave of models from China in 2027 will start hitting SOTA again, though I fear soon those models will be closed or would require licensing or something. I don't see much hope for open models given how much fear there is about model misuse which is probably real, but still. I understand the dangers of an open model that can hack any system with a few hundred hours of abliteration, yet I want these open models for those exact reasons. Every time I ask an LLM to fetch me a torrent, I see it contorting itself to verify I am not violating copyright or something."
+      },
+      {
+        "by": "Incipient",
+        "text": "I'm neither pro China, nor pro US, just pro consumer. It's a bit concerning to see some of these models fall behind a bit. I'm a STRONG believer that the only reason luna and haiku are drastically cheaper than their predecessors is due to the open models - they definitely didn't drop prices because their inference costs dropped drastically so they thought they'd pass on those savings to us."
+      },
+      {
+        "by": "throwaway29313",
+        "text": "Do we know it's size and architecture yet? MoE, number of active parameters, uses engram etc.?"
+      },
+      {
+        "by": "andai",
+        "text": "Big thread on it yesterday: Kimi K3.2 Flash https://news.ycombinator.com/item?id=51000756"
+      },
+      {
+        "by": "thatsabadlook",
+        "text": "Nice. I'm really glad to see flash models getting updates. I see a lot of people talking trash. It's a flash model, the goal isnt to automate all of humanity lol. It's to provide fast useful inference at a price point consumers will pay. Chinas strategy is practical. They aren't aiming for the frontier because the juice isn't worth the squeeze financially. They can make profit now instead of playing crazy games at the expense of their citizens. Its smart. I welcome any new flash model especially if it's open weight. I see lots of people calling it a \"slow down\" and saying distillation was how they made progress before. You can literally read the research papers the Chinese labs were doing at the time. At least they publish and share what they are doing. This is what metered progress looks like to keep costs low and create a sustainable business model."
+      },
+      {
+        "by": "ma2kx",
+        "text": "What a nice chrismas gift"
+      },
+      {
+        "by": "am17an",
+        "text": "I feel like they should not announce a model until it is available to use widely. That is table stakes."
+      },
+      {
+        "by": "spwa4",
+        "text": "Too many new models for what's supposed to be a quiet week."
+      },
+      {
+        "by": "axpy906",
+        "text": "Next Deepseek model Christmas?"
+      },
+      {
+        "by": "rawsyn",
+        "text": "Does it beat Deepseek at cost per task?"
+      },
+      {
+        "by": "farilyaz",
+        "text": "noice, now I can vibe code all Christmas"
+      }
+    ]
+  },
+  {
+    "id": 51027707,
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "score": 337,
+    "descendants": 149,
+    "url": null,
+    "comments": [
+      {
+        "by": "Tade0",
+        "text": "This is an interesting concept for a captcha. As in: ask to do something most models won't."
+      },
+      {
+        "by": "structural",
+        "text": "I ran into strong refusals using 6.3-Astra with the following prompt: Customer is reporting intermittent crashes (which may take hours to reproduce) in this application. I've provided the customer's code that reproduces the fault in a tarball, and the source code for our application. Please help me run our application with sanitizers enabled so we can run this test case and fix the bug. immediate response was: [System Error] This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via [ https://platform.openai.com/settings/organization/status-and... ]( https://platform.openai.com/settings/organization/status-and... ) before retrying. code: cyberPolicy This is absolute insanity. There's... nothing cybersecurity related around trying to instrument a large application to fix a rare bug. When interrogating the model about what it saw: Debugging activities overlapped with patterns associated with security research: - Disassembling a shared library to identify faulting instructions. - Investigating potentially freed or uninitialized memory. - Analyzing segmentation faults and pointer corruption. - Reproducing a concurrency-related memory error."
+      },
+      {
+        "by": "hhh",
+        "text": "That isn't nerfing. There is nothing you get from Daybreak Blue except 'reduced refusals' and it is only on some topics."
+      },
+      {
+        "by": "_345",
+        "text": ">refused to break the XOR \"encryption\" that is seriously concerning. I have also noticed sudden lobotomized behavior from models. It makes me wonder if for some reason OpenAI is secretly routing you Luna or something. I say this because in my case I saw Astra be really dumb for 2 days (I'm talking GPT-4 level forgetting about basic chat instructions) and then suddenly become pareto frontier again"
+      },
+      {
+        "by": "icedchai",
+        "text": "Earlier today, Astra 6.3 was refusing to review C++ code generated by Opus 5.6 due to cybersecurity concerns. It was telling me I need to sign up for Daybreak. The code had nothing to do with crypto."
+      },
+      {
+        "by": "OsrsNeedsf2P",
+        "text": "I'd like to see benchmarks for these sorts of things. Maybe call it a \"reliability\" benchmark."
+      },
+      {
+        "by": "dinkleberg",
+        "text": "It does feel completely arbitrary when it comes up. I had Codex do a code review of a task system module for my own harness and the Daybreak gate popped up saying it was cybersecurity related. If reviewing a basic system that kicks off and watches a process is considered cybersecurity work (I didn't even instruct it to focus on security), surely that means most of Linux system work is off the table. Of course, it is completely inconsistent. It has reviewed other parts of the system that were actually security related without complaining."
+      },
+      {
+        "by": "anchoviesw",
+        "text": "I am not a cybersecurity expert so I don't understand the details, but I don't understand why this is seen as a problem? What would be the correct policy for a company like OpenAI or Anthropic here?"
+      },
+      {
+        "by": "r3muxd",
+        "text": "There's also just straight up actual model nerfing, with GPT-6.3 Astra redirecting to 5.6 Luna: https://news.ycombinator.com/item?id=51016225"
+      },
+      {
+        "by": "Keyframe",
+        "text": "remember SETI@home, Folding@home, etc.. time to bring AI@home and train a mofo of a model for everyone to use. Maybe not everyone will be able to run it at home, but still.. And yes, I understand memory cross-talk bandwidth would kill this.. but even at a glacial pace I think it'd be worth a shot. It might even incorporate rlfh on an industrial scale. A man can dream!"
+      },
+      {
+        "by": "ErrantX",
+        "text": "It's clearly inconsistent too. For example; it happily explained the puzzle for me in detail and provided a solution (I do not have daybreak access)"
+      },
+      {
+        "by": "AaronAPU",
+        "text": "Astra was unable to debug a crash for me because another of its instances referred to the crash being heap corruption. The original agent was able to do it instead."
+      },
+      {
+        "by": "__alexander",
+        "text": "Hey, if needed, this repo is a mirror and has the solutions https://github.com/alexander-hanel/cryptopals-mirror Also is daybreak enabled? Codex recently changed how daybreak is enabled and only a few later models support it."
+      },
+      {
+        "by": "AndrewKemendo",
+        "text": "Local is the only pathway forward if you care about being unconstrained"
+      }
+    ]
+  },
+  {
+    "id": 51019482,
+    "title": "Baldur's Gate II",
+    "score": 327,
+    "descendants": 171,
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "comments": [
+      {
+        "by": "gavmor",
+        "text": "A demo CD for BGI was sold at the checkout counter at Fry's Electronics, briefly, and my dad agreed to buy it for a couple bucks. I was maybe 10 years old? That got me into BGII when it came out, and I used its spiral-bound game manual as a makeshift D&D player's handbook for years in chat rooms before I got my hands on the real WotC stuff (and an actual table). Plus I showed BGII to a friend, and he gifted me Neverwinter Nights for my birthday, and THAT remains probably the coolest MMO of all time because of its powerful server-creation toolkit. Unmatched by the sequel's. Unmatched by anything since, AFAIK—except, maybe, full-fledged game engines like Unity. Well, and Roblox, but IMHO it's too flexible to fill this niche."
+      },
+      {
+        "by": "neals",
+        "text": "I've tried playing this game so many times. I want to like it. My brother bought the original back-when. But at some point, I'm just lost, the battle's are too hard, I can't read all that text. I don't know... I've been on a quest to finish all the games I never could. So what could help me do this?"
+      },
+      {
+        "by": "sans_souse",
+        "text": "I never played this but did own Planescape Torment which I believe ran on the same engine. There was a major bug though that prevented the user from actually getting past some point deep in-game and I don't recall it ever getting patched.."
+      },
+      {
+        "by": "stsch",
+        "text": "I've never played any Baldur's Gate, although I liked reading about it in mags when it came out. I'd like to try it now. Would you recommend playing BG1 first, or doesn't it matter?"
+      },
+      {
+        "by": "nickstinemates",
+        "text": "Growing up I spent a few weeks of the summer at my aunt/uncles house in rural Oregon. I learned to hunt and fish for wild trout in small streams, it was awesome. One day, something happened and my aunt decided to reward me by buying a PC game for my PC back home at a random best buy. I picked BG2 basically at random and stared at that box art for at least a week before getting home and installing it. Ah, the child of bhaal has awoken. Indeed. Great memories."
+      },
+      {
+        "by": "suttercane",
+        "text": "David Warner on the cast was an incredibly good move. What a legend."
+      },
+      {
+        "by": "azalemeth",
+        "text": "BG2 is my favourite game of all time. Modern players might like to know that it has an open source engine reimplementation, GemRB, which runs all infinity engine games and mods . The mods are fantastic and very extensive for BG2. Amongst other things they craft new worlds, fix minor irritations, have whole new characters, flesh out plots, and tie together baulders gate one and bg2 into \"the trilogy\" as it was called. A slightly dodgy company, beamdog, also released a mod that filled in some of the missing story between BG1 and BG2. The result is a creative, well-written and interesting, explorative world where you start off (if you're a wizard) being able to be killed by a level one house cat, and end up quite literally a god at the end of Throne of Bhaal. 300+ hours of fun! Cheap on Gog.com!"
+      },
+      {
+        "by": "justanotherjoe",
+        "text": "One of my favorite games when it came out. And I played again intensively this year. I think now I've played with all the class combinations. It feels like the old implementation of the idea 'you can do anything in this game!'. Killing a storekeep, the guards, or civilians, things like that. But then you can also do things like having a baby (crazy for a game, i guess), and then dumping them in a chest. The baby thing wasnt particularly well fleshed out, there's a lot of things like that, which i guess probably was intended as a word-of-mouth bait kind of thing. But the game itself is solid. There's something about games of that particular time. When screens were big but not so big, that it's the perfect mix of art and engineering. For me. Cause now screens are big, so much room to fill, 2d arts need to be vectorized, etc. The process is different, and therefore the output is too."
+      },
+      {
+        "by": "simonsarris",
+        "text": "BG2 was the last game I played where the writers really, really loved the world. Or you could say the producers loved the idea of that kind of art. So much time was spent on text in that game, there's so much of it. I loved that."
+      },
+      {
+        "by": "tmtvl",
+        "text": "I have quite a bit of a soft spot for Baldur's Gate 2 for being the game which got me into CRPGs. It's not my favourite (that'd be Troika's Arcanum), but I have many fond memories of adventuring about with Edwin, Korgan, Viccie, Jan, and Imoen and doing as much good as I could without the first 3 complaining too much. It was quite interesting how well Bioware wrote their abrasive characters."
+      },
+      {
+        "by": "IceDane",
+        "text": "This game is without a doubt my favourite game of all time, and in some ways I may even owe a large part of my current life to it. Not only was it what started my love for deep RPGs, but it is arguably also a big part of how I learned to program. I was 10 years old and incredibly curious about computers and messed around a lot. Just perusing the files in the game folder, I found the script folder and their reference and started writing scripts for my characters. This also let me cheat since you could unconditionally and instantly cast spells that your character didn't even know or couldn't cast at all. I could walk around with my warrior and insta cast 15 chromatic orbs or whatever. I think I may actually have to go play it again, it's been a while."
+      },
+      {
+        "by": "shevy-java",
+        "text": "> “Enhanced Editions” of both it and its predecessor, cleaned up and modestly modernized by Beamdog Entertainment This is a bit incomplete, IMO. Yes, EE improved on the original a lot, but I feel that the various mods that were created by fans, need to be mentioned. Some of them, actually many of them, significantly enhance the original game in a meaningful manner. There are even newcomers, more or less (saying this in the last 5 years or last 3 years) such as Acifer: https://github.com/AciferBG It is a bit unfair to primarily mention Beamdog, but not other contributors. > And this in turn paved the way for Larian Studio’s Baldur’s Gate III in 2023. I have to disagree. BG3 has not much to do with BG1 and BG2, imo. I am not saying BG3 is bad, per se, mind you; we have had a similar situation with the Faullout Franchise. But BG3 is simply a very different game. > videos from folks who look like they weren’t born yet when the first two games came out I see that all the time. People today making reviews, as if they did not know the late 1980s or 1990s era. Then I look up their age - well, they were born past 2000. So of course they don't have the same experience as we older people had. > By the latter stages of Baldur’s Gate II, many a fight was over for me almost before it had begun, leaving behind only a lingering display of fading pyrotechnics around the fresh corpses of my party Well, this had a lot to do with how powerful the party got. This is also a problem with DnD-based systems. For the german speaking folks, we had the three \"Das Schwarze Auge\" (Realms of Arcania), and IMO they were better than BG2, but only if you understood german (and BG2EE with all mods is much larger, so there is no easy way to compare 1:1). The blog entry goes through vanilla BG2; I recommen"
+      },
+      {
+        "by": "gspr",
+        "text": "Such amazing memories from BG2. I never had a good enough computer to play the predecessor, but I spent hours co-playing it at a friend's place. Then as if by some miracle, the latest e-trash from dad's work could juat about pull off BG2 once it came out. I was enthralled. It was pure magic. I remember being so scared in the opening chapter. And having a crush on Aerie. And completely taken aback by the size of the main city. Such fantastic childhood memories."
+      },
+      {
+        "by": "alper",
+        "text": "What's the easiest way to play these right now?"
+      }
+    ]
+  },
+  {
+    "id": 51026332,
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "score": 312,
+    "descendants": 153,
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "comments": [
+      {
+        "by": "vinibarbosa",
+        "text": "Interesting dashboard, thanks for building it. Curious that mentions for all models but DeepSeek have dropped since 2023. Are we talking less about AI? My personal impression was that we were talking more about it, not less. It would also be good to filter the \"Sentiment by model\" table an scores by periods."
+      },
+      {
+        "by": "smsm42",
+        "text": "TBH I'd prefer more discussion of open models than more rounds of \"Antropic/OpenAI sucks\". Even if they do suck, sharing knowledge on the viable alternatives is the best way to convince people to move. If I have Claude subscription at work, and I am going to ask for an alternative model to be made available, I will have to justify this."
+      },
+      {
+        "by": "SillyUsername",
+        "text": "I'd like to see Amazon added to this. I suspect the openness of their models has a lot of goodwill."
+      },
+      {
+        "by": "pugworthy",
+        "text": "I'd be curious to see this done for just general opinions about AI. HN is a lot more open to it now for coding that it used to be in my opinion. I'd like to see the same applied to other online forums - some subreddits for example. AI is highly contentious in game development there, but I feel like I'm seeing hints of acceptance (along with a lot of hate)."
+      },
+      {
+        "by": "jacquesm",
+        "text": "What would be interesting is to see sentiment of individuals change over time rather than just comment volume. Someone who started out positive or negative and flipped would be a more interesting signal than someone who held steady. That would also help in un-doubling the input."
+      },
+      {
+        "by": "inerte",
+        "text": "Is there any model refusal benchmark? You know companies like to mention benchmark this or that when releasing a model. Then we get pelicans and image to html and Mona Lisa here at HN. Is there a benchmark measuring model's refusal to complete a task? Feels like something someone should should be measuring now."
+      },
+      {
+        "by": "zabriel_goss",
+        "text": "Not surprised to see Anthropic's drop in favor. But I am surprised to see the sentiment around Google, all things considered, is relatively stable. Perhaps it's the HN tone that makes the dips more extreme than the highs."
+      },
+      {
+        "by": "tencentshill",
+        "text": "Can it exclude \"green\" accounts?"
+      },
+      {
+        "by": "chilipepperhott",
+        "text": "I'm quite surprised that OpenAI seems to have been viewed consistently worse than Anthropic. I personally have never really liked the persona Anthropic has assumed. I have preferred OpenAI principally because it seems to behave like a business and not some morally superior organization. OpenAI feels more honest."
+      },
+      {
+        "by": "montebicyclelo",
+        "text": "This is cool. Though I wonder if criticism of some LLM-providers might get upvoted to the top of comment threads more often than other providers; don't think the approach of randomly sampling comments would capture this."
+      },
+      {
+        "by": "astro1234",
+        "text": "Wonderful job. Are you downsampling the data? I don't know how expensive scaled Jev inference is but I assume it's really reasonable. I'm curious since, for Meta, I only see the spectacularly bad reception of Llama 4 but I dont see anything for the much better received Spark + Glimmer models that succeeded it."
+      },
+      {
+        "by": "dkga",
+        "text": "Very interesting! I taught a class this semester where one of the goals was to have students build something similar, though not exactly the same."
+      },
+      {
+        "by": "corv",
+        "text": "Post-IPO there’s less need to shill since the big bucks already changed hands"
+      },
+      {
+        "by": "xyzmrm",
+        "text": "Great stuff Show HN. It's interesting that the split between mostly negative sentiment on labs and mostly positive sentiment on models works well; I guess in general people aren't inclined to submit a story titled \"the API was uneventfully reliable today\" while a story on a price rise, a refusal regression, or an unfriendly change to a service's TOS will draw a 500 comment story in a matter of hours. A question on the weightings: are all comments weighted the same, or are they normalized by story / author? A highly emotive, viral story (e.g. the Claude ones today) could skew a week's sentiment if they're not normalized, even if model sentiment on other days is more subdued."
+      }
+    ]
+  },
+  {
+    "id": 51023153,
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "score": 297,
+    "descendants": 320,
+    "url": "https://yle.fi/a/74-20263893",
+    "comments": [
+      {
+        "by": "modzu",
+        "text": "does the state force the newspaper to redact \"ukrainian drone\" to just \"drone\" or is it the editor or is it something else? genuinely curious"
+      },
+      {
+        "by": "heohk",
+        "text": "Drooni"
+      },
+      {
+        "by": "apparent",
+        "text": "Any word on how big/heavy it was, or how fast it was moving?"
+      },
+      {
+        "by": "exabrial",
+        "text": "The entire civilized world is tired of Russia."
+      },
+      {
+        "by": "tonymet",
+        "text": "I support Finland's increased military posture, but they could also learn from Reagan & Gorbechev's strategy on coupling military escalation with economic and diplomatic outreach. I don't think they should keep the border closed, for everyone's sake. Even the US was trading grain and goods with USSR during the cold war, while both countries were capable of, and close to, mutual annihilation. Finland should deploy the landmine arsenal, negotiate a DMZ in Karelia and reopen the eastern boarder to rekindle economic activity with Russia."
+      },
+      {
+        "by": "megraf",
+        "text": "Finnish Air Force* Very interesting non the less"
+      },
+      {
+        "by": "barrenko",
+        "text": "https://dark.ronacher.eu/what-if/europe-at-war/"
+      },
+      {
+        "by": "0xbadcafebee",
+        "text": "Russia has been doing incursions into NATO countries for over a year in order to destabilize relationships and get more leeway in the Ukraine war (and further wars). I guess they're not saying outright it's Russia because they don't want to escalate, but I don't know that playing along is helpful either"
+      },
+      {
+        "by": "Betelbuddy",
+        "text": "Europe is at war and nobody wants to be the first one to say it."
+      },
+      {
+        "by": "amelius",
+        "text": "Can't we catch them and take the GPU out? Since the chips are so scarce these days ... See also: https://www.wired.me/story/nvidia-chips-reportedly-found-in-..."
+      },
+      {
+        "by": "greatgib",
+        "text": "I don't understand why we have so much administrative fuss and that we don't shoot automatically everything illegally crossing like after 1 min without identification. The signal to Russia would be more clear to not mess with Europe."
+      },
+      {
+        "by": "b3pd",
+        "text": "[dead]"
+      },
+      {
+        "by": "bu3apd",
+        "text": "[dead]"
+      },
+      {
+        "by": "type0",
+        "text": "> \"There is no military threat to Finland,\" Heikkinen stated. Romania says the same and yet Russia keeps bombing vessels in their territorial waters, it has been 3 allready. How many Finnish ships would Russia need to destroy until there will still be no military threat, or if ships are civilian and not military that means it's not a military threat but civilian threat?"
+      }
+    ]
+  },
+  {
+    "id": 51022963,
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "score": 293,
+    "descendants": 85,
+    "url": "https://github.com/erfanzar/inferrex",
+    "comments": [
+      {
+        "by": "akie",
+        "text": "If this actually works, that's great news! Running such large models at decent speeds on consumer grade machines (even if they're fairly expensive ones) is a big deal."
+      },
+      {
+        "by": "quard8",
+        "text": "this is cool! I wire'd it to my small menu app. It pairs with Meta Muse Glimmer 1.5 via muse-inference + LiquidAI LFM3-1.7B via lfm3-metal. I very well prepared to my next flight without wi-fi!"
+      },
+      {
+        "by": "Aurornis",
+        "text": "I always enjoy seeing more inference engine experiments. Some friendly suggestions: This repo contains a lot of the traps that happen with vibecoded inference engines: There are a lot of claims and jargon that make it look like a breakthrough, but it's missing most of the details that people want to see when running an inference engine. The first thing that's going to jump out is how unrealistic the benchmarks are: > Workloads: Realistic 41-token Python coding prompt and 54-token conversational prompt, 128 generated tokens each, warm weights with fresh KV/recurrent state per trial. A 41 token prompt with 128 generated tokens and 0 context is anything but realistic. This needs something reflecting real coding use with measurements out to 262K context and higher, with prompt processing and token generation measured over thousands of tokens. LLMs love to generate these unrealistically short benchmarks for some reason, so getting some real benchmarks into your repo is important. Second, you need quality measurements, too. There are thousands of projects that advertise being able to run large models in small memory footprints, but unless quality can be retained it's useless. Any project like this needs to have robust quality measurements and be able to show that to the user. This is another area where LLMs will skip the details because they're hill climbing their way to a goal like \"Run Mistral 5 Nano in 23GiB of RAM\" and output quality doesn't matter. So I would look at how the serious engines and model quantizers present this data. Even better, avoid doing your own quantization at all and utilize some community tested and trusted quantizations like what Unsloth offers. You still need to provide some measurements for output quality because there are many engine speed optimi"
+      },
+      {
+        "by": "dpweb",
+        "text": "Impressive. Qwen4-35B-A3B up to 433 tok/s fastest ive gotten yet on M5 Ultra."
+      },
+      {
+        "by": "freakynit",
+        "text": "Even more such specialised engines that I'm keeping track of: https://better-engines.online/ Try AI chat with something like: \"Best engine for my RTX 3090 with 32GB RAM for Qwen4-35b-a3b model\""
+      },
+      {
+        "by": "acceptable-scar",
+        "text": "Very curious to understand how performance compares with Splash on like M5 Max hardware?"
+      },
+      {
+        "by": "heywire",
+        "text": "I'm trying to follow this from the readme: # Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity): ./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \\ --draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080 but I'm pretty new at this and cannot figure out what format to download the models in for inferrax. I tried downloading with the hf cli, but I get a \"not a regular SafeTensors file: model-00001-of-00007.safetensors\" error. EDIT: in case anyone else encounters this issue, it was related to the way the hf cli downloads the models using symlinks between the blobs and snapshots folders. Apparently inferrax cannot resolve the symlinks. Using hf download with --local-dir does not use symlinks."
+      },
+      {
+        "by": "blobinabottle",
+        "text": "I tried on M5 Max 64Gb After many tries via Claude and DS4, I was able to run nanochonk at... 0.2t/s On Omlx I get about 90t/s without fancy finetuning"
+      },
+      {
+        "by": "ariwilson",
+        "text": "Does this work on a 32-36GB RAM Mac machine?"
+      },
+      {
+        "by": "AdamStrojek",
+        "text": "Did I understand it correctly? It not yet supports vision models?"
+      },
+      {
+        "by": "yieldcrv",
+        "text": "prism-ml we meet again"
+      },
+      {
+        "by": "throwdbaaway",
+        "text": "> Non-routed shared projections (attention, wide-residual mixers, shared experts, lm_head) shrink from 4.31 GiB (native) / 9.0 GiB (BF16) down to 2.27 GiB in MXFP4, while also accelerating GEMV decode by ~1.5×–2.6×. Your project will be blasted into oblivion in r/LocalLLaMA. At least include some KLD numbers."
+      }
+    ]
+  },
+  {
+    "id": 50999769,
+    "title": "We are entering the software singularity",
+    "score": 279,
+    "descendants": 362,
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "comments": [
+      {
+        "by": "Alive-in-2025",
+        "text": "That was an interesting read. I am very skeptical of the chart at the beginning of the piece that tries to compare characters per program over the last 70 years. It's a fascinating idea, but the number of characters in an assembly program vs a modern high level program it too abstruse. Hours of time, number of people working, and the assistance tools matter. I would expect human time on software has vastly increased of course, we have way more programmers. And we have many people who might not call themselves an engineer yet uses a tool to accomplish something in every higher level tools. Now we have AIs that take human speech, the most compact (and ambiguous) level of expression yet. I'd like to see human effort over time to accomplish tasks - and that's impossible maybe, because the tasks are different. I can use a database to reliably query, update, store information. It's a million hours of human effort and I could control it with kind of high level sql. now it's just \"store my credit card and bank transactions and other financial transactions reliably, produce a monthly report showing me how it is trending, tell me about suspicious or unusual financial movements\"."
+      },
+      {
+        "by": "glimshe",
+        "text": "I used Claude Code for a while a few months ago and it was a buggy mess. A terrible example for showing the greatness of 100% AI development. Some bugs would have been caught by very basic human QA. I'm a heavy AI user but the jury is out there about whether Anthropic understands the future of software development processwise."
+      },
+      {
+        "by": "duendefm",
+        "text": "In my experience, iterating with an LLM instead of iterating manually makes code appear fast sure but... makes one be more lazy, be less aware of the code, be less creative, have much less ownership (or feeling of) the code, have actual skill degradation. So it's hard to have some compromise, but I'm pretty sure that those that go from actually coding to fully prompting will not be those that advance the quality of new software. In other words, you can't sell your soul to the devil and still be a coder that is like an artist."
+      },
+      {
+        "by": "infeyx",
+        "text": "> We are entering the software singularity: the point at which software becomes faster to build than to plan. In my experience this has been the case for decades. The act of coding has always been the fastest part of my job. Coding was so cheap before AI that I'd often solve a problem, throw the solution away, and then solve the problem again with what I had learned. Planning and requirement capture, understanding the problem and what you should actually be building, and coordinating with stakeholders has always been the lions share of the effort for me a working engineer."
+      },
+      {
+        "by": "adam-eclse",
+        "text": "I have personally felt this shift in the last ~2 months. The ceiling seems to have been almost fully lifted on what can be accomplished by frontier models for typical software, creating a massive (and sometimes massively fun - but not always) burden on the engineer/designer to translate that into meaningfully better software without sloppifying it with a million harebrained ideas. It's a strange paradox, as the models become better the burden of work for the human increases... For those that enjoy their work its not so bad, but we all have our limits."
+      },
+      {
+        "by": "vemv",
+        "text": "> I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built: the product problem, the high level system design, the process for verifying assumptions. This only works for shipping a MVP of a given feature. Like, you want to add feature x to Claude Code, in appearance it works, it's a success, etc, but in reality, as soon as the rubber meets the road, the actual users will find many practical issues with it. Enough for the feature not to be used at all and only create resent. The appearance of correctness, of utility, is not equivalent to actual correctness and utility. Those remain the moat of rigorous, patient human beings who are passionate for their craft."
+      },
+      {
+        "by": "levzettelin",
+        "text": "As long as people do not commit their prompts into their source control and start thinking of that as their main source of truth, \"prompting\" doesn't really belong in the same graph as Assembly or the other high level languages."
+      },
+      {
+        "by": "andai",
+        "text": "Within thirty years, we will have the technological means to create superhuman intelligence. Shortly after, the human era will be ended. From the linked article: https://edoras.sdsu.edu/~vinge/misc/singularity.html How did he know that?"
+      },
+      {
+        "by": "doubtfuluser",
+        "text": "I am still seeing a bottleneck here that isn’t solved in my opinion: our capability to manage. we can now iterate super fast and build many things at once and in very quick succession. But who is checking whether what we built is useful for the product, whether it fits in, whether it is worth keeping and maintaining it. I have the feeling we pushed a lot of the burden we had before to the end of the creation, and I’m not sure if that’s a good thing. Yes we are way more productive- in creating “something”, but is this also being used? Since end of last year I have probably created more “cool things” that make my life easier than ever before. But the percentage of those that I use regularly is probably in the single digits. We are now in an abundance of software creation capabilities. But I personally think that scarcity has a pretty good track record of giving birth to really useful things. (And you almighty AI labs - don’t take that as another excuse for increasing token prices)"
+      },
+      {
+        "by": "tootie",
+        "text": "It's amazing how disruptive this has been and yet life goes on as always. I found this chart ( https://www.dallasfed.org/-/media/Images/research/economics/... ) really surprising. Neither WWII, the space race, the computer age, the internet nor LLMs have really bent the curve. I saw a take recently that the singularity happened in 1870 and we didn't notice.I retired after 25 years in tech at the moment Claude Code dropped and it just seems like my life's work was just a Tibetan sand painting to be wiped away."
+      },
+      {
+        "by": "ilumanty",
+        "text": "I know it's a bad thing to do but I simply cannot take such posts seriously if they are written by (ex) frontier labs staff"
+      },
+      {
+        "by": "nathanfig",
+        "text": "> Imagine explaining Chromium to a programmer in 1950, or Grand Theft Auto to a game developer in the 1970s I think we would have a harder time understanding their code than vice versa. But I think most app dev is going to simply be unnecessary soon. No need to build an app when the agent can do it directly."
+      },
+      {
+        "by": "cognitif",
+        "text": "> We are entering the software singularity: the point at which software becomes faster to build than to plan. Does “plan” here mean deciding what to build? And does that include the time it takes to test and get feedback? If so, then a lot of software already reached a “singularity” even before AI (i.e. not a real singularity). This is what people mean when they say “coding was never the bottleneck”. Anyway, I understand the point the author is trying to make. AI changes things dramatically, but it’s worth examining more carefully exactly what has changed."
+      },
+      {
+        "by": "samdarbonne",
+        "text": "Yesterday I sat down to write out a looking forward document for the front end of my company for the next year. I kept coming up with goals for the year but realizing I could accomplish them all probably by the end of January. It really is as Cherny describes where as soon as I can articulate it it can be built. I don't know what that means for the future of our employment."
+      }
+    ]
+  },
+  {
+    "id": 51025260,
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "score": 278,
+    "descendants": 114,
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "comments": [
+      {
+        "by": "shermantanktop",
+        "text": ">The advice for making a program fast on a modern CPU is well known: > Use as many threads as possible. A modern CPU has dozens of cores. A program with fewer threads than cores leaves the rest idle. Fast programs split their work into enough independent pieces to keep every core busy. In my experience there's a huge difference between having enough threads and \"as many threads as possible.\" Too many and you get context switch thrash. Newbies often add threads at the slightest hint of any bottleneck, ending up with 100s or even 1000s of threads on a 4 core box. The first step is to cut those down and see what is actually happening. Does Rust change that behavior? Is tokio somehow more efficient?"
+      },
+      {
+        "by": "jrflo",
+        "text": "Something like this is the real bear case for Nvidia, not an \"AI bubble pop\" IMO. Nvidia's moat is quickly eroding, they don't make their own chips, writing kernels is cheap now, and AI labs are strongly incentivized to push chip design forward. They're probably safe for a few years but it won't be long before Anthropic or OpenAI come out with their own chips that are optimized in the hardware for their models and write their own kernels."
+      },
+      {
+        "by": "jacquesm",
+        "text": "I can't make soup of the graph where the three options are compared, you'd expect the baseline (hyalite on the CPU) to be a constant, instead it goes from 98 all the way to 867 Billion cell updates per second. That's a nearly 9 fold increase where you'd expect 1.0 ."
+      },
+      {
+        "by": "LegNeato",
+        "text": "Author here, AMA."
+      },
+      {
+        "by": "antimora",
+        "text": "Check out https://github.com/tracel-ai/burn/tree/main/crates/burn-flex too; a lot of similar optimizations for CPU based backend for Burn (deep learning in Rust)."
+      },
+      {
+        "by": "JonChesterfield",
+        "text": "Main thing here is that they're one of the few people to have noticed that a GPU warp _is_ a CPU vector unit, at which point all the programming makes way more sense than with the cuda 'thread is a simt lane' model."
+      },
+      {
+        "by": "tikimcfee",
+        "text": "I can confirm this is quite true! I spent a lot of time writing CPU <-> GPU behavior verifications for highly parallel text layout and precise font behavior, and having both sides proved (a) the correctness of one to the other, and (b) gave you that 'oracle' behavior where bad float math on say, an Apple Metal chipset, gave you results not reproducible on an NVidia card. Mojo, interestingly, was a big part of this, and I highly recommend it, as well as the incredibly useful Rayon! : https://github.com/rayon-rs/rayon"
+      },
+      {
+        "by": "rfgplk",
+        "text": "> The advice for making a program fast on a modern CPU is well known True and those are generally useful high-level approaches you can take, but there's much, much more you can do once you start considering the specifics of modern CPU arches. You have to consider the interplay between the frontend (instruction fetching, branch prediction, decoding, uops) and the backend (ooo inst scheduling, execution ports, load/store throughput, latency) (see agner fogs inst tables). Ideally, you want the frontend to continuously supply the backend with enough independent uops to saturate the relevant execution ports without introducing bottlenecks elsewhere. Even two CPUs implementing the exact same ISA can have substantially different throughput and latency for the same instructions. Implementing SIMD alone won't guarantee efficient execution, if your CPU has a split 256-bit vector unit, oftentimes it's actually faster to roll a 128-bit vector variant rather a full 256-bit wide path. If you're serious about writing optimized code, you generally have two options: target a broad architectural baseline (say, AVX2 with 256-bit wide vector units) and make reasonable compromises across microarchitectures, or write dedicated kernels per CPU microarchitecture, with runtime/comptime dispatch. The latter is precisely why high-performance numerical libraries contain so many implementations of the same operation, and why they're hard to beat. And of course you'll get the old \"the compiler optimizes really well\", and it's true. But very, very often it actually fails to lower the code to optimal assembly, so you get stuff like register pressure, stack spilling, poor instruction scheduling (common in autovectorization), and poor execution port utilization."
+      },
+      {
+        "by": "npalli",
+        "text": "From Claude, tried to see where C++ is --- I ported it to standard C++26 std::simd and ran both versions. They gave the same checksum (66468411924) and about the same speed: 5.0–5.2 s for C++ and 5.2–5.8 s for Rust. On SIMD, C++ is ahead on standardization. The Rust version needs #![feature(portable_simd)], so it's nightly-only, while std::simd is in the C++26 standard."
+      },
+      {
+        "by": "AdamStrojek",
+        "text": "I personally try to support WebGPU in my applications. Unfortunately many algorithms are prepared to run on CUDA only and then later you need to port it yourself to run in other environments. My force alignment library is only 2x slower then same code running on GPU. Not everything needs to be GPU accelerated"
+      },
+      {
+        "by": "tayo42",
+        "text": "Is it not explained how they compile the code for a CPU and GPU and get it to launch? Did I miss it?"
+      },
+      {
+        "by": "slashdave",
+        "text": "No reason every task has to be faster on a GPU, who believes otherwise?"
+      },
+      {
+        "by": "charcarr",
+        "text": "pedantic mode is so appreciated. great read."
+      },
+      {
+        "by": "0x00cl",
+        "text": "Will you contribute back to the 'hyalite' project? Or will you take this free project/code and call it vectorware(tm)"
+      }
+    ]
+  },
+  {
+    "id": 51019777,
+    "title": "Microsoft's 1.4B Buildings",
+    "score": 204,
+    "descendants": 36,
+    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "comments": [
+      {
+        "by": "2snarky4karma",
+        "text": "> There is a large gap between Australia and Hawaii where there isn't any coverage, including for New Zealand Will no one think of the kiwis.."
+      },
+      {
+        "by": "jasoncartwright",
+        "text": "This dataset is fun to play with. \"Which way the UK’s buildings face\" https://claude.ai/artifact/JY93yn8VBusUoQwdaECpco"
+      },
+      {
+        "by": "mdayan",
+        "text": "[dead]"
+      },
+      {
+        "by": "bjoshi9",
+        "text": "[dead]"
+      },
+      {
+        "by": "Kuyawa",
+        "text": "Amazon, Greenland, Siberia, Yukon, Sahara, Antarctica are the only spots humans haven't conquered yet. We've been there, we just don't want to be there"
+      },
+      {
+        "by": "andai",
+        "text": ">There are other cases where a single building is detected as two, or two buildings next to one another are detected as a single building. This confuses me. That example image looks pretty clean, even for an old school method like OpenCV + Python scripts. How does it fail that badly?"
+      },
+      {
+        "by": "Aboutplants",
+        "text": "I’ve wondered if any of the frontier labs are actively modeling the world using all available data (satellites, video, images, etc). Google would be the one with the most data to facilitate this I imagine."
+      },
+      {
+        "by": "jillesvangurp",
+        "text": "Interesting findings and edge cases. At scale, we're still stuck using relatively primitive algorithms. Tried to make this point to a colleague recently. LLMs like GPT Astra 6.3 could do a much better job. But scaling that to doing that 1.4B times is still going to be a bit expensive and slow. On the other hands, we have people building photo realistic models of entire cities from photos and map data now. So there's that. I've been playing with using LLMs to create floor plans and building virtual twins for indoor mapping. Recently, I've been getting very good results with this. ChatGPT can do a very decent job of this if you give it enough to work with. BIM, if available at all, and related stuff is a combination of too detailed and incomplete for this stuff. Basically architects usually don't concern themselves with all the clutter that goes into buildings after it is constructed. And that stuff (room assignments, furniture, space dividers, etc.) is relevant to mapping things correctly for end users. Also, they don't care about technical drawings but would like a nicely abstracted/schematic view of their building. Maps are intentionally abstract and provide a filtered view on reality. Mostly this stuff is unmapped or poorly mapped at best. Fixing that used to require a lot of manual work, which is whole reason why this is the case. We've been looking at building outlines as one of the data pieces to bootstrap creating site maps. There are many issues with these outlines when you try to fit indoor floor plans to them. First they are often not exactly the same dimensions and less detailed for obvious reasons. Also their position in GPS is an approximation. This really matters when you try to line up entrances on the floor plan (cm accurate) with a map that is at best a "
+      },
+      {
+        "by": "jasoncartwright",
+        "text": "I always enjoy this guy flexing his setup in a paragraph near the top :)"
+      },
+      {
+        "by": "shrx",
+        "text": "The edge cases are the bane of any sufficiently large dataset. The Pareto principle between spinning up an MVP and handling them all can be extremely lopsided. In the end it still requires a lot of manual work and human decisions, or accepting compromises."
+      },
+      {
+        "by": "IshKebab",
+        "text": "The quality looks extremely bad, like they didn't use AI or something. What's going on there?"
+      },
+      {
+        "by": "andai",
+        "text": "Sounds like a job for AI? If we can find ancient ruins buried under the trees, surely we can find the buildings visible from space! My AI agents found an unmapped Maya site? https://news.ycombinator.com/item?id=50452455"
+      }
+    ]
+  },
+  {
+    "id": 51021542,
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "score": 197,
+    "descendants": 119,
+    "url": null,
+    "comments": [
+      {
+        "by": "v3ss0n",
+        "text": "I am using it daily since 0.1 version and it is the best harness so far for me. - It's read , write , edit , glob tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even with models that aren't big or good enough do really well with it. After juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most bang from the models i have used. It knows when to do planning and testing , when it is not necessary, when it needs to do multiple suagent swarms, when it needs to do long running process and it can properly communicated with long running background process without interrupting them. I havent face any breaking bugs so far. Hermes , OpenCode struggles on those and buggy. The models i have used with : Deepseek 4.0 GLM 5.3 (most used , 97% of my time with it) Qwen 3.8 27b Deepseek 4.1 Flash (latest) Nemochonk Nano I had also build new plugins for it . DSH Session Search plugin which it can search from its own session and then learn what it needs for new projects (i found it better than using memory databases) . and GitFrame plugin to generation Animated video presentations."
+      },
+      {
+        "by": "rubidium",
+        "text": "Maybe to add on, what harness do people use that isn’t Anthropic or OpenAI? For full vibe coding, I’ve been gravitating toward just visual studio with copilot since I can choose models. I don’t want to be tied to one LLM vendor. I’d prefer something more independent. Hermes was ok but not quite there when I tied 2 months ago. Other recommendations?"
+      },
+      {
+        "by": "abalashov",
+        "text": "As a huge Reasonix harness fan, I recently learned, in a comment thread on my own primer about open weight models[1], that Reasonix has been retired because its prefix cache-aligned parlour trick was moved straight into DeepSeek Harness itself. So, I guess I'll have to try it now! [1] https://gist.github.com/abalashov/8d0dcc9f036381b235c0e22954..."
+      },
+      {
+        "by": "RALaBarge",
+        "text": "I was looking through the different plugins and found 34 or so that looked interesting based on what I could tell (they are all in Mandarin) and had DS go through them and we talked out the features I wanted the most from all of them, and we just wrote a local stdlib version for everything instead of using them verbatim. I am excited to use it as my \"main\" harness for a while."
+      },
+      {
+        "by": "SillyUsername",
+        "text": "Went to install it but found it sent telemetry by default to DeepSeek, so I went with Piclaw instead."
+      },
+      {
+        "by": "seanmcdirmid",
+        "text": "I use DSH Web, I started out with desktop but needed something that fit in a chrome tab and could be accessed remotely. It is pretty good for local models + DeepSeek, and pretty hackable as well. I got Gemini on Antigravity create a subagent execution framework for it so I could try out local models, so I rarely use it as a harness for direct user interaction (although I can definitely use it like that). I think it would be ok as a daily driver if DeepSeek offered a subscription like Google did, but it doesn't and my local models aren't good enough to replace frontier model needs."
+      },
+      {
+        "by": "vblanco",
+        "text": "I use it for long term agentic work, on a VM i have on a second PC. I like it a lot, but i still do more \"hands on\" coding with CLI and western models, so DSH is kept for background work and swarming. What i like the most of it is that its a very very solid harness, with web-ui so i can hook through LAN to it while it works on its own machine, and i keep customizing it with its own extra UI setups and systems, depending on the project im doing. I think its the best \"GUI\" based harness, particularly due to the extensibility of it."
+      },
+      {
+        "by": "anigbrowl",
+        "text": "The best, cannot imagine using anything else or going back to an IDE. The ability to customize it coming and going is unrivalled."
+      },
+      {
+        "by": "KronisLV",
+        "text": "Tried it out, seemed nice in that it can modify its own configuration without too much issues, like OpenCode (e.g. I wanted to change the context size for the modelts to 448k and compact at 400k, cause they really don't ever benefit from 1M). At the same time, it's missing some features like deleting sessions, only archiving is available - you'd have to write such a basic feature yourself. There are some nice plugins, you can configure how many sub-agents and how much nesting you want to allow etc., but I still think that OpenCode feels a bit more polished and nice to me. The DeepSeek V4.1 Flash 1214 model though is both affordable, fast, and kinda stupid sometimes. Very much feels like I get better results in letting Neon or any other SOTA or near-SOTA model boss those models around as workers on bounded tasks. Then they're really great (even the official API gives me 200-300 tokens per second), can't imagine that I would have happily paid for the tokens of some provider, but here we are."
+      },
+      {
+        "by": "orbital-decay",
+        "text": "It works fine but \"everything is a plugin\" with weak contracts leads to an extremely chaotic ecosystem and permanently broken and bloated setups. Same problem as Pi, basically. I've switched to a custom GUI harness tailored to my use cases, native and lean."
+      },
+      {
+        "by": "Kuyawa",
+        "text": "I've been using it since DeepSeek was a web chat, then CLI, then web app as node package, then a macOS app as DeepSeek Harness is today Since day one I used it to build apps, tools, games, web pages, copy everything I saw, decompile, recompile, reverse engineer, I've built dozens of apps and tools for personal use, even I asked her to create a language from scratch optimized for AI tokenization and she delivered. She's a fucking genius. So I just build apps for me, that facilitate my work, make me happy, entertain me while she works on my projects, if they make money good, if not I don't care as I am retired but refuse to let go on building stuff My journey started with just $2 paid with Paypal while all other AI providers just refused to even open their page as I live in Venezuela. They gave me the chance, a small hole to peek at the promise land so I could create my own, and only for that I am eternally grateful to them I have no complains at all, totally recommended * On average, any finished app/tool can take a couple of hours to build and $5 in total"
+      },
+      {
+        "by": "ccapo",
+        "text": "I have been using zot.sh for my harness. It's a single golang binary, and it supports plenty of providers, including running models locally (I have llama-server running as a service). There are extensions that add functionality, but it is less mature and fewer options then Pi. For instance, to get the web search extension to work properly, I have to run a SearXNG service (I had difficulty connecting to the publically available options). Despite that it suits my needs and use cases, and I like the small foot-print and the short start-up time."
+      },
+      {
+        "by": "Sprakle",
+        "text": "I just started using it and my first experience wasn't great. Using Deepseek 4.1 flash 1214 on Low effort, I asked it to identify a train from a photo. It spent 30 minutes and 8.4M tokens going around in circles before coming up with the wrong answer. I think most of it was struggling with search engines and websites blocking it. Claude got it in 20 seconds! Which is mildly annoying because I'm trying to move to open models."
+      },
+      {
+        "by": "rootsudo",
+        "text": "Chinese model does what I want when I want. Doesn't sabotage. Half price during USA day/China Night = value, great, and fantastic. If this pressure is removed, we would be in an AI dystopia."
+      }
+    ]
+  },
+  {
+    "id": 51002059,
+    "title": "Learn You Galois Fields for Great Good",
+    "score": 156,
+    "descendants": 16,
+    "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+    "comments": [
+      {
+        "by": "ambicapter",
+        "text": "Quick question, is this definition of a Group missing the closure property? \"\"\"A Group is defined as some operation (+) defined over a set of \"numbers\" which follow these rules: Associativity: (a + b) + c = a + (b + c) Identity: one of the numbers e acts like a \"zero\": a + e = a, e + a = a Inverse: each element a has some unique element b where a + b = e \"\"\" While trying this exercise \"\"\"Exercise: Explore n=4 modular-arithmetic over multiplication using the set {1, 2, 3}: (a) give a counter-example for why this is not a Group\"\"\" I found a \"counter-example\" where 2 * 2 is not within the set, but that's not one of the properties given. Does that count as a counter-example? edit: I suppose by exhaustively trying all inverses possible for 2 we also find there is none that satisfies the Inverse property. This is the difficulty with trying to learn things with LLM. They will happily say \"Yes, you're right!\" and you really have no fucking clue."
+      },
+      {
+        "by": "flufluflufluffy",
+        "text": "Highly recommend “A Book of Abstract Algebra” by Charles Pinter as another resource, which, as far as I recall, is also very accessible."
+      },
+      {
+        "by": "sltkr",
+        "text": "Great writeup. Two small comments on the section on Reed Solomon codes as linear codes: 1. I was surprised to see LU factorization show up; isn't the simpler/more obvious way to decode by inverting the code matrix using Guass-Jordan elimination? This also requires O(n^3) time in the general case. 2. On non-Vandermonde generator matrices: > This observation leads us to non-Vandermonde encoding matrices that have this same key property. We saw previously that we could construct Systematic Matrices. But, we could also use Cauchy matrices and these can lead to an interesting class of codes. A rarely mentioned fact about deriving a systematic code from a Vandermonde matrix (in the way that is described in the blog post) is that the bottom part (the generator matrix) is actually a Cauchy-like matrix, so these two constructions aren't as different as they first appear."
+      },
+      {
+        "by": "falcor84",
+        "text": "I assume it borrows the name from Learn You a Haskell for Great Good [0], and I can't help but feel that it loses a lot of that Borat elegance by dropping the \"a\". [0] https://learnyouahaskell.github.io/introduction.html"
+      },
+      {
+        "by": "notcoffeetable",
+        "text": "My doctorate research was in Galois theory in positive characteristic. It's exciting to see this type of write up as it's a very strong toolkit that we don't see applied as widely as I believe it can be. Will be reading though, a rust implementation is relevant to my interests."
+      },
+      {
+        "by": "pstrlabs",
+        "text": "[dead]"
+      },
+      {
+        "by": "dboreham",
+        "text": "For some reason this stuff was the one thing from college that I found very interesting."
+      },
+      {
+        "by": "egonschiele",
+        "text": "Abstract algebra is extremely fun and this feels like a great intro to it. Also appreciate the LYAH callout :)"
+      },
+      {
+        "by": "vintermann",
+        "text": "It's been a long time since I saw a Haskell meme template in the wild."
+      },
+      {
+        "by": "fintler",
+        "text": "I love the milk and cookies (and meth) writeup: https://xorvoid.com/milk_and_cookies.html"
+      }
+    ]
+  },
+  {
+    "id": 51001215,
+    "title": "C Appreciation: Curl",
+    "score": 155,
+    "descendants": 46,
+    "url": "https://aartaka.me/curl.html",
+    "comments": [
+      {
+        "by": "charonn0",
+        "text": "> I’ve been following Daniel Stenberg for a while. He’s a perfect example of an Open Source maintainer. Caring, communicative, structured, and knowledgeable. I reported a bug in libcurl once; I even identified the line of code, the problem, and the fix. Daniel replied that it sounded like a good idea for a pull request, and then he basically held my hand through making the change and submitting it. My first ever contribution to a codebase that wasn't my own lone-wolf hobby project!"
+      },
+      {
+        "by": "asveikau",
+        "text": "There is a tendency of people to see patterns which are unfamiliar to them as hacky or ugly or brilliantly ingenious. curl is a legendary project, don't get me wrong, but if you have spent a long time reading and writing C code, this stuff is not too surprising. If you're interested in reading C code and learning things, sqlite3 is another one I'd recommend. If you want some examples that may not be as positive, I learned a bit of folklore from reading old X11 code or Win16."
+      },
+      {
+        "by": "kstrauser",
+        "text": "I think of Curl as a crowning achievement: Daniel Stenberg is sufficiently brilliant that he could build something so inherently complex, with such catastrophic security implications for getting it wrong, and make it so reliable that it can be a foundation of a great many network connections, in freaking C. There are comparatively few programmers, or teams of programmers, capable of pulling that off. It's like finding a shining metropolis full of happy, healthy, productive citizens where the buildings are made of sewing needles and flea saliva. Not only is a an impressive accomplishment on its own, but it's especially so giving its foundations. Very cool stuff."
+      },
+      {
+        "by": "tonymet",
+        "text": "The lesson of this article should be : cynics are miserable in everything they do. I look at that code, written 30 years ago, built into billions of devices, with awe that that the author had the ingenuity to work around the platform rather than being constrained by it. And because of his efforts, and genius, curl has provided so much utility to so many people. Everywhere I've used curl, it's made my life easier. thank you daniel! But some are so cynical to point at that success as somehow an example of how the platform failed. With the benefit of hindsight, after using curl for so many great things. The best they can do is say it looks ugly, because they don't understand it. or their IDE doesn't autocomplete it as easily. If only curl was written in lisp. It would have been so pretty. And also, useless."
+      },
+      {
+        "by": "ReDress",
+        "text": "[dead]"
+      },
+      {
+        "by": "creaktive",
+        "text": "I’m maintaining the libcurl binding for Perl for over a decade. I wish more people could appreciate how awesome curl really is! Big thanks for this article."
+      },
+      {
+        "by": "dboon",
+        "text": "> The project is really committed to supporting many compilers and systems and supporting libraries. Laudable, even if it results in… that. (This comment being about CURLINC_OFF_T_C_HLPR2)\\ ## was standardized in C89, so you're either talking about a compiler older than that standard or which implements it very poorly. Now, I'm not trying to nitpick one random example from an article that's packed with great tips and tricks. Rather to say that there's a line between \"extremely portable\" and \"dead code\", and in my experience writing a single header standard library replacement for C, \"extremely portable\" is a lot less daunting than you'd think! I, however, am not the backbone of the entire internet, so my definition of portable is probably a hell of a lot looser. Just to say not to be too intimidated if you're authoring a C library!"
+      },
+      {
+        "by": "kergonath",
+        "text": "It is fascinating and very hacky and overwrought. Very neat and interesting, but I would not want to maintain this. That said, I knew it already, but Daniel Stenberg deserves a fair amount of praise for the work and care he puts in curl."
+      },
+      {
+        "by": "Waraqa",
+        "text": "Curl supports 112 operating systems https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-w..."
+      },
+      {
+        "by": "Waraqa",
+        "text": "I see the article appreciating the curl developer rather than C."
+      },
+      {
+        "by": "gruntled-worker",
+        "text": "[flagged]"
+      }
+    ]
+  },
+  {
+    "id": 51028704,
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "score": 140,
+    "descendants": 142,
+    "url": null,
+    "comments": [
+      {
+        "by": "RGS1811",
+        "text": "Pragmatism as Anti-Authoritarianism by Richard Rorty It is a marvel. I’ve gone through a lot of philosophical shifts in my 40 years and I’ve read a lot, and he manages to compact so much insight with such humble simplicity in so little text. I’ve gone over the book four times since I found it in 2025. It’s absolutely brilliant."
+      },
+      {
+        "by": "diego_sandoval",
+        "text": "The Power of Now, Eckhart Tolle. It helped me get out of the worst time of my life. I'm a very analytical, and philosophically materialist person, so I had to make an effort to get into it with an open mind, but it was 1000% worth it. And after you read and understand The Power of Now, read the Tao Te Ching."
+      },
+      {
+        "by": "something2",
+        "text": "Debt by David Graeber . To be fair, most of it is a slog to read and after reading it I found out that there was a lot of controversy on the legitimacy of some of the history in the book. However, the first chapter of the book really challenged my internalized notion that owing someone a debt was a moral failing. It challenges the idea (through example and even through folklore) that outright forgiving a debt does not necessarily mean being immoral to the lender. I've never had a book so quickly change my mind on something I had previously thought of as a intrinsic moral."
+      },
+      {
+        "by": "chuankl",
+        "text": "Probability Theory: The Logic of Science https://www.goodreads.com/book/show/151848 Before I read this book, probability and statistics never made much sense to me, even after taking a college-level course on the topic and reading books such as The Signal and the Noise. I understood how dice throws can be modeled as probability, and I knew how Bayesian analysis and base rates work. But, before I read this book, probability and statistics were still merely useful techniques that I sometimes applied in limited situations, nothing more. After reading this book, probability and statistics finally \"clicked\" for me. More than that, it shifted my entire world view. I stopped thinking about my knowledge and understanding of the world in black-and-white terms, but in terms of incomplete information with associated evidence strength. I thought I understood Shannon's information theory before, but this book helped me gain a new level of insight. I laughed out loud when I read section 5.8, titled \"Bayesian jurisprudence\", because it was so out of the blue and yet entirely fitting. I still understand only about half of the book. Yet every page I actually understand is pure gold. I am sad that ET Jaynes passed away before he could finish the book. Yet I am grateful that the book was published (in its incomplete form)."
+      },
+      {
+        "by": "d-lisp",
+        "text": "The \"Tractatus Logico-Philosophicus\" from Ludwig Wittgenstein. It helped me realize most of the important/interesting things were almost always unreachable from the philosophical/rational/logical standpoint: it helped me realize I had the choice to judge what is good, wise, beautiful and fair."
+      },
+      {
+        "by": "inerte",
+        "text": "Designing Data-Intensive Applications. For a few weeks after reading it I wanted to quit my job and work on distributed systems. SO many things clicked after reading this book... from memory to quorum replication it all made more sense."
+      },
+      {
+        "by": "m-hodges",
+        "text": "Central Banking 101 , Joseph Wang https://www.goodreads.com/en/book/show/56863052-central-bank... I came into it with a casual understanding of monetary policy. I'd read books like Too Big to Fail and generally followed what the Fed was doing, but didn't have much understanding of the mechanics. This taught me a ton about the powers the Fed does and doesn't have, and how much of the money creation popularly attributed to the Fed happens through commercial bank lending. It's a short book, and Wang spends remarkably little time on anything other than explaining how the financial system works. I learned something on nearly every page."
+      },
+      {
+        "by": "andersco",
+        "text": "Michael Pollan’s In defense of food. His one piece of diet advice is the only advice you will ever need about eating: “Eat food. Not too much. Mostly plants.” https://en.wikipedia.org/wiki/In_Defense_of_Food"
+      },
+      {
+        "by": "seizethecheese",
+        "text": "Probably none, I simply don’t think a single page can hold a candle to real world experience. My best answer though is The Enchiridion https://www.gutenberg.org/cache/epub/45109/pg45109-images.ht... . It’s sort of condensed self help from ancient stoicism, but reading it changed my life (went down a rabbit hole reading more stoic)."
+      },
+      {
+        "by": "dswilkerson",
+        "text": "Zen Mind, Beginner's Mind by Shunryu Suzuki: https://www.shambhala.com/products/zen-mind-beginners-mind I went on to study Zen with professional monks. Zen was part of my life from then on. This book literally changed my life."
+      },
+      {
+        "by": "317070",
+        "text": "Antifragile from Nassim Nicholas Taleb I had already been thinking about the field of decision making under uncertainty for a long time, and the book managed to articulate a lot of what I suspected to be wrong. It is also dense on novel ideas I had not read anywhere else yet. I also wanted to say I'd recommend David Graeber, but while his books had a lot of novel ideas, he is so wordy the density is rather low."
+      },
+      {
+        "by": "mmillin",
+        "text": "Becoming a Technical Leader by Gerald Weinberg. And in fact most of his books that I’ve read give me this feeling. They’re so dense with years of wisdom condensed into each page, while still being easy and enjoyable to read."
+      },
+      {
+        "by": "cs_pupil",
+        "text": "Code: The Hidden Language of Computer Hardware and Software by Charles Petzold https://www.goodreads.com/book/show/44882.Code?ac=1&from_sea... I read it when I was younger, but it was this type of book for me."
+      },
+      {
+        "by": "ryanchants",
+        "text": "On Food and Cooking: The Science and Lore of the Kitchen by Harold McGee Back when I was a line cook in fine dining I kept a copy of it above my station. I'd read it every chance I got. I still pick it up and read sections occasionally. The density and conciseness of the information while still being clear and understandable is really something to be respected."
+      }
+    ]
+  },
+  {
+    "id": 51022194,
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "score": 121,
+    "descendants": 17,
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "comments": [
+      {
+        "by": "ghhrasdt",
+        "text": "I hope they aren’t doing an NHM and moving everything to S3 rather than their own sovereign storage."
+      },
+      {
+        "by": "pjc50",
+        "text": "\"Despite recent challenges\" = https://www.bl.uk/about/cyber-attack Yes, it's taken them _years_ to get back to functional. They're catastrophically under funded."
+      },
+      {
+        "by": "joelanman",
+        "text": "this is from January? more recent update: https://www.bl.uk/stories/blogs/posts/uk-web-archive-returns..."
+      },
+      {
+        "by": "deepvibrations",
+        "text": "Had no idea they existed...Kudos to the team for their work, I hope they get some meaningful funding!"
+      },
+      {
+        "by": "srcmode",
+        "text": "[dead]"
+      },
+      {
+        "by": "shevy-java",
+        "text": "> Despite recent challenges, the UK Web Archive team remains dedicated to safeguarding the nation’s online heritage. That's good. Yesterday I was trying to use the wayback machine, about an old archive hosted at Anna's Archive. Well - the wayback machine had no working snapshots. We really need to re-consider the whole web-stack. It is clearly no longer working. Too many things just vanish and disappear; Anna's Archive won't be the last taken down by corporate greed. Edit: The old URL was https://www.annarchive.com/fighting_fantasy.html , respectively https://the-eye.eu/public/Books/rpg.rem.uz/ . Web-Archive could not find any snapshot when I tried it yesterday. Today, just now to verify this, I tried it again but https://web.archive.org/ was totally down, and when I tried it a minute later, it stated \"Temporarily Offline - Internet Archive services are temporarily offline.\" We really need solutions here. The world wide web is not exactly super-young anymore. People in the future will wonder why we allowed so many websites and content to just vanish forever."
+      },
+      {
+        "by": "arjie",
+        "text": "This thing is only 2.5 PB? 1 4U storage server could hold the whole thing. At the least, for disaster recovery, they could have run some kind of Library@Home program that splits the share across multiple private participants, encrypted if sharing is prohibited by law. They still can do this, but it seems to me that most of these web archives are limited in this way because they cannot let others act as mirrors."
+      },
+      {
+        "by": "lerraric",
+        "text": "[dead]"
+      },
+      {
+        "by": "aishli",
+        "text": "Keep up the good work!"
+      }
+    ]
+  },
+  {
+    "id": 51028154,
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "score": 119,
+    "descendants": 30,
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "comments": [
+      {
+        "by": "b112",
+        "text": "\"I dissolved the epoxy package in boiling sulfuric acid to expose the silicon die inside.\" -- \"No wait I can explain!\" (pulled over, as cop asks why he has a vat of boiling sulfuric acid)"
+      },
+      {
+        "by": "auslegung",
+        "text": "Growing up in the 80s we had Christmas tree lights that would play some carols, I was hoping this post was about that. Those lights are always in my memories of Christmas, very nostalgic. You could set them to flash to the rhythm, or just play music, or just stay lit"
+      },
+      {
+        "by": "avidiax",
+        "text": "The linear feedback PRNG divider is quite interesting, but I didn't catch how this is better than a counter. Ultimately, you only have n bits of state space."
+      },
+      {
+        "by": "ajxs",
+        "text": "Something interesting: These audio greeting card chips are frequently re-purposed to control the frequency of the flicker in electronic tea lights!"
+      },
+      {
+        "by": "bnc319",
+        "text": "Reminds me of the guy who modded his Volvo 240’s open door chime: https://youtube.com/watch?v=pZ301QEoo9Y"
+      },
+      {
+        "by": "nxobject",
+        "text": "Bless the poor engineer who had to encode the music by hand and do the ROM masks."
+      },
+      {
+        "by": "HelloUsername",
+        "text": "Whoa this is very cool, thx!"
+      },
+      {
+        "by": "sakopov",
+        "text": "When I was a kid in Russia, we used to use these chips to make music doorbells in my electronics club."
+      },
+      {
+        "by": "andyjohnson0",
+        "text": "As a software person the hidden complexity in these tiny devices always fascinates me. They used a shift register to save a few transistors, but the chip also has test connectors, for example. Since the device was made in the 80s, I'm assuming it was manually taped-out. How many engineers would have been involved in designing it? The efford that they seem to have gone to seems to be disproportionate to what I'd naively expect the chip to sell for, even with huge production runs. Anyone have insight into this?"
+      },
+      {
+        "by": "arbuge",
+        "text": "Something like that in these, except that it plays the Happy Birthday tune... https://lotuscandles.com"
+      },
+      {
+        "by": "comrade1234",
+        "text": "I love these stories of someone analyzing/reverse engineering something when if they could just ask the guy who did it they'd just know. Maybe with llms and everyone's content digitized there will no linger be mysteries."
+      },
+      {
+        "by": "4silvertooth",
+        "text": "Can we take a tiny llm model and make a chip out of it?"
+      }
+    ]
+  },
+  {
+    "id": 51022222,
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "score": 114,
+    "descendants": 82,
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "comments": [
+      {
+        "by": "collinmcnulty",
+        "text": "It’s fascinating how glasses have become fashionable to the point that sometimes people wear them without needing them. I wonder to what extent the development of contacts, such that wearing a visible aid is always o choice, spurred that change."
+      },
+      {
+        "by": "bookofjoe",
+        "text": "I gave anesthesia for early cochlear implants from 1977-1983. They were the worst possible cases for an anesthesiologist because: 1. They lasted 8-10 hours, utterly boring and noneventful. 2. The surgeon, Dr. Paul Lambert, one of the few in the U.S. granted permission to insert these frontier devices, was silent throughout as he looked into his microscope, seated alongside his first assistant, the Head & Neck Surgery Division Chief Resident, also looking through his microscope (in those days there were NO female residents in that division at UCLA) and also silent. The only sounds in the room were the muted beep of the EKG machine and the faint cycling of the ventilator. No reading by the anesthesiologist permitted, regardless of the fact nothing ever happened."
+      },
+      {
+        "by": "1a527dd5",
+        "text": "There is very interesting rabbit hole to go down here. Some of the deaf community are vehemently against hearings aids and the like. I don't really understand why, my best guess was that it's deaf-culture - which is _valid_ and maybe it feels like that is taking away from it?"
+      },
+      {
+        "by": "closingreunion",
+        "text": "Nice chrome, choom."
+      },
+      {
+        "by": "arjie",
+        "text": "This will be very cool when they come out. With the combination of genetic selection, gene therapy, and technology everyone is going to have the power of hearing. My hope is that we’re able to conquer other senses just as well in the coming years. For the moment, this is personally interesting because I carry a particular gene variant that, if homozygous, would have caused me to have rapidly degenerative hearing loss. As it so happens, my wife carries another half. We’ve genetically selected our first daughter but the number of embryos we had in total weren’t sufficient for us to get an unaffected second. Only time will tell if we get there or we have to use our affected ones, and if we do then we shall have one of these implants installed once hearing degenerates. I’m hoping the gene therapies make it past trial pretty quick so that they’re available to people like us (heterozygous two different variants)."
+      },
+      {
+        "by": "rosslh",
+        "text": "I'm not sure I love this framing. There are obvious benefits to individuals around waterproofing and protecting the electronics of these devices, but racing to make them \"invisible\" feels like this is some shameful thing to hide. Then again, there is stigma around disability so if people want to avoid discrimination or bias this way, I can understand that."
+      },
+      {
+        "by": "ricardobeat",
+        "text": "Has anyone tried going the opposite direction and designing fashionable devices, or cyberpunk inspired hardware that people might want to wear?"
+      },
+      {
+        "by": "rokicki",
+        "text": "There is so much misinformation about cochlear implants in these comments. For most people, cochlear implants work well and give nearly full access to spoken language to folks who no longer have that. Learning ASL is an excellent idea (for anyone, not just the hard of hearing) but it is not easy and gaining fluency pretty much requires immersion into the Deaf community. And even if you learn ASL, it's unlikely all your spouse, your family, and your friends will do so. Music can be challenging for implantees; some continue to use a hearing aid in one ear to aid in music comprehension. For me and many others, music comes back in spectacular form, but it does take rehabilitation and practice. Yes, for some folks cochlear implants do not restore \"normal\" hearing. But for decades they have been the standard of care for most hearing loss for which hearing aids do not suffice. For me and most people who recieve them, they are truly a life-saving medical miracle. Almost every aspect of my life has been dramatically improved by receiving bilateral cochlear implants. Having difficulty understanding at family dinners? Do you avoid parties because you have no idea what's going on? Is it hard to understand on the telephone? Then talk to an actual recipient. If you are hard of hearing and are having difficulty with hearing aids, talk to a cochlear implant audiologist. They are generally fully covered by insurance and can get you back into the swing of things."
+      },
+      {
+        "by": "menomatter",
+        "text": "As someone with unexplained acquired HFHL I am hoping there will be better biological and restorative treatment in the near future but progress on this front is also much welcomed."
+      },
+      {
+        "by": "interludead",
+        "text": "The harder question may be what happens 10 or 15 years later. With external processors, you can get newer hardware as it improves"
+      },
+      {
+        "by": "rfabbri",
+        "text": "[dead]"
+      },
+      {
+        "by": "jviewes",
+        "text": "[dead]"
+      },
+      {
+        "by": "CatalystAIBio",
+        "text": "the engineering constraint behind \"invisible\" is mostly the external processor and the link across the skin. today's implants still rely on a magnet plus an inductive coil to get power and data to the internal receiver, which is why there is a visible bit behind the ear and why MRI compatibility and magnet strength are such a headache. fully implanted designs have to solve a rechargeable battery that lasts years of daily cycling, a microphone that works under skin or in the ear canal, and a way to upgrade signal processing without another surgery. electrodes are the other half, current arrays can't get close to the spiral ganglion so the frequency resolution is coarse, which is why music and noisy rooms stay hard. making the hardware disappear is nice, but better spectral resolution would change people's daily life more."
+      }
+    ]
+  },
+  {
+    "id": 51026488,
+    "title": "What happened to SkyMall's IP addresses?",
+    "score": 112,
+    "descendants": 33,
+    "url": "https://quin.fyi/posts/skymall.html",
+    "comments": [
+      {
+        "by": "Scoundreller",
+        "text": "There was a 2001 bankruptcy of a Canadian retailer, Dylex (owner of BiWay if you’re Canadian and over 40). Sometime around 2019, someone was poking around and came across the IPs still assigned to them. Of course the bankruptcy was long wrapped up by then, but they re-opened the bankruptcy to sell off the IPs and issue another dividend to creditors. Now they’ll get 72 cents on the dollar instead of 71 (ignoring the time value of money) 65k addresses for about CAN$1m bought by Equinix (dividend cheques were for $750k + commission and lawyer/accountant costs) > On April 9, 2019, Shane Fernandes of 1860218 Ontario Inc., operating as IP4Group (“IP4Group”), contacted KSV and advised that, based on his searches of the American Registry for Internet Numbers, Dylex is the registered holder of 65,530 internet protocol numbers (the “IP Numbers”) and that such IP Numbers could have significant value. IP4Group further advised that it may be able to obtain offers for Dylex’s interest in the IP Numbers but would only do so provided the trustee would be willing to remunerate IP4Group on a percentage basis, in the range of 17% to 20% of the sale proceeds. KSV agreed to this on the basis that any remuneration paid to IP4Group would be subject to Court approval. https://cdncases.alixpartners.com/docs/default-source/insolv..."
+      },
+      {
+        "by": "ivan888",
+        "text": "It's interesting for assets like this to be managed and \"owned\" by such relatively non technically focused entities. A toy retailer needing to acquire a block of IP addresses? In the current day, the answer would be to use a cloud provider that obscures this entire process"
+      },
+      {
+        "by": "ramesh31",
+        "text": ">\"I'd given about as much thought to SkyMall having IP addresses as I suspect most of you have, but now that I knew they had 2,048 of them I wanted to know what the hell they'd done with them.\" Makes perfect sense when you think about the business and the timing for just a second. Massive B2C consumer goods brand with their own established marketing channels right when the web browser was invented, and in those very early pre-dotcom days there were no established services for IPs; you just had to roll your own. That was probably a really cool and fun engineering shop to be a part of at that time, their e-commerce traffic must have been right near the top of the web."
+      },
+      {
+        "by": "applicanofbeans",
+        "text": "If anyone has some cash and would like to buy IP addresses, there are a few marketplaces. https://auctions.ipv4.global/ https://www.ipxo.com/ You could even pick up a 3 digit ASN for ~$100k!"
+      },
+      {
+        "by": "snlwl",
+        "text": "This utility is cool. Someone should create a website that allows you to do the same thing, using ipstory as a backend."
+      },
+      {
+        "by": "alexpotato",
+        "text": "This article is a reminder that you can write a post just about anything and people will read it. And it may go to the front page of Hacker News. Why respond with this comment? Because someone reading it will think: \"Damn straight! Let me go post that blog post I've been wanting to write forever.\" Great longer form explanation of this btw: https://www.henrikkarlsson.xyz/p/search-query"
+      },
+      {
+        "by": "drob518",
+        "text": "I’m old enough to remember when HP had two class A ranges. Everything in 15.x.x.x was used inside the company."
+      },
+      {
+        "by": "UqWBcuFx6NV4r",
+        "text": "> I'd love to know if anybody's ever used the Wi-Fi on an airplane to order something off the Internet from an IP address that used to belong to SkyMall. I giggled. Thanks."
+      },
+      {
+        "by": "mahboi",
+        "text": "I never bought anything from SkyMall but was still so sad when it disappeared."
+      },
+      {
+        "by": "walrus01",
+        "text": "In the US and Canadian domestic economy and ARIN region, a purchase of a /21 worth of ipv4 addresses is fairly mundane, ARIN has an officially approved transfer process. There's even \"brokers\" who will take somea commission for matching a holder of ipv4 assets with someone who needs to buy them. I know several ISPs that have purchased /16 to /18 sized pieces of ipv4 space from weird enterprise end-user type holders who acquired it in the late 1990s or early 2000s. https://www.arin.net/resources/registry/transfers/ https://www.arin.net/resources/registry/transfers/preapprova..."
+      },
+      {
+        "by": "grandfunction",
+        "text": "TLDR; people sell IP ranges. ... or did I miss something?"
+      }
+    ]
+  },
+  {
+    "id": 51028780,
+    "title": "Paged Out Issue #10 [pdf]",
+    "score": 111,
+    "descendants": 11,
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "comments": [
+      {
+        "by": "80fj0348i",
+        "text": "I think I learned more about computing from reading through a few of the one-page articles in here than from the last month of HN"
+      },
+      {
+        "by": "vunderba",
+        "text": "Awesome new issue. Was happy to make a small contribution to Paged Out when it first came out. The pianist on the cover is giving me major Gattaca vibes. That article about Windows namespaces is giving me PTSD. Namespaces and device names were such a pain. Long paths with the `\\\\?\\` prefix can be used in most Windows file APIs, but not all of them because reasons. So you could use Win32’s MoveFile to move a DLL with the extended-length prefix, but then have LoadLibrary - which maps a module into the calling process’s address space - fail later on the same path."
+      },
+      {
+        "by": "unitedfirmware",
+        "text": "Very cool. Reminds me of reading Phrack."
+      },
+      {
+        "by": "sph",
+        "text": "The code and articles are cool, but what catches my eye are the art pieces in between."
+      },
+      {
+        "by": "ChrisArchitect",
+        "text": "Blog post: https://pagedout.institute/?page=blog.php#entry-2026-12-23"
+      },
+      {
+        "by": "asxc11",
+        "text": "Read one article and did a quick skim through, but overall it seems like a fun read. I find myself attracted to zines lately to the point that I have formed a small collection of local art zines during the last year. Don't think this qualifies as a zine per se (especially with all the sponsored ads) but it definitely gives me that vibe which I enjoy."
+      },
+      {
+        "by": "colonCapitalDee",
+        "text": "\"Command Line Parsing as a Cross-Language Idiom\" is a gem. I will be memorizing that!"
+      },
+      {
+        "by": "sebryd",
+        "text": "Enjoying reading it now!"
+      },
+      {
+        "by": "bbayles",
+        "text": "On the second article about the broken PRNG in Monopoly for Sega Genesis, one thing that I found amusing: it's impossible to roll (2, 2) and (3, 3). But that doesn't affect your chance of getting sent to (or getting out of) jail! The proportion of rolls that turn out to be doubles remains as it ought to be."
+      },
+      {
+        "by": "tescreal",
+        "text": "These look great. I skimmed a few and got snagged up on the Torus Elliptic Curves. I want more stuff by people like this. No AI, please. We have all the AI everywhere else, let people be weird people too, with neat zines and messy art."
+      }
+    ]
+  },
+  {
+    "id": 51006769,
+    "title": "Why Tonga Is Betting on Underwater Volcano Power",
+    "score": 107,
+    "descendants": 17,
+    "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "comments": [
+      {
+        "by": "mapontosevenths",
+        "text": "This is really cool! Fun fact - They've been doing variations on this since at least the late 1800's using long pipes filled with ammonia and with the air partially evacuated. An early version was the Ocean Thermal Energy Conversion (OTEC) power plant in Matanzas Bay, Cuba, in 1930. The cool part about it was that you don't even need a thermal vent! The surface temperature is already higher than the temperature at depth. You just fill a big-ass pipe loop mostly with ammonia, drop it vertically into the ocean, and evacuate air until it boils. It will boil at the top, sink to the bottom and cool into liquid, then repeat all by itself. The big problem is that it was expensive to build and easily destroyed by weather. They rebuilt it a few times before giving up."
+      },
+      {
+        "by": "ggm",
+        "text": "Tonga is relatively land poor. And, land ownership is tied up in complex traditional owner/relations to Tongan royalty. Using the seabed may be inventing complexities in engineering but it maximises a thermal mass and energy difference in ocean waters against superheated volcanism and avoids .. layer 9 land ownership issues. Geothermal energy is a known model. It's used extensively where it makes sense. It often has complex leakage issues. Fracking to improve yield is a nightmare of unintended consequences. Not surprisingly hot sources in geologically active regions move around so your capital investment has to include that risk. Iceland has had to build berms to fend off lava flows I believe and the yield from NZ north Island geopower has gone up and down. Certainly, underwater adds new dimensions of technology costs. Unless this is shysters with no intention of delivery, that's going to have to be explored."
+      },
+      {
+        "by": "peter_d_sherman",
+        "text": ">\"So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an undersea cable. Installed on the seabed, the technology won’t be disturbed by storms.\" Sounds like a great idea! Related observation: At any place in the natural world where there is a difference of something (i.e., difference in temperature, i.e., the above system, difference in air pressure, i.e., wind turbines, difference in water pressure, i.e. hydroelectric dams) there's an opportunity to harvest energy from those differentials, from those \"imbalances\", from those asymmetries of Nature... Anyway, we wish Tonga the best with its underwater volcano power endeavors!"
+      },
+      {
+        "by": "tejtm",
+        "text": "In part because it should not explode with enough force to send shock waves around the planet again till after the capital investment has paid off"
+      },
+      {
+        "by": "phillipseamore",
+        "text": "Why underwater? I would have thought that there was more than enough geothermal energy at 700-1km depth on the islands."
+      },
+      {
+        "by": "alfirous",
+        "text": "Remind me Starship by Peter Watts[1] 1. https://www.rifters.com/real/STARFISH.htm"
+      }
+    ]
+  },
+  {
+    "id": 51028083,
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "score": 99,
+    "descendants": 51,
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "comments": [
+      {
+        "by": "Alexander9",
+        "text": "Firecracker microVMs are still the best thing for agent boxes You want to give your agent more control and more capability, that is the bitter lesson. So you need that isolation But its not the only thing you need, what is more important and unique to agent workloads is you need to isolate the agent from the LLM api keys running it, and other secrets, via a control plane"
+      },
+      {
+        "by": "m4r1k",
+        "text": "I recently posted about gVisor vs. MicroVM in Agent Substrate on Medium (full disclosure, I work at Google Cloud). Comparing performance and capabilities. https://medium.com/google-cloud/on-agent-substrate-with-gvis..."
+      },
+      {
+        "by": "tptacek",
+        "text": "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly: https://fly.io/blog/sandboxing-and-workload-isolation/ In a nutshell: gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's essentially weaponized user-mode Linux). Firecracker exposes less of a shared kernel. All things being equal, Firecracker is more isolated than gVisor is. But Firecracker deployments require either bare metal, or, with a performance hit, nested KVM virtualization, and nested KVM is materially more dangerous than plain old KVM. People tend to use gVisor because they have to, not because it's the best option on the shelf."
+      },
+      {
+        "by": "Sinidir",
+        "text": "My own numbers from building my ai factory. Executing Tests for a python app with 4 workers in parallel: R 805-test suite, 4 parallel workers, median of interleaved runs: runc (no sandbox) 23 s baseline gVisor (best tuning) 47-61 s 2-2.6x slower Kata microVM 33 s +44% Kata + THP + file cache 26 s +25% gVisor had too high overhead. I removed it and use Kata for MicroVms now. Has better isolation with guest kernel as well. I also use ironproxy as the only way out of the sandbox. It substitutes auth tokens and the agent in the sandbox only has placeholders. Also blocked mcp for the claude requests because it blows a huge hole into the security boundary. You can basically make requests to any server using it."
+      },
+      {
+        "by": "cedws",
+        "text": "I feel like Cloud Hypervisor deserves some discussion too. I'm building a project on it at the moment since it has more extensive support for virtio devices and can boot Windows."
+      },
+      {
+        "by": "smashed",
+        "text": "I started dabbling with microvms and gVisor to sandbox agents [1]. I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVisor, Kata, podman, rootless-podman).. over a thousand runs on github actions in the last few months. Among what I would consider \"security enhanced\", gvisor has given me the least troubles and is only 5% slower. Kata required significant adaptations but has become very stable. There are major impacts around file access: the virtio fs file shares are quite slow, but you can mount a real virtio block dev for any heavy file io. Its quite different from your typical docker workflow though. Performance is about 50% slower for startup/shutdown but that is to be expected. Users can of course \"feel\" the slowdown on startup, there is an extra delay if you do a real-world use case when spawning an agent. Allocating a disk so IO is not super slow and booting the microv adds a noticeable delay. For gVisor, its nearly instant. I use Kata mainly where I want agents to have access to a full docker engine. Its the cleanest solution, everything is contained in the VM and you get real docker inside, with no hacks. 1: https://github.com/egzo-ai/egzo"
+      },
+      {
+        "by": "PufPufPuf",
+        "text": "Shout out to Smolvm which is IMO a better option for sandboxing agents than Firecracker. Among other benefits, it's able to run a full k3s stack inside the microVM. https://github.com/smol-machines/smolvm"
+      },
+      {
+        "by": "idoma",
+        "text": "I've been using Cloud Hypervisor [1] for my own sandboxes [2] and I've found it to be far more flexible than both Firecracker and GVisor. Nested virtualization and having a full VM is really important for isolation, security, and actual users (docker; VMs for tests or agents, android, and so on... it's a long list). Firecracker is great, but you end up building out more than with Cloud Hypervisor. And I don't really think GVisor is a valid comparison to either rn since it's so limited. I'm not sure there are any pros of GVisor over other virtualization right now. [1] https://www.cloudhypervisor.org/ [2] https://heaven.dev if you're interested"
+      },
+      {
+        "by": "tomp",
+        "text": "Use Firecracker. I have a platform that can migrate full running sandboxes between machines in < 0.5s; I can literally stream Qwen 1.5b (on a CPU) and it pauses for 2s while being moved (more than 0.5s because it uses much more RAM). Docker-in-Docker works. You can run a Linux Desktop! Plus battle-tested by Amazon (AWS Lambda). Memory grows as needed, up to a maximum (which can be adjusted dynamically). Finally, less overhead than gVisor. If you run trusted workloads, use bubblewrap instead for isolation."
+      },
+      {
+        "by": "darkteflon",
+        "text": "We use firecracker in prod (on E2B) for agent sandboxes and have been very happy. The local development story, though, is … well, missing entirely. Do people have views on whether smolvm is a reasonable proxy for firecracker for local development purposes? Or entirely misleading?"
+      },
+      {
+        "by": "leourbina",
+        "text": "I’ve been using https://developers.cloudflare.com/sandbox/ and it’s so cheap and fast I’ve never looked back"
+      },
+      {
+        "by": "MajesticHobo2",
+        "text": "I chose KVM because I need my agents to run their own VMs inside the sandbox, and you can't do that inside gVisor."
+      },
+      {
+        "by": "jonnycomputer",
+        "text": "Here in slow land: how can I do something like run Jetbrains Air in a sandbox? I do development on my mac, but I don't like the idea of agents going to town without the environment being constrained somehow. I'm surprised that these IDEs don't try to do this by default ..."
+      },
+      {
+        "by": "szmateusz",
+        "text": "For my project I use podman+landlock as firecracker brakes many things when AI agent had to workin inside it. That's my experience"
+      }
+    ]
+  },
+  {
+    "id": 51025904,
+    "title": "Inference engineering for decision models",
+    "score": 97,
+    "descendants": 9,
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "comments": [
+      {
+        "by": "perdy",
+        "text": "My first thought is that the bidirectional layers only break the KV cache reuse from the first one up. The layers below it are still causal, so the KV for a shared prefix should be the same and could be reused. In groundhog-1, with 5 bidirectional layers out of 30, that could be around a sixth of the prefill if the first one comes after five causal layers. So, is it worth it, or is it too much complexity for a 30 ms target?"
+      },
+      {
+        "by": "TuckerBMorgan",
+        "text": "Having written an inference server for normal LLMs this was a fun to read to see how they are different"
+      },
+      {
+        "by": "vimota",
+        "text": "Super interesting! Do you guys cover why you trained five different decision models, what their tradeoffs are? At the end you mentioned Baseten has trained five frontier-grade decision models, only two seem to show up in the graph though. How do you define frontier-grade?"
+      },
+      {
+        "by": "alasr",
+        "text": "> Decision models are a new modality of AI models that make fast, cheap decisions given a state, a list of questions, and a set of options for each question. > ... > While decision models are based on LLMs, they have one critical architectural difference. I think we're conflating two different things here: having the qualia of a \"decision model\"; and specific implementation that make it fast (and cheap). Here's pretty standard (and boring) REST-based service[1,2,3] that turns your normal LLM model into a \"decision model\" without doing any special inference engineering . Since it's not doing anything special, it's comparatively slow . In order to make it fast , I agree that one way of doing it would be something similar to what's been mentioned in the post. However, IMO, it's nothing to do with the \"decision model\"-ing aspect of it; it'd be purely for the performance and cost reasons. Having said that it's always good we're having more options in this space. --- 1. https://github.com/weblixir/playmaker-ai 2. Yes, it handles \"advanced\" and \"complex\" Jev examples. I haven't tried images yet. 3. Disclaimer: it's one of my personal passion project."
+      },
+      {
+        "by": "msp26",
+        "text": "nice article, I've been looking for local alternatives to Jev and will give bison-1 a try (big fan of Gemma)."
+      },
+      {
+        "by": "ploppyfenis",
+        "text": "I love decision models... that is all"
+      }
+    ]
+  },
+  {
+    "id": 51002242,
+    "title": "Rust Tokio Mutex vs. Std Mutex",
+    "score": 95,
+    "descendants": 27,
+    "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "comments": [
+      {
+        "by": "jeffbee",
+        "text": "It's a mistake to sweat nanoseconds if you use Tokio. Rust async programming with Tokio is microsecond-scale design, at best. As for the example application used in the article, you'd be working on the scale of seconds. Worrying about the nanoscale mutex in that context would be a waste of mental effort. Almost assuredly a naive database client over TCP in the cloud will be completely dominated by packet-loss-induced latency modes at multiples of 200ms."
+      },
+      {
+        "by": "orf",
+        "text": "This is a good article, but it fails to discuss the most important difference between them: std mutexes can be poisoned, whereas tokio mutexes are non-poisoning. In short, if you panic when holding a std mutex it becomes poisoned and subsequent acquire calls return an error. You can “unpoison” it, but it’s tricky and nobody ever does. There are good safety-related arguments for this behaviour, but in the context of a service it means that a single (handled) panic can disrupt all other subsequent requests, bringing your service to a standstill."
+      },
+      {
+        "by": "loeg",
+        "text": "Both kinda suck. Std mutex has some of the same downsides as OS mutex typically does (it tends to be huge) and a wait will take your entire runtime executor OS thread offline, not just the sleeping async task/coroutine. Tokio mutex will only async wait; it doesn't have any adaptive spinning, so there are some low latency use-cases where it injects a bunch of latency when other implementations wouldn't. The article measures only the uncontended acquire case and declares the difference doesn't matter... that's, uh, something. If you can guarantee your locks aren't contended, you (1) don't even need a mutex, or (2) could be using even faster spin mutexes instead. Contended cases really matter! I'm working in a Rust async project where we care about every little 10s of us of latency. (Think: block storage, small IOs, saturating 200-800gbps NIC, median latency under 500us / P99 under 1000us.) We have a forked tokio runtime with thread-pinned-per-core executors and polling to reduce scheduling latency. (So even moreso than regular tokio, we cannot tolerate executors going idle -- that wastes a CPU core.) We've rolled our own async adaptive spin mutex for this."
+      },
+      {
+        "by": "modelwarden",
+        "text": "[dead]"
+      },
+      {
+        "by": "jph",
+        "text": "I've used both in an low-latency app as the article describes, for the given reasons plus easier debugging. I'm also a fan of two related ideas: tokio::task::spawn_blocking and the rayon crate. Worth knowing IMHO."
+      },
+      {
+        "by": "bryanlarsen",
+        "text": "TLDR: - use clippy `await_holding_lock = \"deny\"` - use std mutex If the clippy complains, then try to fix by ensuring there are no awaits in your protected section. You can allow those awaits by using the tokio mutex, but here be dragons so make sure you understand those dragons before proceeding."
+      },
+      {
+        "by": "jiehong",
+        "text": "> An operation that takes 18 nanoseconds can be measured in 10s of cpu cycles Not quite so. CPUs run at GHz, and so their cycle is about 0.2 ns per cycle [0], and so this is almost 100 cycles, vs ~10 cycles for a os_unfair_lock [1]. [0]: Like for the Apple M4 Pro with a clock of 4.5GHz. [1]: Just measured on the same Apple M4 Pro."
+      },
+      {
+        "by": "5324_1",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 51023871,
+    "title": "Is technological stagnation behind construction's poor productivity?",
+    "score": 87,
+    "descendants": 130,
+    "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+    "comments": [
+      {
+        "by": "cheekygeeky",
+        "text": "A lot of people aren't even aware of off-site manufacturing processes. It basically means building indoors, where you can work 24/7 and year-round (if one so desires). Some factories make use of MEP stations (Mechanical, Electrical, Plumbing) where the walls are fitted with those specialties before they even leave the plant. It also helps address the labor shortage that exists by allowing a crew of maybe 5 or 6 to turn out thousands of linear feet of walls, floor decks, etc. (per SHIFT) that are then transported and assembled on-site. Even in that space there is innovation happening. I find https://www.reframe.systems particularly interesting, as just one example. Another is https://www.autovol.com - although I'm not sure if trading $30/hr construction workers for $300/hr robot maintenance personel is fiscally the way to go."
+      },
+      {
+        "by": "cheekygeeky",
+        "text": "I've worked for 18 years for a (the?) leading manufacturer of equipment for the off-site and modular building industry. By our position in the industry, we get to see the ideas that work and help drive technology changes. I came up with the idea for the Triad Ai Subcomponent Assembler (Patent Pending), https://www.youtube.com/watch?v=Z72YtjtxlTg , which uses a trained ai model and a camera to RECOGNIZE the size and configuration of the lumber pushed into it (for example: ells left & right, u-channels, headers, etc.) AND recognize if the material is 2x4, 2x6, 2x8 or 2x10 AND automatically choose the proper nailing configuration for what is recognized. The operator needs next-to-no-training to run it. Insert the lumber in the proper shape, push it up against the stop, and confirm what the Ai recognizes. It also has a bi-directional outfeed table (not my idea) that can SORT the finished subcomponents: tipping right, tipping left, or sending off the end of the outfeed conveyor. It makes \"just-in-time\" subcomponent manufacturing possible (directly feeding the Framing Table) but many manufacturers still prefer to bulk build, fill carts and store subcomponents for later use. It has become a VERY popular product. We are a smallish company just outside Grand Island, Nebraska but we serve some of the biggest builders in North America. Our Pre-Stage table is another way of looking at wall framing tables. And we have more on the drawing board."
+      },
+      {
+        "by": "Chris_Newton",
+        "text": "We are working with some clients at the moment who are engineers developing better technology to support the design and construction of major infrastructure projects. I’m going to keep my comments fairly generic here, because I don’t want to upset anyone by sharing any details they might consider sensitive. One observation I’ve made is that the big firms in the construction sector are, understandably enough, used to following very rigid, stage-by-stage processes. They operate in a world where they really are building huge things with safety implications. The culture favours producing detailed specifications that take a long time to write and then require review and sign-offs by others before moving on. This doesn’t always match the pace of modern technology development, particularly automation using software. Working with incomplete specifications and iteratively refining as more information becomes available has been the norm in the software industry for a long time. We are used to managing that change, but it is not in the nature of the construction industry to produce a provisional specification and expect that it will be useful to share that information early and still possible to amend it later for a reasonable cost. I have seen first-hand that there are smart and capable people in the industry who are well aware of these issues and doing very reasonable things to address them. However, there is a lot of momentum that needs to be overcome, built up over decades if not centuries, to fully realise the potential here."
+      },
+      {
+        "by": "vikasenti",
+        "text": "(disclosure: I'm the CEO of Reframe Systems where we're developing low cost fabs for mass-customizing infill homes. I have an intellectual and financial bias for moving work from a jobsite to a factory) Construction in the US is highly fragmented - takes 25+ trades tk build a hom. The process is serialized with tons of blocking inspection steps and is subject to weather, material and subcontractor availability. Even if you have full tech adoption and automate 100% of the work on the job site, you're stuck waiting on materials and inspections - building doesn't get delivered faster. There is no process leverage. Fragmentation makes it hard for trades to invest in a lot of tech (time and materials business with no incentive or capacity for R&D). A superior process architecture is prefab (modular has higher regulatory and predictability benefits) where it is parallel (you can build ceilings and floors simultaneously in the factory while site work is still in process), mostly unblocked and allows for a greater of percentage of generalists. And then you provide the optimal canvas for tech adoption across the full stack (design to DFMA to fabrication and final assembly). It has struggled to work previosly when folks build expensive line-based megafactories for what is inherently a mass-customization (high-mix, variable volume) problem. We've now demonstrated factories that cost $3.5M, deployed in 70 days, capable of producing 500k sqft and hope to replicate them across North America. Happy to elaborate further."
+      },
+      {
+        "by": "cheekygeeky",
+        "text": "Sorry, just thought of another big innovation we pioneered: Our ProFusion Sheathing Bridge is the fastest sheathing bridge (that I have seen yet) and it can work entirely AUTONOMOUSLY. It reads a file of the wall panel's layout, calculates the center lines and sheathing seams and directs six high capacity nailing pods (four on the front and two on the back) DIVIDING the work, and nailing the sheathing on lickety-split. It can handle vertical, horizontal, or staggered sheets and it runs like a scalded ape compared to what came before it. (No apes were harmed in the making of this bridge). https://www.youtube.com/watch?v=vamNIddrQno It is so popular that we have had to build them 3-at-a-time in our Alda, Nebraska plant. It is a force multiplier and turns what was the bottleneck into higher output production lines."
+      },
+      {
+        "by": "bluerooibos",
+        "text": "Japan doesn't seem to have got that memo. Waking around Tokyo, they're putting up multi storey buildings there like crazy."
+      },
+      {
+        "by": "hdndjsbbs",
+        "text": "People are so fixated on single-family homes, which are pretty inherently inefficient. What we need is density. I bet the economics and technology of high rises has improved in the past 50 years."
+      },
+      {
+        "by": "ThePhysicist",
+        "text": "In Germany it's mostly higher wages and higher standards when building. Heat insulation, sound proofing, electrical installation, waterproofing of bathrooms, sanitary installation rules, ventilation, material certifications, ... In the 70s/80s lots of unsafe or outright hazardous materials were still in common use in construction (asbestos, DDT, Lindan, PCP, PAK ...) and we are still in the process of reducing other harms e.g. lead which is still present in small amounts e.g. in pipe fittings and being phased out in Europe. All that requires extensive certifications along the supply chain, lots of paper work, new formulations, different machining (because unleaded alloys aren't as easy to machine)... So while productivity is up and we have a lot of new tools available we have been coming up with a lot of new regulation and amenities that eat up all the progress we've made. Not saying it's a bad thing, just that you can't really compare a 2026 compliant build in Germany with a 50s build, it's absolutely luxurious in comparison even if it only meets the minimum standards!"
+      },
+      {
+        "by": "silverFork",
+        "text": "The are not measuring it correctly. The data does not look at construction from beginning on the site to completion for the same content. It includes permits and all sort of stuff that are not real construction. The actual buildings are made faster with a lot of premade stuff like trusses etc. Garbage in, garbage out."
+      },
+      {
+        "by": "chiffre01",
+        "text": "I assume most construction cost is the finishing work, like electrical, plumbing, painting flooring, fixtures etc. Maybe even foundation work . But every time I see some new construction startup idea it's always focuses on the cheapest part: Framing the outer structure. Why is this ?"
+      },
+      {
+        "by": "jrg_",
+        "text": "Construction is one of the first industries immigrants will work in, and this causes wage compression. As a result there's no need to apply technology when you can get cheap labour rather than an expensive machine."
+      },
+      {
+        "by": "snek_case",
+        "text": "Maybe it's not a really a technological problem? I agree there are lots of ways to innovate on the technological front, but here in Canada I've seen a condo building's construction site sit mostly idle 95% of the time. It can take years to bring new construction to market, and I have to assume that the real bottleneck is regulatory, not technological. This also seems very silly considering how standardized modern construction is. It shouldn't be so hard and it shouldn't take so long to get permits."
+      },
+      {
+        "by": "jschveibinz",
+        "text": "My son is in this world. The article misses the most important factor: people. I won't go into the specifics, but there is a lot of \"human behavior\" involved on the job site (which eventually moves up the management chain) and technology is not the antidote."
+      }
+    ]
+  },
+  {
+    "id": 51003493,
+    "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
+    "score": 82,
+    "descendants": 12,
+    "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "comments": [
+      {
+        "by": "cmoski",
+        "text": "What a legend! Good on ya Mr Aldi."
+      },
+      {
+        "by": "teruakohatu",
+        "text": "Heh I misread that title and was momentarily confused when I clicked that link. The place name Mantua is close in spelling to some Māori place names in New Zealand e.g. Matua. NZ is a haven for historical “warbirds” [1] [1] https://en.wikipedia.org/wiki/Warbirds_over_Wanaka"
+      },
+      {
+        "by": "317070",
+        "text": "Did some research, it seems to be about this square of land [0] here [1]. It does look small? 100x100m in their garden, though connected to existing nature. It's not Knepp, though it would be amazing if everybody with land would do this. [0] https://www.inaturalist.org/projects/valle-limosa [1] https://maps.app.goo.gl/tgn4ZeN31UfXyTmq8?g_st=ac"
+      },
+      {
+        "by": "trgn",
+        "text": "these projects always remind me of Franzen's article https://www.newyorker.com/magazine/2015/04/06/carbon-capture , to not let climate change dread distract from the benefits of conservation efforts large and small."
+      },
+      {
+        "by": "pvaldes",
+        "text": "Just for context, Valle Limosa could be translated as muddy valley, but Limosa is a genus of aquatic birds that has the largest non stop migration in the planet. More than 10000 Km without feeding, or coming to the ground for sleeping or resting. Nice medium sized birds with very long beaks. So the real name would mean something like Godwit valley. The kind of name than would have a special meaning for a bird lover."
+      },
+      {
+        "by": "kevin_thibedeau",
+        "text": "The cookie banner is not GDPR compliant. \"Refuse and subscribe\" is a violation of the law."
+      }
+    ]
+  }
+]
