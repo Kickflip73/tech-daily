@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Fetch all data for 2026-12-27 tech-daily report."""
+"""Fetch all data for 2026-12-28 tech-daily report."""
 import json, re, time, urllib.request, urllib.parse, ssl, xml.etree.ElementTree as ET
+import datetime
 
 DATE = "2026-12-28"
+PREV_DATE = (datetime.date.fromisoformat(DATE) - datetime.timedelta(days=1)).isoformat()
 DATA = "/root/.openclaw/workspace/tech-daily/data"
 
 ctx = ssl.create_default_context()
@@ -34,7 +36,7 @@ def fetch_text(url, timeout=60):
 # ---- 1. GitHub trending via search API + delta vs yesterday ----
 prev = {}
 try:
-    _raw = json.load(open(f"{DATA}/github_trending_2026-12-27.json"))
+    _raw = json.load(open(f"{DATA}/github_trending_{PREV_DATE}.json"))
     _items = _raw if isinstance(_raw, list) else _raw.get("repositories", [])
     for r in _items:
         name = r.get("full_name") or r.get("name")
