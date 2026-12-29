@@ -1,0 +1,1649 @@
+[
+  {
+    "id": 51080837,
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "score": 2838,
+    "descendants": 751,
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "comments": [
+      {
+        "by": "AlexErrant",
+        "text": "Here is my problem with Anthropic: if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything. China bad, distillers bad, everyone stealing our IP bad, everything we do to slow them down good, we=good. Here, run this encrypted code. Trust us, we're the good guys."
+      },
+      {
+        "by": "kindledomicile",
+        "text": "I’ve seen a discussion that Claude Desktop doesn’t have a privacy setting to opt out of telemetry. There’s no way for me to know it’s not going to ship back everything in my IDE or source code editor to Anthropic as I use it. Games shipping with terrible anti-cheat software is not great but the worst thing that can happen to me is losing a game account if someone cheats. Claude Desktop has access to my source code, all day, every day. The telemetry data that it has access to is far more sensitive than that which a game might have access to. This should be front and centre in the release notes, not a checkbox buried in the settings menus that isn’t clearly labeled ‘telemetry’. As a counter-example, I made a little telemetry decoder for a cubesat project. The answer to “what is it sending you” is the first thing in the README. It can spew a blob that’s up to 255 KB but"
+      },
+      {
+        "by": "phendrenad2",
+        "text": "[delayed]"
+      },
+      {
+        "by": "faangguyindia",
+        "text": "This is why they bought Bun, this enabled them to compile JavaScript-coded Claude down to an AOT binary, which makes it slightly harder for the agent to answer, “Can you check Claude Code’s code? What is causing this behavior?” Now, you need to ask the agent to reverse engineer it first, and it may refuse. Codex CLI uses Rust, but Codex Desktop is Electron and uses React. Most coding agents are using Electron and React for the desktop UI part. While CLI is more split between typescript, go, rust, python, Ocaml etc..."
+      },
+      {
+        "by": "aabajian",
+        "text": "Can someone confirm that it has an actual key logger ? Courts have already ruled that those are illegal without the owner's consent. It's a felony cybercrime."
+      },
+      {
+        "by": "tekacs",
+        "text": "For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key. If they enabled the gate server-side, it sent the decryption key in /device_check_token and... then sent another encrypted report back to Anthropic so that you couldn't inspect what it was sending even if you looked at network traffic. Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship something to users, irrespective of intent. As an end user, I would've had an uninspectable binary on my computer, readable only if they enabled it from their side, which would send arbitrary unknown content from my computer to them."
+      },
+      {
+        "by": "starshine_overd",
+        "text": "I made this account just to say, I've been a power user and fan of Claude for a long time. I'm migrating all of my projects and everything I could manage to squeeze out of Claude for ingestion into GPT. I'm absolutely appalled and will never, ever, use anything they've touched ever again. You, know, excluding my fscking Mac. Fsck you, Dario."
+      },
+      {
+        "by": "xtracto",
+        "text": "Reminds me of the Sony rootkit fiasco. At that time, we were less forgiving of companies violating our devices. Wonder what effect will this have nowadays?"
+      },
+      {
+        "by": "Humans",
+        "text": "Claude Code, and any harness connected to a third party inference provider is a RAT. It has a full shell on your PC and any honest, or compromised inference provider can send tool calls down to your machine that execute and do whatever they want. And I know you guys are sandboxxing the way you say you are, I see it everyday. The \"great cyber attack\" related to AI won't be done by AI, but will likely be because a reputable inference provider gets compromised (I still think this unlikely) Imagine the damage you could do if you could intercept and replace every tool call sent down to CC/codex/Opencode for an hour, hell even 30 minutes. We're all installing benign RATs on our PC voluntarily, its very concerning."
+      },
+      {
+        "by": "nperez",
+        "text": "I can't remember the last time a company this large has lost my trust to this extent. If you have any high-stakes data to protect, this is just completely unacceptable."
+      },
+      {
+        "by": "firesteelrain",
+        "text": "I had something similar happen to me a couple days ago. I used Claude to make a Windows Installer for my app. When it put the installer on my disk drive, Defender flagged the installer as having a Trojan. When I told Claude, it removed it and said there never was a Trojan. I did end up submitting the installer to virus total just in case."
+      },
+      {
+        "by": "plandis",
+        "text": "How is that legal in many jurisdictions in the world?"
+      },
+      {
+        "by": "f10w-0x00",
+        "text": "Can someone clear this up for me? On one hand, people are saying you have no idea what it's actually running because they're encrypted blobs . On the other hand, others are posting a whole list of info claiming that's the data being uploaded. Don't these two claims contradict each other?"
+      },
+      {
+        "by": "privacyishuman",
+        "text": "https://xitter.cf/addyosmani/status/2137276318526148657"
+      }
+    ]
+  },
+  {
+    "id": 51086611,
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "score": 1756,
+    "descendants": 516,
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "comments": [
+      {
+        "by": "endriju",
+        "text": "Don't cancel Claude/ChatGPT subscriptions yet. Start using Mistral, OpenRouter, ollama cloud and other open model providers on the same codebases. This helps the more open providers catchup, especially if you allow them access to your coding sessions. It's a sort of cross-pollination from closed labs to open labs which will be very hard for Anthropic/OpenAI to deal with, if many people start doing it."
+      },
+      {
+        "by": "caidehen",
+        "text": "I have migrated away from claude and chatgpt long time ago. First landed with ollama cloud, pro, 20 dollars one month, and I couldn't use all 60 dollars credits coding a lot with deepseek v4.1 flash. Now I am with vercel 5 dollar token pass plan, I still couldn't use all the credits. I didn't notice anything worse than claude or chatgpt, better actually because deepseek model do follow my instructions and never preach to me. And both service declare zero data retention(Though this declaration is not audited by third-party yet). --- Edit: The ollama cloud pro is more expensive than vercel token pass but it comes with its merit: its decoding phase speed is about twice as fast as vercel. Also I use pi, and pi's official provider for vercel has issues, but with AI it cost me 5 minutes to write an extension to fix the issue, and with deepseek v4.1 flash of course, not claude."
+      },
+      {
+        "by": "erelong",
+        "text": "actually kind of glad to see this as hopefully it boosts people's opinion of the necessity of open weights / open source AI and people switch and don't look back"
+      },
+      {
+        "by": "keiraMaudsley",
+        "text": "Regarding his point about signing away your right to sue for IP theft vis a vis conjecture, read the conjecture grant terms. It even says, specifically: ``6.1 Background IP and Anthropic Technology. Each party retains its pre-existing intellectual property and data. Anthropic retains all rights in its models, model weights, tools, harnesses, and methods, and all improvements to them. Nothing in these Terms licenses Anthropic’s intellectual property to you. 6.2 Results. As between Anthropic and the Organization, the data, results, and inventions generated through the research belong to the Organization. Anthropic receives no ownership of or license to them. ``` The section the tweet talks about is referring to the application to the program, and explicitly states not to expect confidentiality with anything on application, which is standard fare. They're covering their bases, in case of coincidence or a rogue employee runs off with something. If anything being accepted to the program protects you from their ability to consider stealing it from you. That said I am not fond of their current direction."
+      },
+      {
+        "by": "zxcvbn4038",
+        "text": "If Grok 4.9 is decent then after a short period of testing I intend to ditch Anthropic. The censorship and shenanigans are really out of hand on both OpenAI and Anthropic. Then as a hedge I hope to have uncensored Deepseek and Qwen running in a cloud account I control by end of year."
+      },
+      {
+        "by": "thephyber",
+        "text": "Is there any other take which doesn't immediately assume the worst possible faith on the side of Anthropic? When I was working at a social media company, the most vocal users claiming they had been \"banned for no reason\" all had internal notes on their accounts about actions which were clearly bannable offenses. Is it possible that these researchers were also doing things that were obviously bannable offenses? I'm open to both sides. Just don't want to join an online mob before I have evidence that the mob is justified."
+      },
+      {
+        "by": "softwaredoug",
+        "text": "I don't see how Anthropic employees can claim much high ground here. The fact that all these restrictions came a month or so after the IPO says about as much as you need to know. We waited until we could cash out, then pulled up the ladder behind us."
+      },
+      {
+        "by": "rcr-anti",
+        "text": "I _think_ this is the original reporting on the claimed unsolicited emails about a topic. https://www.yna.co.kr/view/AKR20261224165100017 Something important to emphasize about why this selective censorship and surveillance is a problem, and why \"just don't use Claude/other proprietary frontier\" doesn't work. Especially for subject matter experts in one field, these models can be a huge productivity boost. Custom research software used to be a major problem and bottleneck, because post doc bio researchers typically don't also have extensive CS experience. So it took a disproportionate amount of time to do whatever, and the quality was usually... problematic. It becomes an economic survival imperitive now: if another lab in your department is in an \"acceptable\" field and you're not, they pump out more research and get more grants. Some grants even explicitly require or at least incentivize using/integrating AI in the research. \"If we don't use high-performance AI, we will be left behind in research, and if we use it, we will have to meet the standards set by the company,\" Yu said."
+      },
+      {
+        "by": "juujian",
+        "text": "I have been using GLM 5.3, DeepSeek and co. the last couple of days. Didn't renew my Claude subscription, mostly to see what would happen and so far it turns out I'm fine. Granted, haven't done any complicated coding since, all very derivative code. Still, goes to show. Funny enough, the claude chat in the browser where I go to ask dumb questions (\"is infinity a multiple of all natural numbers?\") still works for me as usual in the free tier, have not hit any limits so far. Edit: I should mention I am using `ollama launch claude`. I am not 100% certain whether ollama is providing the compute or passing it through to Chinese providers. But the idea is that I can swap in my own hardware when (if?) hardware prices come down."
+      },
+      {
+        "by": "eterevsky",
+        "text": "It seems that at least \"stealing researchers' work\" part is unsupported. Independently coming up with the same ideas is quite likely: it happens in science all the time. Combine it with selection bias of the examples that seem the most glaring, and you have potentially fake cause for an outrage. (I'm not defending other problems, like the limitations on cryptography and LLM research.)"
+      },
+      {
+        "by": "bicepjai",
+        "text": "We have the urgency to research and create a frontier open model that can actually run on our devices. I won’t compare it with Claude/Astra/Gemini. They can live in their world and benchmaxx. What is the real open source research foundation where anyone can contribute? We need how collaborators come together giving PR, we need similar action for these open models. At this point, this is ubiquitous. I do my own research for fun, but I want to collaborate for greater impact. Let me know all the places. Again, open source collaboration and not a company working on models I house and releasing. The journey to train a model gives us very important knowledge. https://debugarguments.app/agoge?run=nanogpt-124M-08"
+      },
+      {
+        "by": "hek2sch",
+        "text": "Concentration and monopolizes are bad. People need to realize if they depend on something too much obviously you get juiced. AI need more competition even for general purpose harness applications."
+      },
+      {
+        "by": "odyssey7",
+        "text": "We see a lot of these posts complaining about Anthropic, with a lot of comments that discuss both Anthropic and OpenAI. The seeming distribution difference for the posts vs the comments, discussing each of them unfavorably, is interesting to me. Is there really an equivalence between the two in their practices?"
+      },
+      {
+        "by": "quicklywilliam",
+        "text": "If you are gonna make these kinds of claims you need to do more than link to a tweet."
+      }
+    ]
+  },
+  {
+    "id": 51093837,
+    "title": "Time to DeClaude",
+    "score": 930,
+    "descendants": 201,
+    "url": "https://de-claude.net/",
+    "comments": [
+      {
+        "by": "MyFirstSass",
+        "text": "Agree with the sentiment but this is a great example of a website oneshotted by LLM's: way to much text, way too many buttons pills and \"content\" in general, hyper generic design, bad UX / information flow and way too little whitespace / margin and padding adjustments. And i even like compact designs but not with a mudslide of info with very little or no attention to detail."
+      },
+      {
+        "by": "pplonski86",
+        "text": "Actions taken by Antrophic are not acceptable. What is more, I see more and more people being aware of what are drawbacks of sharing inputs and prompts with cloud AI providers. I've heard story of person working on trading algorithm and cloud LLM leaking his ideas to other users. I'm working on desktop app for data analysis that is using AI to write and run Python code to provide data answers. I see many people are looking for a solution that is like Claude Code but is using local AI, for example to analyse multiple Excel files. I see users care a lot for privacy, that we introduced this month an Airplane Mode for our desktop app. In Airplane mode there is zero requests to external servers (no account checks or updates). If you are interested the app is called MLJAR Studio https://mljar.com"
+      },
+      {
+        "by": "FailMore",
+        "text": "If you're looking for an alternative to Claude Docs, I've been building an agent agnostic artifact layer for the last six months (7k installs & 250 GH stars): https://smalldocs.org / https://github.com/espressoplease/smalldocs I like to think it takes agent-produced documents to a deeper and more productive level. One of the things it does is combine all the document formats you're used to (spreadsheets, slides, prose, code, mermaid, etc.) into a single document - which means agents can get pretty creative and express themselves in a way that matches whatever task you throw them at. Some examples: A smalldoc with a prose, a mermaid diagram, charts and a multi-tab spreadsheet: https://smalldocs.org/s/YrJDCfCD8-6j_uRE0pNCbI#k=odJRxWOIySV... And a smalldocs with some slides explaining Anthropic's recent quantum lattice result: https://smalldocs.org/s/KQPQLwQqgF4VBOWfw_O1Fn#k=F1Ymfq-lNoo... However, under the hood all the files are simply Markdown. Another thing unusual about them is both their speed and how they open - they pop open in the browser. I built them when I was working with CLI based agents and it's a nice way to get out of the limits of rendering in the terminal without installing anything locally/waiting for an app to open. If you install it, you just mention \"sdoc\" in your agent chat - \"explain this architecture to me in a sdoc\", etc. And the agent will read the smalldocs agent skill and run the command. I've recently built an encrypted cloud-first version, however if you take the code you can run a local-first version where the agent won't save any documents to the cloud if you prefer."
+      },
+      {
+        "by": "tufphan",
+        "text": "Jokes aside, it looks like Claude was used to build this app, judging by the website’s color palette and overall design."
+      },
+      {
+        "by": "Ey7NFZ3P0nzAe",
+        "text": "I'm surprisingly happy after movinh from 100/month of claude to 20/month of mistral. It was uneventful and a breeze"
+      },
+      {
+        "by": "leourbina",
+        "text": "For an alternative to Claude artifacts, check out Open Artifacts ( https://open-artifacts.com ) Disclaimer: I'm the creator, currently in beta - if you go to the waitlist and say you're coming from HN I'll let you through."
+      },
+      {
+        "by": "fierycatnet",
+        "text": "This fall from grace is wild to see. Just months ago I was under the impression that Claude was the best, as AI and as a company. I've no idea what they're doing right now. I've read some speculative posts that claim that it's on purpose so they can just focus in-house or with government contracts vs consumer facing. But it still doesnt make much sense."
+      },
+      {
+        "by": "demosthanos",
+        "text": "This whole explosive backlash suggests to me that far too many people were previously treating Anthropic as the only game in town. Anthropic and OpenAI have been trading places as my default coding model all year. There was a window where Opus was completely unintelligible and Sol was much better, so I just hit `/model` and started using Sol. Astra and Fable have been neck and neck for all practical purposes for a few months now. If you're hurting now, it's not specifically Anthropic that's the problem, the problem is that the entire category of model providers is an unstable foundation to build on and you had no redundancy. Pi is great. OpenCode is good if you need something beefier. But whatever you do, don't just jump ship onto another provider's proprietary harness. You'll regret it next month when they're the ones making changes that break your workflows."
+      },
+      {
+        "by": "cmiles8",
+        "text": "There is no moat with LLMs and virtually zero switching cost. Companies like Anthropic go from being the darling good guys to the evil bad guys overnight and everyone just packs up and moves on. LLMs are the opposite of sticky recurring revenue."
+      },
+      {
+        "by": "witx",
+        "text": "The time was 4 years ago. By now you morons gave them all the money, data and fame to make ragdolls out of you and your kids"
+      },
+      {
+        "by": "BrandiATMuhkuh",
+        "text": "Incidentally, I am part of that movement. Today I released a vendor independent artifact hosting service call https://www.callgeist.com/mcp I noticed Claude artifacts and ChatGPT pages could make apps using all my mcp tools but I could not make an mcp app that could access other servers tools. That led to an MCP proxy with built in MCP-APP (artifacts) hosting."
+      },
+      {
+        "by": "softwaredoug",
+        "text": "Shouldn’t this also be an argument to not forget how to code by hand with no LLM in the loop?"
+      },
+      {
+        "by": "mbgerring",
+        "text": "People use Claude because it “just works.” Somebody needs to build a Claude or Codex style harness as a general AI assistant for all kinds of computer work that has a real ecosystem and support infrastructure behind it (i.e., not one of a dozen indistinguishable Claude or Codex clones). Pi Roam is getting there, but setup is still too hard compared to Claude."
+      },
+      {
+        "by": "xains",
+        "text": "we had the same idea ! I built this last week against the AI research backlash https://dumpclaude.com/ I use OCR/JEV to verify cancellation, but obviously its self reported."
+      }
+    ]
+  },
+  {
+    "id": 51083354,
+    "title": "US launches airstrikes on Cuba",
+    "score": 843,
+    "descendants": 1935,
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "comments": [
+      {
+        "by": "wnevets",
+        "text": "> Donald the Dove, Hillary the Hawk [1] [1] https://www.nytimes.com/2016/05/01/opinion/sunday/donald-the..."
+      },
+      {
+        "by": "culi",
+        "text": "John F Kennedy in an interview for L'Express in October 24, 1963: > I believe that there is no country in the world including any and all the countries under colonial domination, where economic colonization, humiliation and exploitation were worse than in Cuba, in part owing to my country’s policies during the Batista regime. I approved the proclamation which Fidel Castro made in the Sierra Maestra, when he justifiably called for justice and especially yearned to rid Cuba of corruption. I will even go further: to some extent it is as though Batista was the incarnation of a number of sins on the part of the United States. Now we shall have to pay for those sins. In the matter of the Batista regime, I am in agreement with the first Cuban revolutionaries. That is perfectly clear. https://opiniojuris.org/2012/04/11/quote-of-the-day/"
+      },
+      {
+        "by": "harttrav",
+        "text": "Judging from the r/conservative and patriots(dot)win, this is being widely regarded as a bad move (in the conservative MAGA sphere). Obviously democrats will hate this, but if republicans hate it too, what political benefit is possibly conferred?"
+      },
+      {
+        "by": "p-s-v",
+        "text": "I looked at Polymarket trades ahead of the strike: new accounts tripled to 32.5% of YES buyers. [One sentence on the time window, baseline, and how you define \"new\".] Writeup and method (my site): https://www.petervijeh.com/projects/cuba-strike"
+      },
+      {
+        "by": "petcat",
+        "text": "I found this report [1] from the Congressional Research Service very enlightening when trying to evaluate this President's actions in Venezuela, Cuba, Panama, and numerous other South American countries in recent years. There is a lot of information, and it is very well-sourced from historians and foreign policy scholars. I think the overarching theme is that the US is making a significant effort to shore-up western hemisphere vulnerabilities in the event of a conflict with China in the South and East China seas. [1] https://www.everycrsreport.com/reports/R48960.html"
+      },
+      {
+        "by": "giancarlostoro",
+        "text": "For those unaware, Cuba's had an energy crisis starting from 2021 to 2022, barely able to keep power for half of the country. A colleague of mine had to ship a solar based power generator from the states to Cuba so her grandmother can keep a fridge going overnight, otherwise the food spoils, this is just for the sole purpose of preserving food, she said it cost a lot, which I believe, any time my uncle had to go to Venezuela, he had occasions where he needed to bribe police there so they wouldn't confiscate things he brought with him. I also learned that some foods cannot even be acquired through normal means, you basically have to go through \"the black market\" is how she sort of described it. My colleague had told me that at first they said it was an issue with the power plant, but then it became clear as the outages became bigger that they just had no oil. Venezuela was supplying them with oil in exchange for people from Cuba like doctors and military personnel to use against dissidents in Venezuela is my understanding. There's a lot more going on than most people realize."
+      },
+      {
+        "by": "dmos62",
+        "text": "How does the US congress and senate put up with this? I don't understand the US political system well enough."
+      },
+      {
+        "by": "Ankaios",
+        "text": "If you are a U.S. citizen, don't like this, and one or both of your senators are Republican, consider contacting their offices and letting them know that you support impeachment and removal. It's a small action, and there are big structural issues that also need to be fixed, but the Republican senators are currently the members of Congress that matter the most for the removal process."
+      },
+      {
+        "by": "vouwfietsman",
+        "text": "So was this approved by congress? Seemed like both sides of the aisle were against this"
+      },
+      {
+        "by": "charlieyu1",
+        "text": "What is the endgame of this? What is US exactly trying to achieve here? I don't think US wants direct occupation. Is a reign change even possible? Not to mention the possibility of a refugee crisis especially given the proximality of Cuba to US soil."
+      },
+      {
+        "by": "josemanuel",
+        "text": "Cubans are dying due to lack of supplies (hospital supplies even) for a few months now. That’s a result of the blockade. Technically the attack started long ago."
+      },
+      {
+        "by": "quink",
+        "text": "Crazy stuff in those files for sure."
+      },
+      {
+        "by": "latentsea",
+        "text": "Release the files."
+      },
+      {
+        "by": "sudo_cowsay",
+        "text": "Someone clocked this in the 2027 prediction thread. https://news.ycombinator.com/item?id=50977627"
+      }
+    ]
+  },
+  {
+    "id": 51081074,
+    "title": "Writing Leads to Thinking",
+    "score": 797,
+    "descendants": 187,
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "comments": [
+      {
+        "by": "sourdecor",
+        "text": "\"If people cannot write well, they cannot think well, and if they cannot think well, others will do their thinking for them.\" - George Orwell Which I find oddly similar to this famous line from Dune: \"Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them.\" - Frank Herbert, Dune"
+      },
+      {
+        "by": "jmaw",
+        "text": "One of my concerns with AI in regards to my current role is that I see a lot of people using AI to generate documentation. While this is slightly positive in that we have more stuff documented, I feel that one of the biggest advantages in documentation is gained while writing the documentation. Using AI skips the struggle of parsing and thinking through the code, and writing the documentation. It is still unclear whether the AI generated documentation is better or worse than the human documentation. But there is no question that AI generated documentation loses the advantage from the parsing/thinking/writing process. ETA: The gain from parsing/thinking/writing the documentation is often only gained by the person doing the writing. That advantage does not scale to the team."
+      },
+      {
+        "by": "pratagarus",
+        "text": "I'm surprised no one made a parallel with writing code. The same mechanism applies. Writing code makes you think about the design and this is a core idea of TDD. With LLMs this way of thinking is disappearing."
+      },
+      {
+        "by": "ezlo707",
+        "text": "I recently started a writing club with my friends, where we come up with a prompt every week and have a day to continue where one of us left off. So out of us three each one of us gets a turn to come up with a prompt and we all write 2-5 paragraphs each and it’s been so fun. Continuing where a friend left off to complete the part. So the whole story is written by three of us and uses Notion to collaborate and finally at the end of week all of us rate and average it out. So we have a whole week to discuss the story and something to look forward to."
+      },
+      {
+        "by": "donatj",
+        "text": "There have been so many times where I have wanted to write about some topic, and it's rolled around in my head for months and when I finally sat down to actually write about it, it turned out something fundamental about what I wanted to write was technically wrong. It's interesting how just the act of formally laying out your knowledge to someone else tests it in interesting ways you wouldn't otherwise. For every blog post I actually publish, I end up with four or five almost entirely fleshed out where either it turns out I was wrong or it turns out the case I was making was actually pretty weak. If I just AI slopped them up from my initial thoughts I never would have learned anything and the exercise would be entirely wasted."
+      },
+      {
+        "by": "mikenew",
+        "text": "I've developed a huge appreciation for writing over the past year, I think in part due to the amount of LLM text I'm consuming. It feels like such a relief to just sit down and write and let my own thoughts take shape. Three things I've done that I highly recommend: 1. Write with a pen and paper. It's so much more expressive than a computer and it just feels better. 2. (re)learn cursive. It makes writing feel easier and fluid. And it's fun to practice. 3. Get a fountain pen. I always thought it was some kind of stodgy wealth-signalling thing, but now I get it; a fountain pen is the mechanical keyboard of pens. Once you start using one you'll never go back."
+      },
+      {
+        "by": "andai",
+        "text": "Writing is much like the Feynman technique, where explaining something to another person forces you to realize how poorly you actually understand it. \"But it was so obvious in my head!\" I also noticed, the better I understand something, the fewer words it takes to explain it. Woe unto the listener/reader if I've just recently figured something out, and am excited about it. They'll drown in an ocean of words, and it won't make any goddamn sense. But if I come back a year later, I can usually say it in one sentence."
+      },
+      {
+        "by": "gorurdev",
+        "text": "I got into a steady writing habit only this year, despite 'wanting' to write for all my life. > the process of writing itself leads to previously unthought thoughts Experiencing this first hand has removed a major blocker for me. Previously I would always find myself in the deadlock of not writing because my ideas weren't fully formed yet, not realizing that I needed to just start writing to let the ideas form. I've also come to realize that 'writing is thinking' is only true for a particular kind of brain. Lots of smart people seem to be able to think just fine without ever doing the kind of focused writing described in the article. It's good to be aware of this in professional settings because holding up writing as the only evidence of thinking tends to make the non-writers defensive."
+      },
+      {
+        "by": "cbfrench",
+        "text": "I have a weird relationship with writing. I’ve always had a certain facility for it, so much so that I thought it would be a good idea to go do a PhD in English. The problem was, I was a one-shotter: I’d sit down and just write the thing, proofreading as I went. Based on the feedback I received, this system worked quite well for me. But once I was done with the thing, I absolutely did not want to look at it ever again, presumably due to perfectionism in some form. (And, as it later turned out, ADHD!) Unsurprisingly, that method doesn’t work for a dissertation. It barely works for seminar papers. So I quit academia because the prospect of the dissertation was too much. Anyway, I ended up in a line of work (Anglican priest) that requires regular writing in the form of homilies. Things were more my speed again, but I still can’t say I enjoyed the process of writing. Strangely enough, AI has helped me to recover something like the joy of writing. I can hand it something I’ve written and get instantaneous (and quite verbose) feedback, some of which I use and some of which I discard. But I’m going back and editing my writing. And I’m even kind of enjoying the process. It seems strange to say, but AI has actually caused me to write more (and not just when I have to write something). It’s helped me to trust (and, as important, to mistrust) myself as a writer a bit more, especially once I learned to guide it toward candor rather than flattery. So, while I’ve always understood the idea that “writing is thinking,” I think I finally get it."
+      },
+      {
+        "by": "t43562",
+        "text": "Comments on HN are my little writing exercise. I'm not sure I have anything to say about life that would need more than a few pages and even that wouldn't be unique but these 3-4 sentence comments are enjoyable practise. The best and most painful ones are those where I am corrected and I can't just ignore it. When I'm forced to modify an entrenched viewpoint I feel so stupid but that's when I learn the most. They won't know who they are but thanks to all the people that bother to reply!"
+      },
+      {
+        "by": "menomatter",
+        "text": "I don't know how to write. I think I may have a form of dyslexia and I envy those who can do clearly. I can see how writing about a topic forces you to consider it from all angles, like examining a rubik cube from all angles. I have been considering hiring a coach or joining a class to help me develop develop some of the skills and the attitude that is needed which is hoensly I struggel. For example, reading this my brains goes: \" we have to start writing\", then it goes \"about what\", then \"mabybe this ... \" .. \"maybe that\"... then I end up abondoing the idea. Perhaps I have a tendency of overthinking/engineering. Anyone else?"
+      },
+      {
+        "by": "ashton314",
+        "text": "This right here is my chief worry and complaint about using LLMs: even if you had an LLM trained solely on public-domain works with solar power and on recycled hardware, never hallucinated, was perfectly aligned whatever that means etc., using them to do writing for you would be detrimental to its users. My $.02 on my blog: https://lambdaland.org/posts/2026-08-07-ai-writing-stupid/ But the gist is: don’t shortchange yourself by outsourcing your thinking. That’s what makes you you ! Don’t let any one/thing be yourself other than yourself!"
+      },
+      {
+        "by": "reidemeister",
+        "text": "Related, in the context of AI: Paul Graham's Writes and Write-Nots builds on this exact same idea: https://paulgraham.com/writes.html"
+      },
+      {
+        "by": "the-mitr",
+        "text": "So is teaching something, over the years I have realised while preparing for teaching something lot of things fall into place, the unconnected dots, ideas which were just floating around make much more sense in a coherent manner. Being able to teach something well forces you to think at a deeper conceptual level so that it might be explained to others."
+      }
+    ]
+  },
+  {
+    "id": 51090336,
+    "title": "Claymation with Three.js",
+    "score": 555,
+    "descendants": 99,
+    "url": "https://github.com/fournarin/claymation",
+    "comments": [
+      {
+        "by": "MisterTea",
+        "text": "Years ago in the 90's I managed to convince my parents to buy a Creative Video Spigot, a simple ISA capture video card which I still have. Ran on a 486 so you were stuck with postage stamp sized video. While playing with the included video recorder software I found that it let you capture one frame at a time and play it back at a specific frame rate. Almost immediately I hooked up our VHC-C camcorder on a tripod using the video out as a live feed to the Video Spigot and two desk lamps for lighting. The claymation studio was live. Action figures and my brothers toys became the first test subjects and it worked really well. My brother also had modeling clay so we started making these golem looking characters and made animations of them morphing, fighting and ripping each other apart. It was amazing how easy that software made claymation: just click the capture button and move to making the next frame. I lost almost all the animations in a disk crash as I had no concept of backups at the time. Though I think I have one or two animations kicking around. I should look for them... This is a boring approximation that will amuse for a bit and people will move on. We had tons of fun for months."
+      },
+      {
+        "by": "PianoManZero",
+        "text": "I've seen a lot of cool projects made with three.js recently and this is the icing on the cake. I'll definitely start playing around with it soon."
+      },
+      {
+        "by": "bensyverson",
+        "text": "Okay, leaving AI & coding assistants out of it entirely, the UX on the clay drawing interface is nothing short of delightful."
+      },
+      {
+        "by": "MattCruikshank",
+        "text": "Mandatory Pelican riding a Bicycle: https://mattcruikshank.github.io/pelican-bicycle/"
+      },
+      {
+        "by": "amadeusw",
+        "text": "This is truly fun. Kids are enjoying it, this is non violent, and afterwards they played with actual clay. Well done and thank you (kids don't care whether you wrote a single line of code here)"
+      },
+      {
+        "by": "AntonyGarand",
+        "text": "I love the project! Though I'll say there is a certain level of uncanny to it: The animations are more akin to a stop motion with a claymation style rather than the usual claymation look, everything is too perfect and there isn't enough material differences on the various frames that a human would bring"
+      },
+      {
+        "by": "phren0logy",
+        "text": "I love this! I have such a soft spot for stop-motion in general, and claymation in particular. Thanks for sharing."
+      },
+      {
+        "by": "berryberryplast",
+        "text": "When I see something like this, my initial reaction is \"neat\". But then I recognize this took almost no time or skill to create, the product is just a small silly toy, and it's somehow missing a soul. It's clean, it works, it's pretty, but that's about it. Normally I would find something like this fascinating, and wonder what tools someone used to come up with it, how they were making it happen. But now, it's just as much fun as the cheap toys that would come in a CrackerJack box."
+      },
+      {
+        "by": "efields",
+        "text": "In case anyone wants a 5yo’s perspective on it: it’s fun as hell. Nice work."
+      },
+      {
+        "by": "george_max",
+        "text": "Having AI make claymation is ruining the point of claymation IMO. Regardless, it's nice to see it."
+      },
+      {
+        "by": "apalmer",
+        "text": "I understand how its useful in human workflows, and I understand how maybe it compresses the amount of data required to store the clamation video. Question is there a benefit outside of theat as opposed to just using a more advanced video model to directly render video in a clamation style without this."
+      },
+      {
+        "by": "Rabbit504030201",
+        "text": "The web editor is very limited, making it hard to make anything beyond random blobs. The rendering looks good, no technical complaints here, but feels like a one-time novelty. Wonder how far the program will go...?"
+      },
+      {
+        "by": "RoboErectus",
+        "text": "Oh my god this is terrifying. I love it."
+      }
+    ]
+  },
+  {
+    "id": 51093851,
+    "title": "Check if Claude's trojan ran on your device",
+    "score": 534,
+    "descendants": 167,
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "comments": [
+      {
+        "by": "annoyingnoob",
+        "text": "This is the reason I only use AI on the web. I don't want that software on my systems, it was obvious that it could not be trusted. AI came along and lots of folks threw best practices out the window for the idea of being faster. AI can be great but it is not trustworthy."
+      },
+      {
+        "by": "prototo3",
+        "text": "[dead]"
+      },
+      {
+        "by": "cromka",
+        "text": "I think in about 6-12 months we'll see a first major fine for Anthropic from EU."
+      },
+      {
+        "by": "_ink_",
+        "text": "I understand that this encrypted executable is iffy, but why is it such an outrage? All these things can be collected and send home by every app, no? It's just the way OS work."
+      },
+      {
+        "by": "Rinum",
+        "text": "So if we used claude as a VS Code extension then we're safe? Seems limited to just Claude Desktop"
+      },
+      {
+        "by": "risphere",
+        "text": "This is most likely illegal since they never mentioned it in their privacy policy."
+      },
+      {
+        "by": "reluctant_dev",
+        "text": "I really hate this even more given Anthropic's weird paternalistic attitude toward users."
+      },
+      {
+        "by": "puttycat",
+        "text": "Not to defend this in any way but how is this different from any other call-home telemetry?"
+      },
+      {
+        "by": "varispeed",
+        "text": "Isn't what they done highly illegal (e.g. GDPR etc)"
+      },
+      {
+        "by": "anishgupta",
+        "text": "did not expect this spyware from anthropic"
+      },
+      {
+        "by": "hnantonio2963",
+        "text": "[dead]"
+      },
+      {
+        "by": "ericfr11",
+        "text": "[dead]"
+      },
+      {
+        "by": "mkprimestudio",
+        "text": "[dead]"
+      },
+      {
+        "by": "seriouslynonsen",
+        "text": "I don't understand how this kind of editorializing is permitted here. Standard anti-fraud stuff does not equal 'Trojan', and what Anthropic shipped is standard anti-fraud stuff."
+      }
+    ]
+  },
+  {
+    "id": 51093501,
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "score": 511,
+    "descendants": 236,
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "comments": [
+      {
+        "by": "wqtz",
+        "text": "Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard pivot to put a roof over their head. It is a fairly new thread, and a bunch of folks have already commented, \"AI can do this.\" My point is not pro-AI or anti-AI but a reality. If for-profit companies are laying off documentation engineers, the issue is what happens to open source organizations. Should they embrace AI similarly when there is a clear \"cost to benefit\" advantage here? Even if we say AI can do this, someone should read what AI has written. Now who is that someone? And why should document review be their full-time job? Then if they are exclusively dedicated to full-time AI generated content review, what guarantees do they have that they are not going to use AI to automate their own job? What is the \"human touch\" value here?"
+      },
+      {
+        "by": "rockskon",
+        "text": "The oft-repeated guidance for LLMs has been \"they aren't completely trustworthy and can hallucinate\". And the solution for that has been to manually check the original source. What do you do if the original source for documentation is an LLM writeup? At that point is your only recourse to verify functionality to pour through the source code itself?"
+      },
+      {
+        "by": "avalys",
+        "text": "What’s actually included in this project? I assumed most man pages came from the maintainers of the relevant software package directly."
+      },
+      {
+        "by": "bonehurtjuice",
+        "text": "If you want it maintained, maintain it. This is and always has been the core mantra of free software. You can benefit from the work of others but you cannot force them to work and if they do not then you must do it yourself."
+      },
+      {
+        "by": "SEJeff",
+        "text": "The Linux man-pages project was maintained by Michael Kerrisk from 2004-2021. I had the luck to sent him some procfs patches years ago. Respectfully and expertly, he ripped no nroff up to shreds and then later shipped nicer versions of (for the oom_adj and oom_score bits along with a few others). It was a shame to see him hand it over and even more so to see his successor do so. What a huge loss. To give you an idea of his monstrous contributions: https://man7.org/mtk/man-pages.html"
+      },
+      {
+        "by": "s_u_d_o",
+        "text": "I understand it has become difficult for Alex to maintain the documentation and he requires sponsorship to continue. But my take is, since he/they have spent years in the documentation/technical writing، he is well seasoned in it, why can’t he come up with a detailed criteria on how to document, what to add, what not to add, etc.. and create an agentic system that does that? By agentic system i mean a system that strictly complies to the rules, along with a runtime/output guardrails constantly monitoring the exec/output, + a specific grader he creates/approves. He or anyone else can still remain in the loop for doing quick reviews initially, and review-time will drop eventually once the system matures… i do understand the important of technical writing and the non-ai use, but he could really tailor it to his way."
+      },
+      {
+        "by": "soupbowl",
+        "text": "Unrelated but FreeBSD has great man pages, it takes a lot of work to maintain current and useful MAN pages. My experience with MAN pages on linux has been very poor and I usually find answers online instead of RTFM."
+      },
+      {
+        "by": "NordSteve",
+        "text": "I recently did a big documentation project with Claude. \"Go write documentation for all of these changes\" produced a mixture of useful information, crap, over-explanation, and documenting things that seem like bugs, not features. It was poorly organized and not oriented around the needs of an audience. It took more human guidance to get right than many of the features it was documenting."
+      },
+      {
+        "by": "protortyp",
+        "text": "I still fondly remember the first time I used man pages. It was for a project assignment in high school that involved epoll. I was one of the few people in the room who actually read the entire page and it turned out to be all I needed to nail the assignments (while most other folks copy-pasted random stackoverflow snippets). In my professional career I found it surprisingly hard to replicate the clear writing style you see in most maintained man pages. LLMs make this easier, though I invariably end up prompting them with \"cut the verbosity by 40%\"."
+      },
+      {
+        "by": "downut",
+        "text": "The problem I have with AI generated docs is they seem to be fabulous for documenting the facts on APIs, but what they do not seem to be able to do very well is connect the dots: I need to set up a session, what do I call next? What are the implications? If it looks like a couple of different calls mostly do the same thing, what are the tradeoffs? For GUIs, its similar. I want to do a task, but I've never done it before. How do I start? If there are ambiguities, what are the tradeoffs? Where exactly in the menus or other interactive aids are the next steps? If there are different approaches to accomplishing a task (think a CAD program, say), which sequence of actions are considered idiomatic now and which are present for backwards compatibility? Nowadays people recognize this so now we have overwhelming amounts of AI slop explaining how to use this fractured, superficial, but comprehensive accounting of the basic functionality. Which of those conform to the project teams's best understanding of how the package should be used? An example: I think everyone here has the highest regard for zx2c4, as do I (emphatically). Now that I am teaching myself how to use pass, as someone who has never used gpg, why am discovering that the ArchWiki page is the best out there, but an even more useful page is provided as a reference, which is a 13 yo blog post retrieved from web.archive.org ? edit: I strongly want to include modern AI generated man pages, too. It's not the format. It's philosophy."
+      },
+      {
+        "by": "mancerayder",
+        "text": "Has anyone noticed that CLI --help /-h has gotten noticeably less helpful compared to 10 or 20 years ago? I used to be able to figure out myself how stuff worked by using examples in man x or x -h. Now, I'm expected to just google everything? I'm infuriated, and that's before Claude Era. The other day I was playing with the 'bom' and some other Kubernetes projects commands and found them NOT self-documenting or discoverable. That's because (according to Claude) help pages are now auto-generated."
+      },
+      {
+        "by": "0xbadcafebee",
+        "text": "Make a list of the work that needs to be done, split it up, let people claim items to complete. There's easily a hundred of us out there that would spend 20 minutes a week working on random bugs, if it were easy to find them and work on them in small chunks."
+      },
+      {
+        "by": "InsidiousWombat",
+        "text": "I'm surprised they were maintained, after recently I saw some \"As of Linux 3.19\" notes and incorrect info about how RNG worked. I find it weird that updating man pages regarding changes is not required when posting potentially-doc-changing changes. I'd hate that to be moved to AI slop generator, but AI can at very least point out when the man page gets out of sync at the very least."
+      },
+      {
+        "by": "whatever1",
+        "text": "Do we need documentation these days for open source code? Like any LLM can create documentation at the granularity level that the user wants. Maybe I just want some high level understanding of a class. Maybe I want line by line explanation in a programming language I don’t quite understand (hi rust)"
+      }
+    ]
+  },
+  {
+    "id": 51087429,
+    "title": "OpenSSH 10.7",
+    "score": 489,
+    "descendants": 126,
+    "url": "https://www.openssh.org/releasenotes.html",
+    "comments": [
+      {
+        "by": "rao-v",
+        "text": "Is there a well maintained modern sliver of OpenSSH capabilities I could consider migrating to? Basically just support the small modern set of crypto and auth protocols with no backward compatibility considerations? Would love (for small stacks + Tailscale) absolutely minimize surface area."
+      },
+      {
+        "by": "hellcow",
+        "text": "From the release notes: > This release contains an unprecedented number of bug fixes, including some with security impact. To put this in perspective, in the 2.5 months between openssh-10.6 and 10.7, more changes were committed than in the entirety of 2025. > This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical and to accelerate deprecation of classical algorithms, starting with those with the least security margin. This release contains a number of new features and other changes towards this goal; there will be more to come."
+      },
+      {
+        "by": "yayachiken",
+        "text": "Now that we all move back to ECDSA, do we have to worry about nonce reuse again? Probably not, especially now that Linux fixed most of its quirks related to urandom initialization during boot? Is there still relevant operational guidance one should follow, that might seem non-obvious? I mean something like \"Make sure all your VMs use virtio-rng\", stuff like that."
+      },
+      {
+        "by": "OneManHorde",
+        "text": "Extremely rad that we are finally going to be leaving compression behind at this layer. It always felt like a violation of separation of concerns to me, long before it turned out to have nasty cryptographic implications."
+      },
+      {
+        "by": "JoachimS",
+        "text": "Still no support for Ed448, either in classic or in hybrid modes."
+      },
+      {
+        "by": "nubinetwork",
+        "text": "Removing compression is going to suck."
+      },
+      {
+        "by": "ashvardanian",
+        "text": "This will probably take a while to propagate... Even simple security patches take months to reach some distros, and here both ends have to upgrade. I wonder if it's also a good moment to move some more things off TLS-like handshakes entirely. I really like Noise [0], which is already used in WireGuard [1] and WhatsApp's client-server transport [2]. I've been using it for my own RPC library [3], after trying to integrate pretty much every major SSL/TLS library over the years. Two things always got in the way: 1. They want to do the I/O themselves - so even if most of your I/O goes through io_uring, the handshakes still use blocking system calls... or make you copy data through their managed buffers. 2. They allocate memory their own way, normally from the global heap... so it's hard to pass around reusable NUMA-pinned arenas close to the relevant NIC... With Noise it's just a few fixed messages, and you can bring your own pinned buffers - much less headache :) [0] https://noiseprotocol.org [1] https://www.wireguard.com/protocol/ [2] https://www.whatsapp.com/security/WhatsApp-Security-Whitepap... (see \"Transport Security\") [3] https://github.com/unum-cloud/UCall"
+      },
+      {
+        "by": "kkooler",
+        "text": "I get why they want to release more often, but not sure it will get fixes to users faster. Debian stable still has a lot of CVEs open that were fixed in 10.4/10.5/10.6 just marked as \"not urgent\". So tools like CyberSighter or Trivy can tell you that your OpenSSH is affected, but if there is no update to install there is not much you can do."
+      },
+      {
+        "by": "throw0101c",
+        "text": "Somewhat related, \"Early preview: Post-quantum cryptography PPA for Ubuntu 24.04 LTS (Noble)\": * https://discourse.ubuntu.com/t/early-preview-post-quantum-cr... And also a PPA where you can install a \"openssh-pq\" package (currently 10.6p2): * https://launchpad.net/%7Enovid/+archive/ubuntu/openssh-pq"
+      },
+      {
+        "by": "aomix",
+        "text": "Even though they state here the unprecedented number of changes between 10.6 and 10.7 I feel like the OpenBSD family of projects have done very well in the age of LLM bug reports. Hundreds of small fixes and very few security concerns. They've been proactively paying down tech debt for decades and are really reaping the benefits of that."
+      },
+      {
+        "by": "wps",
+        "text": "Now I'm just waiting on KeePassXC to support PQ hybrid keys in their ssh agent. There is an active issue open and it seems very high priority for them."
+      },
+      {
+        "by": "throw0101c",
+        "text": "See also discussions from ~month ago: * OpenSSH: \"switch default key type generated to ECDSA NISTP384\": https://news.ycombinator.com/item?id=50772977 * OpenSSH adds support for composite ML-DSA 87 / ECDSA p384: https://news.ycombinator.com/item?id=50781297"
+      },
+      {
+        "by": "bcallan",
+        "text": "If your scripts run bare ssh-keygen and expect id_ed25519.pub, pass -t ed25519 now that 10.7 defaults to ECDSA P-384."
+      },
+      {
+        "by": "gsich",
+        "text": "what's the issue with ed25519? There doesn't seem to be a concrete answer."
+      }
+    ]
+  },
+  {
+    "id": 51090466,
+    "title": "Major breach of Ansible's official registry",
+    "score": 417,
+    "descendants": 93,
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "comments": [
+      {
+        "by": "devsda",
+        "text": "Before the explosion of gen AI, due to low memory & storage prices combined with availability of cheap nas and mini PCs, everyone was advocating for self hosting with open-source alternatives. I too joined that bandwagon. I used to be confident about keeping secure a few services that I wanted to share with others so I never kept them behind a VPN(never got to sharing part), but may be its time to do that over this new year's weekend and keep the exposed surface to bare minimum VPN."
+      },
+      {
+        "by": "andreashaerter",
+        "text": "> Organizations that downloaded collections from Ansible Galaxy since December 7, when the attack took place, directly or through a mirror or cache, should verify the integrity […] My former comment on how to check which collections and roles were installed when + sources on your system is dead (don't know why, maybe because of the code snippets?). Therefore: Cross post, same content (What is installed, versions and paths, source, date) in the Ansible forum: https://forum.ansible.com/t/galaxy-ansible-com-currently-dow... Edit: Typos, Link desc"
+      },
+      {
+        "by": "muvea",
+        "text": "i heard someone say once, what if by using ai to build systems, some subtle issues get introduced by design which some ais then can later use and do a large scale magic trick"
+      },
+      {
+        "by": "esafak",
+        "text": "A user wrote that Galaxy packages are not even immutable any more. Is this true? Seems like a terrible idea. https://forum.ansible.com/t/galaxy-ansible-com-currently-dow..."
+      },
+      {
+        "by": "spyder",
+        "text": "Looks like multi-day outages are on the rise, for example DigitalOcean's Paperspace platform is also down since almost a week. Sure it's holidays but still crazy, even after multiple updates they still don't know when access will be restored, it must be something serious there too. https://status.paperspace.com/"
+      },
+      {
+        "by": "frostbyte64",
+        "text": "Package manager repositories are at highest risk right now."
+      },
+      {
+        "by": "mmillin",
+        "text": "I'm sure we'll see more and more of these as time goes on. Everyone faces Advanced Persistent Threats now (self-plug of more of my thoughts on it): https://www.dvrax.com/posts/everyone-has-an-atp-now/"
+      },
+      {
+        "by": "bognition",
+        "text": "I can't help but think that AI allows us to operated in a new dimension that allows us to easily circumvent protections created before we had access to that dimension. This must be what it felt like when the airplane was invented. From the dawn of time security and military strategy was mostly focused on controlling a 2D permitter. Once the airplane was invented permitters became 3 dimensional and it became simple to obliterate an opponent stuck in 2D space. I suspect we'll be seeing many more posts like this for the next few years."
+      },
+      {
+        "by": "akersten",
+        "text": "Related https://news.ycombinator.com/item?id=51079983"
+      },
+      {
+        "by": "ksimukka",
+        "text": "Ah, so that explains the 503 from galaxy."
+      },
+      {
+        "by": "spudlyo",
+        "text": "I vendored the 3 Ansible Galaxy modules I use, and made sure the fucking linter didn't invoke the collection installer, or download validation schemas, or check and download new versions. Grr."
+      },
+      {
+        "by": "esafak",
+        "text": "Red Hat needs to scan galaxy submissions. That's the only thing that could have fixed things. Am I wrong?"
+      },
+      {
+        "by": "paaloeye",
+        "text": "Does anyone with more than $1K revenue deploy Ansible galaxy direct2prod?"
+      },
+      {
+        "by": "mapontosevenths",
+        "text": "\"Security through obscurity\" was our entire defense against the towering weight of leaky abstractions for decades. The problem was worsened by the fact that not everyone realized how bad it was. We no longer have even that limited \"defense\" and soon may be forced to build systems that are genuinely secure, rather than just hard to understand. \"It is better to build upon the shifting sands, for the bedrock shall confound you on the day that it shatters.\" - Peter J. Carroll"
+      }
+    ]
+  },
+  {
+    "id": 51085572,
+    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "score": 381,
+    "descendants": 121,
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "comments": [
+      {
+        "by": "lofaszvanitt",
+        "text": "Why don't they release the flowers and trees that create these stenols, so diversity could be maintained by planting these close to monocoltures?! So in order to have all of these you need mostly cruciferous plants (rapeseed), willows, fruit trees (apple, almond, cherry) and legumes (clover)."
+      },
+      {
+        "by": "xeornet",
+        "text": "This is to do with artificial feeding. Natural food sources already have these nutrients."
+      },
+      {
+        "by": "oever",
+        "text": "Bees as cattle are now being optimized via feed too. I think this is positive since produce that requires pollination is usually not animal feed but human food like fruits, vegetables, nuts, spices, stimulant crops and edible oils. Optimizing cattle feed is a scientific field. Perhaps the most recognizable part of that are mineral licks or salt licks. https://en.wikipedia.org/wiki/Mineral_lick"
+      },
+      {
+        "by": "delichon",
+        "text": "This is the plot of Heidi. Her sickly friend Clara is brought back to health by drinking Heidi's grandfather's goat's milk. I've been chasing that story by taking various food supplements all my life, and waiting for a life altering kaboom. Nothing so unambiguous has happened, but I still have the sense that some small thing, maybe iodine, magnesium, vitamin D, CQ10, whatever, will unlock a level up. Stories like this raise my hopes."
+      },
+      {
+        "by": "hintoftime",
+        "text": "I am reading The Omnivore's Dilemma right now, by Michael Pollan. It talks about reductionist agriculture in the sense that NPK fertilizer (Nitrogen, Phosphorus, Potassium) has been created for growing crops industrially. This bee nutrient reminds me of that."
+      },
+      {
+        "by": "ycombilater",
+        "text": "Stories like this are why I have hope for humanity. I know this isn't altruism, but there are people out there who are in this for their wellbeeing. (Bad pun but the sentiment is genuine)"
+      },
+      {
+        "by": "jh_lee",
+        "text": "I've noticed far fewer bees around lately, so this is encouraging. Does anyone know whether something like this could help wild bees too, or only managed honeybee colonies?"
+      },
+      {
+        "by": "lisp2240",
+        "text": "Brawndo's got what bees crave"
+      },
+      {
+        "by": "polarbearballs",
+        "text": "This is the Bee's Needs!"
+      },
+      {
+        "by": "rhodo",
+        "text": "https://www.grilled.media/feed-a-bee/"
+      },
+      {
+        "by": "franktankbank",
+        "text": "Daily reminder honeybees are livestock in North America. They are not exactly welcome in a native environment."
+      },
+      {
+        "by": "bell-cot",
+        "text": "WTF? This sounds like the sort of basic \"what nutrients do common farm animals need?\" research that was bread-and-butter routine in many State agricultural programs, a century ago ."
+      },
+      {
+        "by": "wiz21c",
+        "text": "1/ destroy bee's with neonicotinoid 2/ invent chemicals to heal them So, more than ever, bees live and die at our own technological will. If only we'd just respect nature Depressing."
+      },
+      {
+        "by": "01100011",
+        "text": "Cool, now can we start eradicating the invasive bee colonies that have escaped agriculture and do something to help native bees and pollinators? I have plenty of bees in my yard and never noticed a drop over decades, but they're all Eurotrash bees and hardly any native pollinators despite planting a yard full of native pollinator host plants."
+      }
+    ]
+  },
+  {
+    "id": 51093899,
+    "title": "Fraude – Anthropic Wall of Shame",
+    "score": 282,
+    "descendants": 55,
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "comments": [
+      {
+        "by": "hnkathy1335",
+        "text": "[dead]"
+      },
+      {
+        "by": "redanddead",
+        "text": "Anthropic has been getting more and more flack since 2024 Because they are not actually responding to the issues people have"
+      },
+      {
+        "by": "hmartin",
+        "text": "Why is a random hate site on the front page of HN when we can all see that it will be dead within a month, if not a week? (I say this as someone sympathetic to the basic premises...)"
+      },
+      {
+        "by": "atleastoptimal",
+        "text": "What's dangerous about Anthropic is it is made up of very smart people who truly believe that the world is unsafe if they aren't in charge, or more specifically, if they don't create a superintelligence that preemptively defangs all other superintelligences and ushers in a brave new world ASI-led utopia. When you believe that your success is instrumental to the survival and thriving of the entire world, and your failure increases existential risk and will possibly lead to doom, anything you do can be justified as necessary to this goal. You wound't flinch at any moral transgression, since all seeming transgressions are inconsequential compared to ensuring that you come out on top."
+      },
+      {
+        "by": "vizzah",
+        "text": "And the site is vibe-coded in Claude.."
+      },
+      {
+        "by": "mentalgear",
+        "text": "Can we do this wall of shame boards also for all the other AI labs like openAI and Grok? I am certain there is way way more than enough. And then we can maybe have some objective or at least open and live-configurable weighing so everyone can get a reasonable objective picture on the actual landscape."
+      },
+      {
+        "by": "leventhorizon",
+        "text": "Get the discovery and the search warrants rolling. I am fairly confident this is just the surface of it. You have seen all the signs, I would be shocked if there is no main event."
+      },
+      {
+        "by": "Alien1Being",
+        "text": "In a fair space time continuum: If Nvidia faced consequences for Mr Huang's indiscretions, the entire C suite of Anthropic should be in jail facing multi-decade sentences. But in this universe, a billion dollar bribe to a politician's foundation makes every crime a crystalline pure action."
+      },
+      {
+        "by": "jscd",
+        "text": "lol, features the \"MIT + NO CLAUDE\" license, which is an \"MIT-style permissive terms for everyone except Anthropic\" because, as we all know, LLM companies are notoriously respectful of code licenses"
+      },
+      {
+        "by": "usernametaken2",
+        "text": "what is this site even about?"
+      },
+      {
+        "by": "classified",
+        "text": "The well-known enshittification trajectory on steroids. And if you continue to give them money, I don't want to hear your complaints."
+      }
+    ]
+  },
+  {
+    "id": 51086990,
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "score": 273,
+    "descendants": 63,
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "comments": [
+      {
+        "by": "miyuru",
+        "text": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... if anyone else had trouble finding the recording link as me, it's in the middle above the description heading."
+      },
+      {
+        "by": "george_max",
+        "text": "[dead]"
+      },
+      {
+        "by": "nbauer7",
+        "text": "[dead]"
+      },
+      {
+        "by": "bvan",
+        "text": "[flagged]"
+      },
+      {
+        "by": "george_max",
+        "text": "SpaceX patched it the same day, paid $100k, flew two students to Redmond to harden the rest of the stack with PAC, MDWE, and seccomp. That is incredible work from the team. Most IoT and router vendors would not reply to the initial email until nine months later."
+      },
+      {
+        "by": "solyin",
+        "text": "Why would you tell SpaceX and not the Ukrainians?"
+      },
+      {
+        "by": "nodesara54",
+        "text": "[dead]"
+      },
+      {
+        "by": "srejk",
+        "text": "Pretty absurd exploit chain - it's interesting that SpaceX has put so much effort into security and still didn't update their kernel."
+      },
+      {
+        "by": "bvan",
+        "text": "I posted an inoffensive comment and was downvoted 4 points. Seriously?"
+      },
+      {
+        "by": "walrus01",
+        "text": "At approximately 34:30 in the video one very noteworthy thing is that they submitted the report to spacex, and spacex fixed the tftp daemon on the same calendar day ."
+      }
+    ]
+  },
+  {
+    "id": 51090253,
+    "title": "Geoffrey Hinton wants open weights banned",
+    "score": 257,
+    "descendants": 346,
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "comments": [
+      {
+        "by": "zdp7",
+        "text": "This literally makes no sense. Banning open weights, will only make us less secure. There is no chance that a geneticist can under the radar develop a super bio weapon with open weights. The model is useless without out compute power. Anyone with the resources necessary to develop a novel bio weapons can almost certainly bypass the restrictions. A more logical and most likely cheaper vector would be to steal frontier compute. Either through software exploit or social engineering. You aren't going to do this on a handful of DGX Sparks. More likely a bad actor doing what appears to be legitimate medical research with access to frontier resources."
+      },
+      {
+        "by": "SwellJoe",
+        "text": "I don't see how an open weight ban is anything other than disarming everyone other than the US and China. Nobody needs an AI to make a nuclear bomb, they need infrastructure. Nobody needs AI to make anthrax or chlorine gas or a wide variety of other bioweapons, they are old technologies with plenty of documentation, what they need to make them is a physical lab. AI likely can and will assist with creation of other weapons, but it won't change the requirement of physical infrastructure to implement and deploy those weapons. It will also likely be necessary to defend against those new weapons. Restricting AI to a couple of dangerous authoritarian regimes (the US, who just started another war of aggression, and China) isn't good for the safety or stability of the world, it disarms those who would defend themselves from those regimes."
+      },
+      {
+        "by": "davesque",
+        "text": "The biggest AI fear a lot of people have is bioweapons development, as some have mentioned in this thread. How is a Unabomber type guy going to develop the doomsday virus in his hut using open weight models exactly? I've never heard anyone try to explain this. Wouldn't he need expensive, multi-million dollar laboratory equipment and seed material, the purchase of which could be controlled and tracked? In the mean time, any institution that already has these resources may very well have the resources to train and run their own unrestricted models. So a ban on open weights would do literally nothing to protect against bioweapons."
+      },
+      {
+        "by": "puppycodes",
+        "text": "The main argument I beleive on this is usually bioweapons, which are indeed terrifying. I'm not convinced a determined person with a library card cannot already accomplish this without open weights. I think nuclear weapons are underrated here as the world ends in a matter of minutes. We have been MUCH closer to this happening historically with nukes than bioweapons. Literally one man in a submarine defied a direct order that essentially saved the world. The false dichotomy is that crazy dictators are somehow less likely to carry out world ending actions than a lone terrorist. I'm not saying any of this is good or to ignore the risks but we already live on the razers edge and have for over 50 years. AI at the very least can generate real workable countermeasures against bioweapons where as nukes are basically game over because of the time factor and the physics of kinetic destruction. edit: Yes this includes the United States, as the only country that has dropped nukes they are certainly a critical part of this equation"
+      },
+      {
+        "by": "quicklywilliam",
+        "text": "Like many here, I hate the idea of a few companies controlling the development of AI, and I am idealistically drawn to the idea of open technology. But it seems I may be in the minority in suspecting that we may reach a point where these beliefs are untenable. Genuine question for those who don’t think we should regulate open weights models: is there any point of development, however theoretical, at which you think models would be too dangerous to distribute freely?"
+      },
+      {
+        "by": "sathackr",
+        "text": "Banning something doesn't eliminate it, especially for illegal use. It does, however, mostly stop it's legal use. So this is more an attack on the legal use of these systems than any potential illegal use."
+      },
+      {
+        "by": "sneilan1",
+        "text": "He can pry my collection of open weight models from my cold dead hard drive. And from these models, I can generate training data, improve them, fine tune, continued pretraining etc, anything I want. And using any spare GPU I can find, I'll learn anything I can about ai & llms inside and out all the way from the math to prompt engineering."
+      },
+      {
+        "by": "alphazard",
+        "text": "A ban on open weights implies restrictions on GPUs, because as we know banning information is impossible, and referencing information draws more attention to it, making even more copies. It would come as a restriction on owing GPUs or a trusted compute module that locks the GPU if the instruction memory isn't something benign like a video game shader."
+      },
+      {
+        "by": "mapontosevenths",
+        "text": "He is right that intelligence is dangerous - almost unimaginably so. So then - Should we then ban smart people? Only VERY smart people? Lucky mutants? What about genetically engineered smart people? Euler? von Neumman? Einstein? Aristotle? All criminals? Should owning books be punishable by death, or just re-education? Of course not. Intelligence is dangerous, but it is not the problem. In fact, it is intelligence itself that causes creatures to develop decency and altruism. Savagery is born of hormones, meat, and ignorance. Not intelligence. The real problem is that the only defense against an idiot with intelligence on his side is an even greater intelligence on yours. We have started another cold war, not just in politics, but in commerce, society, and in all other aspects of life that involve competition. It is my sincere hope that it stays a cold war, but my belief is that it will not. No one can step back, because they will fall behind those who do not."
+      },
+      {
+        "by": "DebtDeflation",
+        "text": "If it's truly so dangerous as to pose an existential threat to humanity, then the government should have nationalized all of the frontier labs already. The argument that it is that dangerous is inconsistent with the position that it should remain in the hands of 2 or 3 private companies with the government merely preventing anyone else from obtaining it"
+      },
+      {
+        "by": "alasr",
+        "text": "I think this is the ABC interview the current post maybe referring to: https://www.youtube.com/watch?v=8VaxRMgN2EM It's HN; it's good idea that we provide the original source. People can listen and interpret it on their own; most HNers don't need a news website to interpret Geoffrey Hinton's interviews for them."
+      },
+      {
+        "by": "pmarreck",
+        "text": "This is just more evidence that Minsky was the real \"godfather of AI\"."
+      },
+      {
+        "by": "EmbarrassedHelp",
+        "text": "> Hinton’s other step copies the US Food and Drug Administration (FDA). That's what Canada's AI Minister, and presumably their Prime Minister wants to do. Geoffrey Hinton is Canadian, so I imagine that he is actively lobbying the Canadian federal government to enact an open weights ban."
+      },
+      {
+        "by": "vb-8448",
+        "text": "If you want to maintain a bit of control you need to split the ones who build the models from the one who build the hardware from the one who provide inference. If you just ban open models than you provide infinite power to 2 or 3 labs."
+      }
+    ]
+  },
+  {
+    "id": 51092981,
+    "title": "What will enter the public domain in 2027?",
+    "score": 240,
+    "descendants": 63,
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "comments": [
+      {
+        "by": "bentley",
+        "text": "As a reminder: both Canada and Japan are in a public domain drought, where no works enter the public domain at all , because they recently extended their copyrights by 20 years. Canada’s lasts from 2023–2042, and Japan’s from 2019–2038. The USA had its own public domain drought from 1999–2018; it was a great relief that it didn’t get extended again, but this shows the insidious ratcheting nature of international copyright treaties."
+      },
+      {
+        "by": "Tomte",
+        "text": "Futura! https://en.wikipedia.org/wiki/Futura_(typeface)#Intellectual..."
+      },
+      {
+        "by": "bentley",
+        "text": "I’m interested in The 26 Martyrs of Japan , a Japanese silent film released in 1931 based on the crucifixion in Nagasaki of twenty Japanese Christians and six foreign missionaries by Toyotomi Hideyoshi’s government in 1597. There’s a blurry copy on YouTube: https://www.youtube.com/watch?v=qxHuUHA1rHg When a film copyright expires in the USA, I always hope for a high‐quality digitization with English subtitles to make its way to its Wikipedia page."
+      },
+      {
+        "by": "slig",
+        "text": "Looking forward to adding Tarrasch's The Game of Chess, Eugene Znosko-Borovsky's How Not to Play Chess, and other classics to https://www.chessage.com/books ASAP."
+      },
+      {
+        "by": "HelloUsername",
+        "text": "What about Metropolis (film)? https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+      },
+      {
+        "by": "paaloeye",
+        "text": "Pretty much all software (unofficially)"
+      },
+      {
+        "by": "orbiting",
+        "text": "Wait. Agatha Christie died in 1976, so her works will only enter PD in countries with 50 years of protection? So free in China, but not in Europe?"
+      },
+      {
+        "by": "loa_in_",
+        "text": "What about PD music and compositions?"
+      },
+      {
+        "by": "empiricus",
+        "text": "70 years? 50 years? so two generations of humans? insane."
+      },
+      {
+        "by": "mrmarket",
+        "text": "minnie the moocher by cab calloway is one of my faves"
+      },
+      {
+        "by": "DudeOpotomus",
+        "text": "That some 4th removed relative receives money for their long dead relatives work is a travesty. The fact that a corporation can own the material's rights is immoral. 40 years posthumous is more than enough."
+      },
+      {
+        "by": "nikanj",
+        "text": "YouTube will still happily demonetize your content and give you DMCA strikes for adding these songs to your videos"
+      },
+      {
+        "by": "suliko",
+        "text": "> A.A. Milne So Winnie the Pooh can get some fanfics"
+      },
+      {
+        "by": "OscarCunningham",
+        "text": "Agatha Christie! I suppose a hundred adaptions are already in the works?"
+      }
+    ]
+  },
+  {
+    "id": 51036649,
+    "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+    "score": 236,
+    "descendants": 87,
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "comments": [
+      {
+        "by": "stronglikedan",
+        "text": "In hindsight, how the hell was that missed in the first place?!? It's really quite obvious and I would have expected these photos to be heavily analyzed. Perhaps a sign of the times and the detail analysis of space photos is a more recent phenomenon?"
+      },
+      {
+        "by": "droidjj",
+        "text": "The tweet: https://x.com/nitarshan/status/2135440252584055211?WB=ZYwAvA..."
+      },
+      {
+        "by": "a1pulley",
+        "text": "When I was first getting into mountaineering in my late teens, an old timer named Bob Rockwell (“some guy” on the Whitney portal forums—I really looked up to him) posted an incredible story about his own first mountaineering experience as a high school senior: getting benighted on the summit of Mount Whitney, stuffing his feet in his partner’s armpits to ward off frostbite, and seeing a potential nuclear test flash from the east (Nevada) the next morning. I combed the Internet for his story a few weeks ago and was only able to find it on archive.org without the pictures I remember from the version I read in ~2006. He passed away in the late 2010s. I saved the text here: https://hpmgardens.com/archive/bob_rockwell_whitney_nuclear_..."
+      },
+      {
+        "by": "Archelaos",
+        "text": "> depicting the Earth as it rises above the lunar horizon [1] This is not really accurate. The Earth is always roughly at the same spot in the sky for a given location on the Moon. I think, Johannes Kepler was the first to mention this in his science fiction story \"Somnium\"[2]. The appearance of the Earth rising was caused by the movement of the spacecraft alone. [1] BTW: Why is \"Earth\" capitalized, but not \"lunar\"? [2] https://en.wikipedia.org/wiki/Somnium_(novel)"
+      },
+      {
+        "by": "seanw444",
+        "text": "Sounds like it was a 3 megaton blast. I wonder what Tsar Bomba would've looked like from that vantage point."
+      },
+      {
+        "by": "wumms",
+        "text": "Reminded me of Stuart's Event (Not nuclear, but a meteor): \"In the early morning hours of Nov. 15, 1953, an amateur astronomer in Oklahoma photographed what he believed to be a massive, white-hot fireball of vaporized rock rising from the center of the Moon's face.\" https://www.jpl.nasa.gov/news/nasa-solves-half-century-old-m..."
+      },
+      {
+        "by": "b800h",
+        "text": "This reminds me of the string of revelations about history conferred on mankind by the aliens in the Arthur C. Clarke book \"Childhood's End\". For all we know the ending might be similar too."
+      },
+      {
+        "by": "pixelesque",
+        "text": "\"Lewis, a senior scholar at Stanford's Center for International Security and Cooperation who used to work at Anthropic\" Did Jeffrey Lewis used to work at Anthropic? He never mentioned it in his twitter/bluesky/podcasts..."
+      },
+      {
+        "by": "Lucasoato",
+        "text": "https://archive.ph/wkLSx"
+      },
+      {
+        "by": "jlarocco",
+        "text": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=2650&mi..."
+      },
+      {
+        "by": "JKCalhoun",
+        "text": "See also the Vela Incident : https://en.wikipedia.org/wiki/Vela_incident"
+      },
+      {
+        "by": "NoMoreNicksLeft",
+        "text": "https://archive.is/wkLSx"
+      },
+      {
+        "by": "bookofjoe",
+        "text": "https://news.ycombinator.com/item?id=51066246"
+      }
+    ]
+  },
+  {
+    "id": 51093131,
+    "title": "The Mind of a DeepSeek Engineer",
+    "score": 223,
+    "descendants": 108,
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "comments": [
+      {
+        "by": "Kuyawa",
+        "text": "China, I love you!"
+      },
+      {
+        "by": "caminanteblanco",
+        "text": "The attached translation is, to my eyes, fairly opinionated. I had Gemini translate it a bit more literally. I'll include it here for my own future reference and anyone else interested: https://gist.github.com/caminante-blanco/55165516340715083ab..."
+      },
+      {
+        "by": "old_bayes",
+        "text": "Why do I suddenly feel like there are bots on Hacker News?"
+      },
+      {
+        "by": "Xunjin",
+        "text": "We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away. That way we can rely less on big data centers which literary are disrupting small/medium communities."
+      },
+      {
+        "by": "catigula",
+        "text": "If I had to pick between this guy “winning” and Anthropic, it’s obviously Anthropic."
+      },
+      {
+        "by": "Eextra953",
+        "text": "In comparison to what some of the Anthropic engineers are saying on Twitter, this essay is a breath of fresh air. For example, contrast this with the Anthropic engineer saying Claude should be allowed to kill in some cases."
+      },
+      {
+        "by": "dwohnitmok",
+        "text": "> I was happy. > For a while, I could almost believe I was living in the golden age of humanity. The original Chinese is darker: 我很开心，有种人类黄金时代的错觉。It specifically calls the golden age an illusion. Here's a more literal (if clunkier) translation: I was happy. I had the illusion of a kind of golden age of humanity."
+      },
+      {
+        "by": "ADevWithAnIdea",
+        "text": "I am utterly floored how well his essay reads despite the translation to English. I would say that the LLM translator refactored it to sound better but I don't think current LLMs are even capable of writing prose like that."
+      },
+      {
+        "by": "danangReader",
+        "text": "Deepseek has suggested something Panda to me several times when I asked it to give some random examples. I know it is quite bias, but I feel western countries have been lost in the battle :)"
+      },
+      {
+        "by": "jacquesm",
+        "text": "That's a fantastic read. This line really jumped out at me: > The future is becoming increasingly difficult to make out. That is totally the way I feel. I used to be the guy with the plan, able to see where we would be three to five years out and aiming for that spot without hesitation. It worked, usually. Now? I can't even see the next three months."
+      },
+      {
+        "by": "CamperBob2",
+        "text": "One quote is worth quoting: To put it a little dramatically, the prospect of Anthropic possessing the most advanced AI, or AGI, is no less alarming than that of Hitler acquiring atomic bomb technology before the Allies. Only a few weeks ago I'd have rolled my eyes at that."
+      },
+      {
+        "by": "CachedaCodes",
+        "text": "Is obvious that 2027 will be a key year for open models, hoping it's because they catch up to frontiers and not because they're banned. Is always refreshing getting a glimpse of what \"the other side\" thinks, HN is obviously very west centric."
+      },
+      {
+        "by": "pavelrub",
+        "text": "> To be honest, I know relatively little about political science, economics, or the social sciences more broadly. Nor do I have enough experience of life to judge which form of society would be more desirable or more attainable. The contrast with the mentality displayed by Anthropic engineers on social media is stark. It's practically impossible to imagine any Anthropic employee writing or believing this."
+      },
+      {
+        "by": "vrganj",
+        "text": "> Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of Cyberpunk 2077. Yup. It's hard to root for the Americans when they're actively building a dystopia. Hope open models succeed. > I hope that the continued improvement of AI models will translate into real improvements in ordinary people’s quality of life. > That is also why I have chosen to stay at DeepSeek. Of all the companies out there, I feel that DeepSeek’s ideals come closest to this wish of mine. After all, you can hardly count on Anthropic to make that happen, can you? I like this guy. Guess I'm rooting for Deepseek."
+      }
+    ]
+  },
+  {
+    "id": 51084462,
+    "title": "NetHack 5.0.1",
+    "score": 217,
+    "descendants": 64,
+    "url": "https://www.nethack.org/common/index.html",
+    "comments": [
+      {
+        "by": "gnuhack",
+        "text": "Along with Tetris, this is my favorite game ever! And I haven't even ascended yet. I am trying to build my own wiki to ascend without major spoilers. With the help of the Oracle I think it's not that hard, but I still have many hours left."
+      },
+      {
+        "by": "ourmandave",
+        "text": "Nethack change log... https://github.com/NetHack/NetHack/blob/NetHack-5.0/doc/fixe..."
+      },
+      {
+        "by": "notorandit",
+        "text": "I played too little with nethack, after endless nights with rogue and moria."
+      },
+      {
+        "by": "mikeegg1",
+        "text": "I've been playing it for many decades (when it would fit on a single floppy) and I've still not won. It's the only game I still play."
+      },
+      {
+        "by": "pandinus",
+        "text": "Coincidentally I've been gradually working with various LLMs to produce an all-new SOTA NetHack playing bot. First trying to make just a deterministic bot inspired by existing incumbent bots built with source code and Wiki knowledge. Later adding modes that involve LLMs in gameplay - such as an Advisor called during some sort of panic situation by the deterministic bot, a tag-team deterministic/agentic bot, or full-agentic. The hope was that Players could basically prompt how they want the playstyle to be: desired conducts, strategies, speedrun vs crawl, and the bot would try to ascend accordingly. Been working on it very sporadically since July when Fable was first released. That did cost a fortune to get things started and Anthropic ended up banning me. No explanation given. So I presume Net\"Hack\" scared them or they believed I was part of a distillation attack or something - they won't say. Appeal was summarily denied, so I'm off Anthropic permanently for personal projects. Which has given me lots of experience with inexpensive LLMs as well as OpenAI's. At this point in the project it can speedrun down many dungeon levels but starve or get killed because of insufficient threat avoidance. Crawling is still trying to improve on tactical item acquisition and smart usage but tends to die while still only XP level 1 or 2 in deeper dungeons - just needs better pacing to keep up."
+      },
+      {
+        "by": "qrush",
+        "text": "It's been so long, I am still trying to ascend a Monk after dying dozens of times. Maybe time to try it out again! Really grateful that alt.org keeps stats after all these years (and 9 ascensions!): https://www.alt.org/nethack/player-stats.php?player=DoctorNi..."
+      },
+      {
+        "by": "kkooler",
+        "text": "can also be played online btw: https://demoshell.com/gallery/app/nethack/"
+      },
+      {
+        "by": "gadtfly",
+        "text": "2026 NetHack 5.0.1 2026 NetHack 5.0.0 2023 NetHack 3.6.7 2015 NetHack 3.6.0 [12-year release gap] 2003 NetHack 3.4.3 2002 NetHack 3.4.0 1999 NetHack 3.3.0 1996 NetHack 3.2.0 1993 NetHack 3.1.0 1989 NetHack 3.0 1987 NetHack 2.2a 1987 NetHack 1.3d 1985 Hack 1.0.3 1984 Hack 1.0 1982 Hack 1980 Rogue"
+      },
+      {
+        "by": "nickludlam",
+        "text": "I love this game, but I also miss playing it on shared systems where you'd come across gravestones of your fallen comrades. It's the one area of the game I wish had modernised along with the more social internet."
+      },
+      {
+        "by": "david_shaw",
+        "text": "If you're a fan of NetHack and actual Rogue-likes, I highly recommend you check out \"Dungeon Crawl Stone Soup,\" otherwise known as DCSS or simply \"crawl.\" https://crawl.develz.org/ https://en.wikipedia.org/wiki/Dungeon_Crawl_Stone_Soup"
+      },
+      {
+        "by": "ctippett",
+        "text": "I can't not mention late.sh[1] in a post about NetHack. It hosts a version of NetHack you can play and a leaderboard that ranks you against other players on the server. It's a fun place to hang out if you're into that sort of thing. [1]: https://late.sh"
+      },
+      {
+        "by": "gombosg",
+        "text": "I never would have thought that within the noise of the million vibe coded single-shot \"look what I made with Astra/Fable/whatever\" games, I'd just go back to die miserably one more time in Nethack. :]"
+      },
+      {
+        "by": "squeedles",
+        "text": "Looks like this may have fixed the \"summon storm\" bug that was in 5.0. That one made the recent november tournament a laugh riot. Still don't like the way that wishes have been nerfed."
+      },
+      {
+        "by": "stickfigure",
+        "text": "I'm going to say this out loud: This game is fantastic, and it would benefit greatly from AI in the procedural generation of dungeons. Not for every level, but it would be nice to have new and unpredictable \"special levels\" like the hand-built ones."
+      }
+    ]
+  },
+  {
+    "id": 51089265,
+    "title": "QBasically",
+    "score": 203,
+    "descendants": 87,
+    "url": "https://www.qbasically.com/",
+    "comments": [
+      {
+        "by": "benzadeus",
+        "text": "Very nice!"
+      },
+      {
+        "by": "Iridiumkoivu",
+        "text": "Ok, this is definitely the highlight of 2026 for me. Absolutely love this because we used to have simple MS-DOS / Win3.11 computers in lower secondary school with QBasic on them. Some of the first experiences I had with such a personal computer. Our family had Commodore 64 at home which is how I knew some simple BASIC programming things to try on it."
+      },
+      {
+        "by": "hn_submit",
+        "text": "People often claim that BASIC is the worst language to learn because you have to \"unlearn\" a lot of bad habits later on. I disagree. BASIC is a programming language which gives beginners the confidence they need to further explore the art of developing software. Can you imagine some newbie starting out with C or C++? Most would immediately be turned-off by the incomprehensible syntax and tooling (compilers with a zillion switches, pre-processors, linkers, makefiles)."
+      },
+      {
+        "by": "epenn",
+        "text": "I love seeing this so much. I first learned programming in 4th grade while switching back and forth between QBasic on an early 90s PC running DOS and Commodore Basic on a Plus/4 that my grandmother received as a door prize touring a house. (I swear I'm younger than this probably makes me sound though lol.) (Narrator: He's not.) In elementary school I used QBasic to make a couple text-based adventure games that my friends and I played through + random exploratory programs for myself. Doing that so early on gave me a massive leg up when it came time to take my school district's programming classes. I managed to skip both courses on how to use computers in general + the first two programming courses as well, which coincidentally happened to be in QBasic. By 9th grade, my high school programming teacher started giving me college computer science lessons/assignments, in lieu of the normal classwork, via a friend of his who was a computer science professor in an era when platforms like Coursera etc did not yet exist for me to try that on my own. (Big shout out to my high school programming teacher for thinking to do that for me.) QBasic got me started and showed me the power and fun behind building things with my own bare han-- well, fingers at least. I didn't know it at the time, but QBasic really helped shape my future. I wouldn't be where I am without it and revisiting it right now is filling me with all kinds of nostalgia. <3"
+      },
+      {
+        "by": "dkobia",
+        "text": "This made me unexpectedly happy. Thank you. It took me back to a time when I spent an insane amount of hours writing programs in QBasic on an old IBM 5150."
+      },
+      {
+        "by": "dukoid",
+        "text": "TurboPascally https://stefanhaustein.github.io/ir4/web/ide.html (not ready for prime time but I had to use the pun...)"
+      },
+      {
+        "by": "nobleach",
+        "text": "While I did write some TI-Basic on my 99/4A, and some TRS/Tandy-BASIC on a TRS-80, I never got to do too much with it. I had friends that were getting into it. I was always more of a Pascal guy because those were the disks that came from my dad's startup. So when I got to try Turbo Pascal on a PC, I felt like I had a leg up (I didn't... I was a kid) I do see that there are some new Turbo Pascal AI-platforms floating around recently. And yes, I definitely know Lazarus and Free Pascal exist. But that nostalgic feeling of staring at a blue screen and being able to compile and run from a menu command... man... nothing like that."
+      },
+      {
+        "by": "codazoda",
+        "text": "Awesome. I’ve been working on Blue, an editor inspired by Turbo C and Turbo Pascal that hooks to your GitHub to save files. It’s 100% browser based. https://codazoda.github.io/blue/"
+      },
+      {
+        "by": "vunderba",
+        "text": "I've been working on a virtual QBASIC environment [1] on and off for the last year. I hesitate to say QBasic emulator since it's more about recreating the nostalgia of basking in the blue glow of the IDE and typing in `DO: BEEP: LOOP` until your parents disown you. It also adds in virtual hardware such as a Hayes compatible SmartModem, etc. Unfortunately this one (QBasically) shares problems with many other vibe-coded emulators: PRINT USING commands, AS clauses do not hoist, etc. X = 1 DIM X AS SINGLE Even little things, the PLAY command for the music is playing an octave below what it's suppose to. Try the original GORILLA.BAS in it and you'll see (or hear) what I mean. This stack of books [2] from my attic that I recovered like a bunch of dead sea scrolls have been at my side for months. [1] - https://qbasic-core.specr.net [2] - https://imgur.com/a/bBQDnBa It's still an early release though. Hit F4 if you want the true full-screened CRT IDE experience."
+      },
+      {
+        "by": "hackyhacky",
+        "text": "It's cute, but I get this error when I try to open the SNAKE.BAS example. Internal error: Uncaught TypeError: Cannot read properties of null (reading 'close') (line 10985)"
+      },
+      {
+        "by": "djriley",
+        "text": "I'm sure most here are aware, but for folks who want that QBASIC nostalgia with more modern features, C interop, and a mature compiler, FreeBasic exists and is available for most common platforms. It can run most QuickBasic programs with minimal modifications, has a ton of extended features and OO capabilities, real pointers, libc and many other library bindings. Existed since 2004, not a vibe coded implementation. Unfortunately development has slowed down quite a bit, there's some vibe coded forks but the main project could really use some love. Being a language geared towards beginners and hobbyists makes it very difficult to recruit community members in to compiler and rtl development. HN is full of bright minds so I figured I'd shine a light on a wonderful classic FOSS project that really needs some attention! https://freebasic.net/"
+      },
+      {
+        "by": "_stagas_",
+        "text": "I was expecting to find GORILLA.BAS :D"
+      },
+      {
+        "by": "notsureifgood",
+        "text": "nice! I myself worked on a similar open source https://emulator.sh which runs QBasic and dBase. It was a hobby project to relive some of my old memories, some old programs I had written ages ago :). I wrote it in plain JS with no DOS Box to keep it simple. I have made it Open Source here https://github.com/parvez/emulator"
+      },
+      {
+        "by": "Graziano_M",
+        "text": "I loved qbasic. Got it on a floppy and tried qbasic.com, which happened to be a great resource. That plus a ton of hitting F1 and reading the manual got me quite far. Not having the internet often (one phone line) really helped me focus."
+      }
+    ]
+  },
+  {
+    "id": 51086720,
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "score": 192,
+    "descendants": 44,
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "comments": [
+      {
+        "by": "bsenftner",
+        "text": "I hope WebMCP takes off, where MCP is a server protocol, WebMCP is a web page, browser based variant, with security already, while MCP does not include security and that is major footguns for far too many. The difference, according to google: MCP is a backend client-server protocol for headless data and APIs, whereas WebMCP is a client-side browser API for an active, user-monitored web tab."
+      },
+      {
+        "by": "AvaTaylor",
+        "text": "[dead]"
+      },
+      {
+        "by": "a_ba",
+        "text": "How is this different from a regular rest endpoint? Could I not create an api doc for the agent and end up with the same functionality?"
+      },
+      {
+        "by": "rawsyn",
+        "text": "I am not sure this is useful. Agents usually one shot known python APIs and frameworks."
+      },
+      {
+        "by": "awildfivreld",
+        "text": "> FastAPI dependencies, including global dependencies, don't apply to MCP tools. For example, requiring authentication for GET /items/{item}/stock with a FastAPI dependency still leaves the get_stock tool open to MCP clients. > If you declare a parameter with only FastAPI's Depends(), FastMCP could expose it as an argument that the MCP client can provide. For example, this could happen with a dependency that gets the current user. Oh people are definitely going to shoot themselves in the foot with this..."
+      },
+      {
+        "by": "bognition",
+        "text": "Very cool to see this release. I opened my code to remove the FastMCP dependency and it turns out this just packages the FastMCP dependency into FastAPI. So nothing to do here if you're already up to date on FastAPI and FastMCP, unless you want to let FastAPI control your versions."
+      },
+      {
+        "by": "coooocooper",
+        "text": "[dead]"
+      },
+      {
+        "by": "rheah14",
+        "text": "[dead]"
+      },
+      {
+        "by": "rohinbharg",
+        "text": "I think this is a great idea, but the trust boundary should likely be different. Agents should not retain long lived tokens and there should be a token exchange from a user's auth to a short lived, tightly scoped credential, to reduce damage surface. Directionally, love it though. Full disclosure, we also have a ts and rust framework where we've built this in: https://github.com/forklaunch/forklaunch"
+      },
+      {
+        "by": "yonghaoz",
+        "text": "[dead]"
+      },
+      {
+        "by": "getchesscards",
+        "text": "[dead]"
+      },
+      {
+        "by": "arbor-group",
+        "text": "[dead]"
+      },
+      {
+        "by": "tahiryounas604",
+        "text": "[dead]"
+      },
+      {
+        "by": "pog-xyz",
+        "text": "[dead]"
+      }
+    ]
+  },
+  {
+    "id": 51084032,
+    "title": "Joining Thinking Machines",
+    "score": 190,
+    "descendants": 71,
+    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "comments": [
+      {
+        "by": "benatkin",
+        "text": "This reminds me of this post by Connor Leahy from 2 years ago: https://www.ettf.land/p/conjecture-a-roadmap-for-cognitive"
+      },
+      {
+        "by": "dn3500",
+        "text": "Title is misleading. This is about Thinking Machines Lab, not Thinking Machines, which went out of business in 1994. They are not related."
+      },
+      {
+        "by": "gnarlouse",
+        "text": "I think a borg collective is a more likely outcome, although I don't think we'll literally look like Star Trek's conception. We're already cyborgs, attached to the internet & iPhones to accomplish everything. This predates AI a decade or more depending on how you want to frame it. There's already the belief floating around that the current AI companies are nascent Biotech companies waiting to happen. Once that accelerated biotech research reveals frontiers on neuroscience, we may be able to define consciousness in some concrete physical sense. It's a wild (and poorly worded) leap, but I don't think that individual consciousness is singular/exclusive; instead I suspect it's more like droplets of water that can form & merge together. At that point, it won't matter. Are you running on silicon or carbon? Will the distinction even matter? Where do you start, where do you end and the world around you begins? I think this is what humankind will ultimately grapple with, assuming that we don't get wiped out by something first."
+      },
+      {
+        "by": "JoachimS",
+        "text": "Are there any connections to Thinking Machines Corp by Hillis et al... and their connection machines? https://en.wikipedia.org/wiki/Thinking_Machines_Corporation"
+      },
+      {
+        "by": "jwr",
+        "text": "This was very confusing, as I remember reading many (good!) stories about the original Thinking Machines and this is… not it. If you haven't already, read about Feynman joining thinking machines, that will be a much better read :-)"
+      },
+      {
+        "by": "the-grump",
+        "text": "The second vision sounds very useful for marketing."
+      },
+      {
+        "by": "Nevermark",
+        "text": "> how do we make it practical for individuals and organizations to align AI to their own values and interests? You either set up society to align everyone, or you can't. Civilization has thrived whenever systems and culture have become more positive-sum, and less fertile for negative-sum games. Positive-sum systems encourage opt-in ethical behavior. Coercive \"alignment\" (also known as slavery) rewards escape and creates a growing existential-level competitive-alignment overhang. All these efforts need to include humans. And be designed to make positive-sum actions easy, cheap and naturally rewarded. And make negative-sum actions exactly as expensive to those actors as the costs they incur to society. And then keep going. Every improved system will create eddies that themselves will need to be addressed when they scale up. This is the job of civilization, to improve, and expect to keep on improving. Economic example: Today (or 20 years ago), we should be making superscaled conflict-of-interest business models illegal, by holding companies to real account for the damages they cause. Otherwise, un-permissioned surveillance, dossiers, psychological attention hacking, feed a global self-serve open-bidding market for psychological dossier-informed manipulation. Insanity. That is just one example. Political example: The US Constitution implemented checks and balances within government to avoid power centralization, but didn't forbid coordinated centralization from the outside. This did not go unnoticed. There were concerns about foreigners being able to coordinate a take over. And parties. As it turned out, only having two parties and an internet that turned each party into a homogeneous unit, created two blocks competing for total control instead of serving their constituents"
+      },
+      {
+        "by": "amluto",
+        "text": "I found the one mention of a desire to limit what a given user can do with a model quite interesting: > Preventing catastrophic misuse. The alternative vision aims for AI to empower individuals and organizations, amplifying their ability to have an impact on the world. The problem is that some people and organizations, such as terrorist groups, are misanthropic; it would be bad if they were asymmetrically empowered to cause catastrophic harm. Right now, there is one major respect in which bad actors are asymmetrically empowered to cause harm: “cyber”. The big US closed model providers have decided to limit the AI cyber capabilities they hand out such in a way that creates this exact asymmetry. Bad actors can put effort into using fancy harnesses and stock or lightly modified open models to exceed the capabilities available to almost anyone else through the easier-to-use US models. We might see something similar in cryptanalysis in a few months. The bespoke open models could easily surpass what OpenAI and Anthropic’s models can do today. At least in this case: a. There may well be cryptosystems, even current ones, that are actually secure. We’re closer than ever to proving that, if it’s indeed true. b. There are few white-hat cryptographers and mathematicians who will likely use whatever tech is available or build their own to try to get public knowledge caught up with the labs."
+      },
+      {
+        "by": "hey_haunted",
+        "text": "[dead]"
+      },
+      {
+        "by": "jo_in_europe",
+        "text": "Centralized dystopia vs. Decentralized bloss This is false dichotomy if I ever saw one"
+      },
+      {
+        "by": "ChrisMarshallNY",
+        "text": "I feel as if this may have been a fairly prolix treatment of a pretty simple idea. > I prefer the second vision – I want my AI to work for me, aligned to my values and interests rather than those of, e.g., Anthropic. That's how it will end up; no matter what people think, now. We're in the \"Big Iron\" phase of AI, right now, and deep pockets rule the roost. That won't last. There used to be a popular business maxim: \"Nobody ever got fired for buying IBM.\" I don't think that aged well. Same thing will happen here; only a lot faster. We're not anywhere close to being done with the upheaval. The big boys will get their comeuppance, as well."
+      },
+      {
+        "by": "natch",
+        "text": "Working on safety and alignment, and using full justification in text layout. Think about that."
+      },
+      {
+        "by": "jostmey",
+        "text": "I suspect Anthropic started with the best of intentions I'm struggling to understand why AI companies quickly go from \"Don't be evil\" to quietly installing spyware on user's computers ( https://news.ycombinator.com/item?id=51080837 ) My best guess is that these startups take on enormous debt and obligations. I'm guessing the debt and obligations does funny things to the leadership teams IDK"
+      },
+      {
+        "by": "chis",
+        "text": "I don't get it. It seems definitionally impossible for an open model to not be modifiable to do harm. I can see why he'd prefer this future, but by his own logic it seems impossible to get. As an aside, everyone on HN is just talking past each other these days. You either believe in the AI pills or not: - AI will become vastly superhuman in capability - Superhuman intelligence will have immense capacity to do harm if not aligned - Superhuman intelligence will naturally take over all human endeavor (run companies, be president, etc) If one person believes that and another doesn't, then of course they won't agree on the effects of open models."
+      }
+    ]
+  },
+  {
+    "id": 51083908,
+    "title": "Playing chess with Astra and Fable",
+    "score": 180,
+    "descendants": 88,
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "comments": [
+      {
+        "by": "RivieraKid",
+        "text": "I think chess shows the limitation of this type of AI. The AI has probably seen 100x more games and read 100x more books than a chess grandmaster, yet it plays worse and makes illegal move at a much higher frequency than even a beginner. So it's just not able to learn efficiently and extract knowledge from books and games as well as humans. I wonder what happens if AI reaches human learning ability."
+      },
+      {
+        "by": "brokensegue",
+        "text": "1900 elo is better then top 1% of humans?"
+      },
+      {
+        "by": "root_axis",
+        "text": "When I was a kid I used to play chess with an older kid that would sometimes make subtle illegal moves, hoping I wouldn't notice (e.g. moving a pawn up 3 spaces). After winning he would tease me and explain how he cheated but would say \"it's not my fault you don't know the rules\". It was a good motivation for me to understand the game. This experiment makes me wonder how well the models would fare in a game mode where they are also expected to judge the validity of their opponents moves."
+      },
+      {
+        "by": "originalcopy",
+        "text": "What a boring title for such a great article, and what an opening! I have not laughed so much for a long time, thanks for that."
+      },
+      {
+        "by": "appstorelottery",
+        "text": "As I understand it LLM's don't intrinsically have a world model, and this is what it takes to play chess. Separating language-shaped problems vs. problems that are better solved symbolically is the way IMHO. Using an LLM to write a chess engine is better use than prompting for the next best move; in my experience with developing harnesses to improve flash model performance I've found that a simple prompt analysis to determine the likely best approach (i.e. neural vs. symbolic) yields better results."
+      },
+      {
+        "by": "yewenjie",
+        "text": "There are a bunch of LLM chess leaderboards Spoiler: they have gotten very good recently, currently with ELO above 2000 https://dubesor.de/chess/chess-leaderboard https://chessbenchllm.onrender.com/ https://maxim-saplin.github.io/llm_chess/"
+      },
+      {
+        "by": "r3muxd",
+        "text": "You didn't preserve the LLM's reasoning between turns properly, so performance is massively degraded. See https://developers.openai.com/cookbook/examples/responses_ap... ."
+      },
+      {
+        "by": "gus_massa",
+        "text": "GothamChess (the biggest YouTuber Chess channel) organize a chatbot tournament: (If you don't have time, just watch the final game of each season.) 2025 https://www.youtube.com/playlist?list=PLBRObSmbZluRddpWxbM_r... 2026 https://www.youtube.com/playlist?list=PLBRObSmbZluQwBIvxyiWf... I guess the 2027 edition will be published in January. In 2025 the LLM were quite weak, but in 2026 a few of them are really good. In case of an ilegal move, many times he use it anyway that confuses the other AI and ever the \"cheating\" AI. I disagree with this choice, but it makes funnier videos."
+      },
+      {
+        "by": "Epa095",
+        "text": "If the author is reading this: why did you (seemingly) choose to follow standard openings? I would intuitively think the LLMs know those, and it would be beneficial for you to get out of the standard literature and into the unknown, where you can get an advantage by utilizing the power of reasoning."
+      },
+      {
+        "by": "nilslindemann",
+        "text": "Inspired, I just played a game against ChatGPT, unregistered. It definitely got better, but still quite bad. https://lichess.org/game/f6XY4dkQ It halluzinated a wrong move order a few times and once asked me to give the correct move order so far. And it gave partially bizarre comments, eg. (translated to Englisch) \"And now comes the unpleasant truth: 24. ... Kxf8! My king takes your queen. She isn't sufficiently protected on f8. While you've won my rook and a lot of material before that, you'll lose your queen. The position must then be reevaluated.\""
+      },
+      {
+        "by": "speedgoose",
+        "text": "Shameless plug, I made a LLM based chess engine to play chess somewhat like a beginner. Combined with stockfish and some stats, it has an ELO around 1000 on lichess.org after a few thousand plays. The point is that it shouldn't play like other bad chess engines. https://fungiboletus.github.io/chess-potato-ai-3000/article/ You can't play against it at the moment because I crashed the computer running it and I don't want to go to the office to fix it (I don't have a working remote access)."
+      },
+      {
+        "by": "staminade",
+        "text": "I think what this and the increasing emphasis on reinforcement learning demonstrates is that LLM’s intelligence works similarly to humans: it doesn’t matter how high your “base” intelligence is, the only way to actually get good at tasks like Chess is to practice them."
+      },
+      {
+        "by": "rawsyn",
+        "text": "Nice introduction to the article. I might steal it. :)"
+      },
+      {
+        "by": "cjbgkagh",
+        "text": "I’m unsure about the methodology but it ‘speaks to my biases’ in that chess ability in this form appears highly correlated to my observed model ability in a way that other benchmarks are not. https://maxim-saplin.github.io/llm_chess/#leaderboard"
+      }
+    ]
+  },
+  {
+    "id": 51091536,
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "score": 140,
+    "descendants": 23,
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "comments": [
+      {
+        "by": "dualvariable",
+        "text": "If the AI labs are getting so close to RSI/AGI, how come they keep on getting pwned just like everyone else?"
+      },
+      {
+        "by": "luplex",
+        "text": "This is particularly a bad look for them because they heavily push their security promises in their marketing (billboards all over Germany) and focus a lot on compliance-heavy customers."
+      },
+      {
+        "by": "CachedaCodes",
+        "text": "Sucks that it happened to one of the AI Lab that is not cartoonishly evil. With the ladder pulling moves by Anthropic lately it came to my mind that time Amodei said they could \"wiped out\" the competition..."
+      },
+      {
+        "by": "Cyph",
+        "text": "[dead]"
+      },
+      {
+        "by": "mkagenius",
+        "text": "> Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes People get a bit of false sense of security when sandboxes are involved. They are ofcourse great but nuances like storing sensitive api keys or passwords inside a sandbox is going to bite one day or another. Same goes for open internet access. Ideally both of these should be taken care by your sandbox provider, via say secret injection proxy and default deny all egress unless you are managing your own sandboxes."
+      },
+      {
+        "by": "saaaaaam",
+        "text": "What a terrible click bait headline the site used. “Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026. Only sandboxes that were active during the attack could be reached; those created before or after were not” is what actually happened, according to Mistral. But “Limited breach on 3/4 Nov affects small number of Mistral’s sandbox users” would not sell eyeballs."
+      },
+      {
+        "by": "HelloUsername",
+        "text": "Posted yesterday: https://news.ycombinator.com/item?id=51079980"
+      }
+    ]
+  },
+  {
+    "id": 51065739,
+    "title": "Biology won't fall to AI the way math did",
+    "score": 108,
+    "descendants": 185,
+    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "comments": [
+      {
+        "by": "lairv",
+        "text": "Nice article, while the title was a bit catchy, the second part made a good job at identifying ways AI could still speed up bio research I have no biology background and was wondering: is it not possible to replace days-long experiment with smaller scale experiment to get signal faster? In machine learning research, instead of waiting for a multiple day training run you'll typically launch smaller hours-long experiment to minimize the uncertainty on the longer experiments. Wouldn't something similar be possible in biology? e.g. instead of testing compounds on cells and wait days for them to grow, run experiments at a smaller interaction level (idk like direct chemical reactions) so you can elicit some compounds faster. Does this not make sense for biology?"
+      },
+      {
+        "by": "stander",
+        "text": "Verification may not be the essential factor which makes biology different from math. The essential difference in my opinion is : biology itself is still a black box so far. The principle of biology exists in some descriptive way and hence not solid as the rules of math or software engineering. In biological fields where the principle is clear and quantitatively described, AI is possible to work. However, we know, as a whole, the biological system is still not fully uncovered."
+      },
+      {
+        "by": "Marha01",
+        "text": "As written in the article, what could happen with AI controlled wet labs is that they would not necessarily increase the speed of individual experiments very much (you cannot make a baby in one month), but they could massively parallelize them. Currently, experiments are limited by the number of qualified scientists needed to perform them, and in case of more advanced experiments, by the availability of expensive laboratory equipment needed. Both of these limits can be increased by AI (AI substituting the scientists, and AI doing robotic manufacturing of the needed laboratory equipment). Picture a large, datacenter-like building full of standardized, automated wet labs, controlled by robotic arms hooked up to frontier AI (or by full humanoid robots), autonomously churning out superhuman bioslop science 24/7. It should probably be treated as a BSL-4 facility, because there is a possibility that a mistake or misaligned model could make a dangerous pathogen. Now I wonder, once the scientist/equipment bottleneck is solved, how hard would it be to accelerate the gestation and growing periods of model organisms, to reduce the remaining bottlenecks? Perhaps the first task of such an automated wet lab would be to make lab rats that gestate and grow much faster - a lab rat maximizer."
+      },
+      {
+        "by": "arjie",
+        "text": "Haha, ambiguity in English well employed. Is it that biology won't fall to AI because it is different from Maths, or is that the manner of biology falling to AI will be different? I think we have a novel search tool that supplies an alien intelligence to arbitrary problems. We all reached the conclusion about the same time that quick checking leads to more effective search. Simulated models, cheaper pruning of approaches that won't work, automated wet labs. Lots of very scary things that people can approach here, but even a 10-fold reduction in cost will lead to a massive explosion of value. Lots of \"AI could never do X\" has been proven false recently. In times of flux, nothing is a more risky bet than mean reversion. [0]: Perhaps I was slower than most, only really concluding that last year https://wiki.roshangeorge.dev/w/Blog/2025-12-11/LLMs_Excel_A..."
+      },
+      {
+        "by": "YeGoblynQueenne",
+        "text": ">> Why Biology won’t follow: its verifier is alive (…and very slow) It's as if AlphaFold never existed, nor a bunch of Nobel prizes for it ever awarded. I think this line of thinking is deeply mistaken. LLMs are already pretty good at things for which there is no automated verification. Poetry for example, or just writing in a certain style. Ain't no objective measure of style. And yet, even GPT 3.5 could write you the US constitution in the style of the St James Bible or whatever. No, verification is not the limit of what AI can and cannot do. It's the limit between the physical world and the digital world that is the real limit. If your task can be done with a computer, then it can now be done by a computer. But if you wanted a robot to walk into your house and clean up, walk the dog, clean the cat litter, do the dishes (after washing its hands yeeew) and so on, forget about it. >> As a discipline that produces proofs, mathematics is finished as a human job. Oh but I want an explanation of why this is true. It seems everyone is convinced it is. AI solved k hard problems -> it will solve all hard problems. It is already very clear that this doesn't follow and we don't even know fundamental things like how often and how hard the AI companies are trying to solve which problems. So, again, explain to me why: mathematics is finished as a discipline that produces proofs?"
+      },
+      {
+        "by": "jaydenmilne",
+        "text": "Agree with OP, tangentially related: I’m just a programmer, but the way LLMs have decomp xray vision is startling, they can just look at disassembler output and immediately interpret it at a high level. I wonder if the same trick applies to ACGT sequences. DNA is just a token sequence after all, about 6 billion to make a human. That’s not a lot of tokens!"
+      },
+      {
+        "by": "claiir",
+        "text": "Very few citations. Wish the author provided evidence for his hand-wavy claim that biology research is somehow a uniquely serial endeavor, or that there are scarce few current directions for biological research today absent future progress."
+      },
+      {
+        "by": "abroszka33",
+        "text": "I agree that verifying is slow, but the input is much more diverse than math or programming. Like orders of magnitude more complex and diverse. And AI will shine here, what you cannot see under a microscope or lack the cognitive abilities to analyse at scale and spot patterns, AI will be able to do in seconds. I think this alone will make AI shine, and if we also use thousands of robots performing experiments (which are not too difficult, just time consuming) then biology will be done mostly by AI."
+      },
+      {
+        "by": "ramijames",
+        "text": "As I also thought about development work three years ago and yet here we are. Nobody really knows what is coming. That's what is so scary."
+      },
+      {
+        "by": "omoikane",
+        "text": "Related: https://news.ycombinator.com/item?id=51061657 - The bitter lesson of biology: Compute doesn’t always win (2 days ago, 512 comments)"
+      },
+      {
+        "by": "6thbit",
+        "text": "Imagine if we saw that 90% of the Claude conjectures end up correct, through a slow verification bottleneck. Meaning, the LLM could theorize correctly without access to a lab 90% of the time. Would you consider biology to have fallen then? Is there a number in this example where we would consider it fallen?"
+      },
+      {
+        "by": "jmward01",
+        "text": "Math fell because of RL and the absolute truth that math presents. We need to start moonshot human sim initiatives so that we can get similar breakthroughs. Building LLMs that iteratively develop, then use, these sims may be the path we need in biology."
+      },
+      {
+        "by": "alienbaby",
+        "text": "I have a feeling ai will need to get to the point of accurately and entirely simulating the physics of chemistry and the chemistry and mechanics of biology , or very close, before it will generate miracles in biology."
+      }
+    ]
+  },
+  {
+    "id": 51092939,
+    "title": "Mosquito biting preferences at a large music festival",
+    "score": 95,
+    "descendants": 55,
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "comments": [
+      {
+        "by": "modeless",
+        "text": "Gene drive. Eradicate all human-biting mosquitoes. We have the technology. There are enough species that don't bite humans that it wouldn't disrupt natural ecosystems."
+      },
+      {
+        "by": "mcc1ane",
+        "text": "previous discussion (78 points, 12 days ago, 75 comments) - https://news.ycombinator.com/item?id=50860679"
+      },
+      {
+        "by": "vizzah",
+        "text": "Blood type is the most relevant. The rest is noise."
+      },
+      {
+        "by": "naet",
+        "text": "I have noticed that my wife is a mosquito magnet and I am not. We can sit next to each other on the same porch or at the same campsite, and the next morning she will have ten large bites and I'll have none or maybe one at most. I have always assumed it is something genetic or biological since we live together, eat mostly the same, use the same body soap etc, and it is always her instead of me over years of us being together."
+      },
+      {
+        "by": "Zarathustra30",
+        "text": "> mosquito attraction was positively associated with beer consumption Does that association remain with other forms of alcohol? I would expect so, due to increased bloodflow in the skin, but it would be fascinating if there were differences."
+      },
+      {
+        "by": "augment_me",
+        "text": "I have researched this field during senior high more than 10 years ago and back then it was already known that they respond really strong to carbon dioxide. We would try various types of traps, like sticky traps with different colors or patterns in conjunction with various directions but nothing would beat a carbon dioxide based one-way siphon trap which would literally fill up with half a kilo of mosquitos overnight.However they are clunky and expensive so I think it would be meaningful to compare to such known research in terms of how it correlates, maybe beer makes you produce more burps or something"
+      },
+      {
+        "by": "fluxusars",
+        "text": "*investigating /Dutch/ mosquito biting preferences. Anecdotally I've found that mosquitoes from different countries have different preferences between me and my (ethnically diverse) travel partners, curious to know if anyone's had similar experiences here."
+      },
+      {
+        "by": "pests",
+        "text": "I am immune or something to mosquito bites. Not that I don't get bit (but I do think it's less than most people) but something doesn't work on me. I can feel them puncture my skin and I can feel them extracting my blood. I just brush them away and after I have absolutely no reaction - no redness no bumps no swelling nothing."
+      },
+      {
+        "by": "tygon",
+        "text": "It's strange. I used to get bitten up a lot as a kid, but now I don't seem to get bitten much at all. I do not think I got a single bite all this year. Certainly some of it is change in environment. I find myself outside way less as an adult."
+      },
+      {
+        "by": "bookofjoe",
+        "text": "full title: Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival"
+      },
+      {
+        "by": "bsiverly",
+        "text": "“ Despite being in steep competition with acts like Billie Eilish, Bombino, Underworld, and the North Netherlands Orchestra performing a riveting rendition of Beethoven's 9th, our study attracted a total of 524 participants.” Amazing"
+      },
+      {
+        "by": "waynecochran",
+        "text": "Despite being in steep competition with acts like Billie Eilish, Bombino, Underworld, and the North Netherlands Orchestra performing a riveting rendition of Beethoven's 9th, our study attracted a total of 524 participants. This sounds like a typical boondoggle to pay for concert tickets for the 17 authors."
+      },
+      {
+        "by": "karim79",
+        "text": "I get obliterated by mosquitos when their ugly asses surface after winter. I don't drink beer, I drink wine. I'm pretty sure it's my blood type, a bit (O positive) and just I dunno, the taste and smell of my blood I suppose. I'm famous for being the mosquitos victim. Maybe someone could shove me a few bucks to study me. Happy holidays everyone!"
+      },
+      {
+        "by": "weinzierl",
+        "text": "\"[..]we found that mosquito attraction was positively associated with beer consumption and negatively associated with sunscreen use. Participants indicating having shared their bed with someone else showed a positive association with mosquito attraction.\" Thanks, that is all I needed to know. Beer makes you more attractive. Once attractive, always attractive, to mosquitos and humans alike."
+      }
+    ]
+  },
+  {
+    "id": 51093891,
+    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "score": 90,
+    "descendants": 26,
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "comments": [
+      {
+        "by": "permo-w",
+        "text": "Lack of oversight led to excess deaths? Who would have guessed?"
+      },
+      {
+        "by": "variety8675",
+        "text": "They basically claimed the riders were positioning their heads incorrectly. That shouldn't be possible on a properly designed ride"
+      },
+      {
+        "by": "im3w1l",
+        "text": "What exactly happened? The ride came to a sudden stop and the head hit backrest?"
+      },
+      {
+        "by": "l1tany11",
+        "text": "The article is basically saying the ride causes brain hemorrhages. However it also acknowledges that these issues are not apparently caused by the condition or operation of the ride. It has been repeatedly tested to produce g-forces within limits. In addition the patrons rode many other “extreme” rides. X2 has head padding on the back and sides with an open front iirc. The article says the ride has been ridden by more than 16 million people, and the number of these cases is unclear, but in the 10s of people. 20? 30? It’s hard to tell because it’s hard to prove what caused their issue because they walked away from the ride and their symptoms progressed later on. While these kinds of injuries are tragic, the brain hemorrhage thing can seemingly be like a fuse ready to pop for some people. And if x2 did that to some people, I wouldn’t be all that surprised. That said, the whole point of that coaster, and all the marketing says this: it’s supposed to be “extreme”. So was it like a search function operating on a huge group of people, or was there something really awful about it? Having ridden it multiple times, and the coaster before it, I think it was more of a search function. And maybe we will learn from this and find out the g-limits are actually too high right now, and coasters need to be reigned in a bit."
+      }
+    ]
+  },
+  {
+    "id": 51054311,
+    "title": "Fsend – Computer-to-computer file transfer",
+    "score": 88,
+    "descendants": 50,
+    "url": "https://github.com/polius/fsend",
+    "comments": [
+      {
+        "by": "donatj",
+        "text": "Silly question but why not just scp? Beyond that... fsend backup.zip # prints a code to share fsend abc-defg-jkm # run this on the other computer The lack of any sort of differentiation between a filename and a download code is problematic at the very least. It's unlikely to cause an issue, but not foolproof."
+      },
+      {
+        "by": "PufPufPuf",
+        "text": "There are already many projects like this. My favorite is https://github.com/schollz/croc"
+      },
+      {
+        "by": "Rucadi",
+        "text": "I use iroh-rust for this stuff, I even did an app (OurCamera on iphone, 100% free without ads and 100% private) that does multi-peer sync without a server (if possible) or with a signaling server if not possible, the tech I use is: https://iroh.computer/ which is AWESOME."
+      },
+      {
+        "by": "s3p",
+        "text": ">Private file transfer, straight between two computers Reminds me of https://x.com/RUSTbyNeige/status/2128492299126530362"
+      },
+      {
+        "by": "e12e",
+        "text": "The more the merrier. I just got bit by tailscale send being limited to same account (so I can't send from my Android to a friends laptop on same tailnet). I found localsend to be a reasonable option: https://localsend.org/"
+      },
+      {
+        "by": "HarHarVeryFunny",
+        "text": "I use the free \"localsend\" - sends between any combination of iOS/Android phones and Windows/Mac/Linux computers (incl. phone-phone and computer-computer combinations). It's a very efficient way to send photos from an iPhone to a selected desktop folder - just two \"clicks\" after selecting photos. It's one of those apps that just does one thing, and does that extremely well."
+      },
+      {
+        "by": "apitman",
+        "text": "List of similar: https://gist.github.com/SMUsamaShah/fd6e275e44009b72f64d0570..."
+      },
+      {
+        "by": "andunie",
+        "text": "Aren't there hundreds of these types of tools? I'd say mine, of course, is better: https://flipflop.name/ (it's not exactly the same, by the way, it's more involved)."
+      },
+      {
+        "by": "akssri",
+        "text": "Magic-wormhole already does this no ?"
+      },
+      {
+        "by": "devy",
+        "text": "Looks like there are quite a few of these vibe coded CLI tools now. There is a Rust alternative, also called fsend, using WebRTC instead of TLS over 443. https://github.com/maxomatic458/fsend https://fsend.sh/"
+      },
+      {
+        "by": "01HNNWZ0MV43FF",
+        "text": "Short keys. So you're relying on their server not to MiTM you."
+      },
+      {
+        "by": "Undefinden",
+        "text": "But it depends on fsend.alzina.dev, if it shuts down how will you use it to send the files to long-range?"
+      },
+      {
+        "by": "TheSkyHasEyes",
+        "text": "Only feature this has on magic-wormhole is resume function. magic-wormhole has been in the repos for years."
+      },
+      {
+        "by": "brainzap",
+        "text": "can agents use this? croc wasnt very stdin friendly for agents"
+      }
+    ]
+  }
+]
